@@ -1,0 +1,301 @@
+﻿Query Location Zip,Search Radius (miles),Listing ID,Car Base Model,Trim Level,Year,Mileage,Price,Estimated Monthly Payment,City,State,Distance from Central Location (mi),Deal Indicator,Dealership,Dealership Rating,Delivery Charge,Certified Pre-Owned,Notes,Date Extracted
+48197,100,4c2d9a60-30ec-4040-863e-c1b7aadfee7a,Camry,SE,2018,89453,17265,$312,Dexter,MI,16,Great Deal,LaFontaine Chevrolet of Dexter,4.8,None shown,No,,2026-09-20
+48197,100,ed82f3a4-e693-4273-ba5e-a8a5ccb3ce1e,Camry,LE,2024,55788,23829,$431,Grand Blanc Charter Township,MI,52,Good Deal,Al Serra Auto Plaza,4.5,None shown,Yes,Price drop $362; American-Made Index,2026-09-20
+48197,100,6fd4a2a6-680f-4197-a861-055d5c755929,Camry,LE,2023,40491,25577,$462,Farmington Hills,MI,22,Fair Deal,Suburban Toyota of Farmington Hills,4.9,None shown,Yes,Price drop $1.7K,2026-09-20
+48197,100,7fea342f-4ef7-4f19-ae88-221537f03a5f,Camry,SE,2025,23119,33311,$602,Battle Creek,MI,82,Good Deal,Sunshine Toyota,4.9,None shown,Yes,2025 Award Finalist,2026-09-20
+48197,100,77e155b5-4ba1-4aaa-ba87-171a6e712701,Camry,SE,2025,54875,28625,$517,Bay City,MI,99,Good Deal,Labadie Toyota,4.1,None shown,No,Price drop $100; 2025 Award Finalist,2026-09-20
+48197,100,65d9b231-37ae-4f31-8cbc-922213a14deb,Camry,SE,2021,39257,24194,$437,Grand Ledge,MI,68,Great Deal,Sundance Chevrolet,4.6,None shown,No,Price drop $1K,2026-09-20
+48197,100,0b67f0b0-a615-4d58-a62e-2b01e26110fa,Camry,SE,2025,36900,29997,$542,Sylvania,OH,34,Good Deal,Dave White Acura,4.6,None shown,No,Price drop $400; 2025 Award Finalist,2026-09-20
+48197,100,16f91880-68e6-4761-bacd-c4b4d2ab7542,Camry,LE,2025,58972,28028,$507,Lansing,MI,57,Good Deal,Spartan Toyota,4.6,None shown,No,Price drop $324; 2025 Award Finalist,2026-09-20
+48197,100,f1e535ae-60da-40cc-be1b-63670c1573d3,Camry,SE Nightshade,2023,48658,28180,$509,Lansing,MI,57,Good Deal,Shaheen Chevrolet,4.6,None shown,No,,2026-09-20
+48197,100,cc88fe66-0602-41de-9bb0-1e70ba6fb9b9,Camry,XLE,2021,98530,22232,$402,Angola,IN,81,Good Deal,Anderlini Chrysler Dodge Jeep Ram,4.8,None shown,No,,2026-09-20
+48197,100,04a7fb00-fa58-4d8e-8134-35e976b1f6b7,Camry,XSE,2026,3580,37409,$676,Waterford Township,MI,34,Good Deal,Lunghamer Buick-GMC Inc.,4.7,None shown,No,Price drop $523; High Demand,2026-09-20
+48197,100,711036da-9248-470e-a019-086ec73e1e3b,Camry,XSE,2026,6790,39207,,,,,,Suburban Toyota of Farmington Hills,,None shown,No,,2026-09-20
+48197,100,ee81a38c-a0ff-40c4-bac1-e99127b8052a,Camry,XSE,2026,0,42644,,,,,,Sunshine Toyota,,None shown,No,,2026-09-20
+48197,100,22810634-5557-4431-b30f-60e96165b060,Camry,XSE,2026,3,41789,,,,,,Fox Toyota Volkswagen,,None shown,No,,2026-09-20
+48197,100,1923426c-cf12-461d-84d9-417b57753dd8,Camry,SE,2026,4,35478,,,,,,Suburban Toyota of Farmington Hills,,None shown,No,,2026-09-20
+48197,100,add90a45-fea7-4924-9ce9-a36867cae867,Camry,XSE,2026,4,40938,,,,,,Suburban Toyota of Farmington Hills,,None shown,No,,2026-09-20
+48197,100,7d09d201-32e4-453a-a611-8690bfcbc3ae,Camry,XSE,2026,10,47072,,,,,,Suburban Toyota of Farmington Hills,,None shown,No,,2026-09-20
+48197,100,5ba40e23-3bbb-40d0-bb39-4b473b432db1,Camry,XSE,2025,0,38358,,,,,,Page Toyota,,None shown,No,,2026-09-20
+48197,100,686f5a43-905e-4a39-8347-9c85f8866d63,Camry,SE,2025,0,32638,,,,,,Page Toyota,,None shown,No,,2026-09-20
+48197,100,93418f8b-d9cc-453e-933e-674994fbe4de,Camry,SE,2025,0,35048,,,,,,Page Toyota,,None shown,No,,2026-09-20
+48197,100,4d9ab68a-bfbc-4853-a59b-c44caef38240,Camry,SE,2026,4,33443,,,,,,Suburban Toyota of Farmington Hills,,None shown,No,,2026-09-20
+48197,100,acbafa7c-3313-4d02-af7f-30cb2eb848b7,Camry,SE,2026,4,34783,,,,,,Suburban Toyota of Farmington Hills,,None shown,No,,2026-09-20
+48197,100,ce858af9-8397-40c3-b1aa-47752eb96809,Camry,SE,2026,6,32993,,,,,,Suburban Toyota of Farmington Hills,,None shown,No,,2026-09-20
+48197,100,cdfa76ee-dedd-4aa3-9339-7b31a89546c7,Camry,SE,2025,41090,27743,$501,Canton,MI,9,Good Deal,Victory Toyota Canton,4.5,None shown,No,2025 Award Finalist,2026-09-20
+48197,100,0f4c09b5-8a89-404c-a04a-e711f891d90b,Camry,XLE,2018,50701,24277,$439,Troy,MI,34,Good Deal,Suburban Subaru of Troy,4.8,None shown,No,Price drop $856; High Demand,2026-09-20
+48197,100,6f66f9e9-b51b-478a-9243-c7b37fb1a49a,Camry,XSE,2022,43877,28118,$508,Ann Arbor,MI,11,Good Deal,Fox Ann Arbor Hyundai Nissan,4.6,None shown,No,,2026-09-20
+48197,100,2922148b-1f8e-47c3-a328-2d3ed4c68b97,Camry,XSE,2022,56969,26614,$481,Vassar,MI,82,Good Deal,Cook Chevrolet Inc,4.2,None shown,Yes,Price drop $350,2026-09-20
+48197,100,72f95e3d-2d37-450b-8c21-6a6025bf6ac4,Camry,LE,2026,299,31433,$568,Waterford,MI,35,Good Deal,Szott M-59 Toyota,4.1,None shown,No,Price drop $1K,2026-09-20
+48197,100,0bc3a7f7-1868-40db-bc9f-ffe02986c3ef,Camry,LE,2022,80053,21304,$385,Ferndale,MI,32,Good Deal,Pure Honda Ferndale,4.7,None shown,No,Price drop $1K,2026-09-20
+48197,100,6cb47974-f6e1-4572-8cc0-3ce4058d85fa,Camry,LE,2023,83147,21680,$392,Warren,MI,37,Good Deal,Golling Toyota of Warren,4.7,None shown,No,,2026-09-20
+48197,100,82895259-927d-4f3a-86ec-78a1009ba0bb,Camry,XSE,2020,40883,26814,$485,Jackson,MI,39,Good Deal,Extreme Chrysler Dodge Jeep RAM,4.7,None shown,No,,2026-09-20
+48197,100,148c06ed-37f7-49ba-83ae-a78558441345,Camry,SE,2023,40332,28128,$508,Flint,MI,57,Good Deal,Shea Buick GMC,4.3,None shown,Yes,Price drop $500,2026-09-20
+48197,100,8cc87a74-76ca-4938-ad62-df1ad36b94e9,Camry,XSE,2018,59402,25483,$461,Birch Run,MI,74,Good Deal,LaFontaine Ford Birch Run,4.4,None shown,No,Price drop $1K,2026-09-20
+48197,100,4f1d4e72-5e55-4928-a4d9-872cc6519b3e,Camry,TRD V6,2020,61292,29692,$537,Montpelier,OH,66,Fair Deal,Derrow Shirkey Ford,4.8,None shown,No,Price drop $575,2026-09-20
+48197,100,135217fa-f980-4883-8ac2-2de79f27b964,Camry,LE,2012,124818,11384,$206,$591 delivery from Naperville,IL,237,Fair Deal,Lexus of Naperville,4.8,591,No,High Demand,2026-09-20
+48197,100,7014d28a-b1b3-46d6-a0c9-a2ad85bfde1c,Camry,LE,2020,17244,22998,$416,$300 delivery from Merrillville,IN,196,Great Deal,Chevrolet of Merrillville,4.6,300,No,,2026-09-20
+48197,100,1ac5d524-276c-4eb2-94fd-b5dfcb92c728,Camry,XSE,2024,17116,33280,$601,Okemos,MI,54,Good Deal,Serra Auto Campus,2.6,None shown,No,American-Made Index,2026-09-20
+48197,100,a6a3c09e-8175-41bf-8853-e0423f86a39e,Camry,SE,2025,9981,27106,$490,Findlay,OH,79,Great Deal,Spitzer Buick GMC,4.7,None shown,No,Price drop $1.3K; 2025 Award Finalist,2026-09-20
+48197,100,e48e824f-eb56-4cbb-932d-fbdd901faf2a,Camry,LE,2020,58095,23595,$426,Eastpointe,MI,40,Good Deal,DriveTime of Eastpointe,4.5,None shown,No,Price drop $100,2026-09-20
+48197,100,62c05ed0-32a2-4699-8510-d58d9fcb3dee,Camry,XSE,2023,42460,29309,$530,Lansing,MI,57,Good Deal,LaFontaine Buick GMC of Lansing,4.4,None shown,No,,2026-09-20
+48197,100,13e26429-7318-4eee-8e80-8a62d9849d79,Camry,SE,2025,53434,28314,$512,Lansing,MI,58,Good Deal,LaFontaine Ford Lansing,4.5,None shown,No,2025 Award Finalist,2026-09-20
+48197,100,59c5caff-8fb7-4ab5-93ae-cf97d28de502,Camry,LE,2025,62054,24909,$450,Dearborn,MI,25,Good Deal,LaFontaine Buick GMC of Dearborn,4.7,None shown,No,Price drop $300; 2025 Award Finalist,2026-09-20
+48197,100,2d2db537-125c-4289-ad36-15a554cf5792,Camry,LE,2025,34974,27758,$502,Angola,IN,81,Good Deal,Harold Chevrolet,4.8,None shown,No,Price drop $198; 2025 Award Finalist,2026-09-20
+48197,100,5ee12771-ace9-4bc5-aec6-fe87a809eb87,Camry,SE,2024,49446,24112,$436,Sturgis,MI,97,Great Deal,Jim Stykemain Chevrolet GMC,,None shown,No,Price drop $452; American-Made Index,2026-09-20
+48197,100,071d482a-aea8-4382-95d8-532590aaf9b8,Camry,XSE,2017,89032,15995,$289,Sandusky,MI,93,Great Deal,Sandusky Auto Sales,,None shown,No,Price drop $1.2K,2026-09-20
+48197,100,16623711-90dd-4b7b-a0dc-fab7048d77f8,Camry,SE,2022,127729,16775,$303,Lapeer,MI,62,Great Deal,Quality Auto Financing,,None shown,No,Price drop $200,2026-09-20
+48197,100,a6d75501-cc72-4d98-b81e-bc61710ab1be,Camry,XLE,2017,103611,20159,$364,Brownstown Charter Twp,MI,21,Fair Deal,George's Used Cars,,None shown,No,,2026-09-20
+48197,100,bb3f704b-c871-49bc-ac54-705cb1e18f7b,Camry,LE,2023,44860,23309,$421,Redford Charter Twp,MI,24,Good Deal,Twins Auto Sales - Redford,,None shown,No,,2026-09-20
+48197,100,101132cd-2611-49ca-8b90-7c50681cb940,Camry,XSE,2026,0,46171,,,,,,Spartan Toyota,,None shown,No,,2026-09-20
+48197,100,0fec1cf5-60c9-4975-a0bc-14ae4b89a101,Camry,SE,2026,3,34073,,,,,,Fox Toyota Volkswagen,,None shown,No,,2026-09-20
+48197,100,da4e41ba-4504-4467-bbd1-9576b7fa6e9a,Camry,SE,2026,6,31742,,,,,,Great Lakes Toyota,,None shown,No,,2026-09-20
+48197,100,55d8a268-e50b-4f3a-b3d8-d942ab5e0acb,Camry,SE,2026,4,34903,,,,,,Suburban Toyota of Farmington Hills,,None shown,No,,2026-09-20
+48197,100,724f57e5-c78c-43f6-90af-1b045a78b16e,Camry,SE,2025,0,34773,,,,,,Page Toyota,,None shown,No,,2026-09-20
+48197,100,e5d8a806-72de-44f7-aeb1-c8266c611a24,Camry,SE,2026,0,36419,,,,,,Victory Toyota Canton,,None shown,No,,2026-09-20
+48197,100,f396d4cb-34cd-4e5a-af89-d5cda6eebc78,Camry,LE,2025,0,33474,,,,,,Page Toyota,,None shown,No,,2026-09-20
+48197,100,8fe7b0a7-e59b-4aab-baa2-fc6498f093d4,Camry,XSE,2026,8,43349,,,,,,Suburban Toyota of Troy,,None shown,No,,2026-09-20
+48197,100,99b22020-8e02-4b1d-95ce-78eb85880db3,Camry,LE,2026,0,33618,,,,,,Spartan Toyota,,None shown,No,,2026-09-20
+48197,100,797b02f9-397f-4528-a5fb-da4f0fe037d6,Camry,SE,2025,0,34213,,,,,,Page Toyota,,None shown,No,,2026-09-20
+48197,100,0cea1f91-d328-4565-ad94-dd8e353a7393,Camry,SE,2026,0,35024,,,,,,Jim White Toyota,,None shown,No,,2026-09-20
+48197,100,205a565a-c6f9-4e07-86ef-601d3985e321,Camry,SE,2025,0,32637,,,,,,Page Toyota,,None shown,No,,2026-09-20
+48197,100,cd058bc1-d4ce-43d4-a13e-9df57b6cdb7f,Camry,LE,2009,162657,6755,$122,Detroit,MI,24,Good Deal,Extreme Car Center Inc,,None shown,No,High Demand,2026-09-20
+48197,100,386b7e2d-c8d6-4f65-94ca-bcd4f0b2006b,Camry,LE,2019,126721,14988,$271,Portage,MI,99,Great Deal,Deals Unlimited,,None shown,No,,2026-09-20
+48197,100,9c3e6858-1e0d-41b5-ab38-1345ae1cb45a,Camry,SE,2025,36665,30095,$544,Archbold,OH,59,Good Deal,"H&K Chevrolet of Archbold, Inc.",,None shown,No,2025 Award Finalist,2026-09-20
+48197,100,f2d511e9-b66a-4a0a-8722-a858f19cd811,Camry,XSE,2024,33121,34250,$619,Monroe,MI,24,Good Deal,Allen Chevrolet Cadillac,3.9,None shown,No,American-Made Index,2026-09-20
+48197,100,195a340c-5858-49b6-b0f7-9241ae2bcba8,Camry,SE,2024,130056,21314,$385,Grand Blanc,MI,52,Fair Deal,Grand Blanc Mitsubishi,3.8,None shown,No,American-Made Index,2026-09-20
+48197,100,4ed7cb99-8f6c-4595-bf3b-84ba630c33c1,Camry,XSE,2021,108756,22031,$398,Elyria,OH,96,Good Deal,Great Lakes Honda West,3.9,None shown,No,,2026-09-20
+48197,100,d46bc058-94da-4257-86c3-d427957b537a,Camry,LE,2022,93730,20398,$369,Toledo,OH,37,Good Deal,Lexus of Toledo,3.6,None shown,No,,2026-09-20
+48197,100,24d33aed-3403-4859-a5ff-ae672879111e,Camry,SE,2024,68796,25304,$457,Lansing,MI,57,Good Deal,Spartan Toyota,4.6,None shown,No,American-Made Index,2026-09-20
+48197,100,a6241468-b3ef-41d2-8a4e-acf938979a70,Camry,LE,2025,43835,24658,$446,Canton,MI,9,Great Deal,Victory Toyota Canton,4.5,None shown,Yes,2025 Award Finalist,2026-09-20
+48197,100,02bac3bd-22e4-4907-9761-a7d20d5ea166,Camry,XSE,2024,67285,27128,$490,Lansing,MI,57,Good Deal,Spartan Toyota,4.6,None shown,No,Price drop $176; American-Made Index,2026-09-20
+48197,100,d2597d61-3715-4253-aa0d-ec6d510bac98,Camry,SE,2018,118565,16061,$290,$354 delivery from Naperville,IL,236,Good Deal,Toyota of Naperville,4.9,354,No,Price drop $165,2026-09-20
+48197,100,450a47ef-885b-4f13-abe1-e40d71655705,Camry,SE,2014,169889,10419,$188,$322 delivery from Berwyn,IL,215,Good Deal,Ogden Motors,4.6,322,No,,2026-09-20
+48197,100,85423073-1330-47b8-b2b6-49b5fe2107e5,Camry,SE,2025,69318,26113,$472,Troy,MI,34,Good Deal,Suburban Toyota of Troy,4.7,None shown,No,Price drop $1K; High Demand,2026-09-20
+48197,100,43d5e159-f0d8-47d5-a1ef-e942abf329b7,Camry,LE,2026,26635,27997,$506,Canton,MI,9,Great Deal,Victory Toyota Canton,4.5,None shown,Yes,,2026-09-20
+48197,100,2158e2eb-b3de-47a7-9836-c107eb21bb88,Camry,LE,2025,20370,28750,$520,Bay City,MI,99,Good Deal,Labadie Toyota,4.1,None shown,No,Price drop $200; High Demand,2026-09-20
+48197,100,09dca843-9e06-4550-bc90-9a84608949d8,Camry,SE,2025,21922,33653,$608,Battle Creek,MI,82,Good Deal,Sunshine Toyota,4.9,None shown,Yes,2025 Award Finalist,2026-09-20
+48197,100,cd2f0eb9-7f06-4577-8697-118e210caf3f,Camry,XSE,2024,58108,26304,$475,Ferndale,MI,32,Good Deal,Pure Honda Ferndale,4.7,None shown,No,Price drop $500; American-Made Index,2026-09-20
+48197,100,2c5ca6eb-2f7d-4cfc-bcd6-bf59dd37c571,Camry,LE,2018,102181,16936,$306,Jackson,MI,39,Good Deal,Extreme Chrysler Dodge Jeep RAM,4.7,None shown,No,,2026-09-20
+48197,100,9ab1c224-5329-4f07-a71b-11ce63097ffe,Camry,LE,2025,34951,27628,$499,Flint,MI,57,Good Deal,Shea Buick GMC,4.3,None shown,No,2025 Award Finalist,2026-09-20
+48197,100,10190b3d-16af-4134-9c64-3d0d74f22ec3,Camry,TRD,2023,20547,39313,$710,Farmington Hills,MI,22,Fair Deal,Suburban Toyota of Farmington Hills,4.9,None shown,Yes,,2026-09-20
+48197,100,be7dd7df-fd73-43c3-8bbb-bb5d9d62d28f,Camry,XLE,2012,137183,11800,$213,Farmington Hills,MI,22,Good Deal,Suburban Toyota of Farmington Hills,4.9,None shown,No,High Demand,2026-09-20
+48197,100,ece9cd61-a478-454f-b568-f10a50133182,Camry,,2008,76074,10914,$197,Waterford,MI,34,Good Deal,Suburban Ford of Waterford,4.1,None shown,No,Price drop $150,2026-09-20
+48197,100,effba725-6355-4e68-9897-6f21f261948f,Camry,SE,2017,124625,13715,$248,St Louis,MI,99,Great Deal,Miller Auto Sales,,None shown,No,,2026-09-20
+48197,100,ca3069f4-dd29-436f-a01b-15042af5ebdc,Camry,SE,2024,50000,24212,$438,Grand Blanc Charter Township,MI,52,Good Deal,Al Serra Auto Plaza,4.5,None shown,Yes,American-Made Index,2026-09-20
+48197,100,dde9035e-6a6f-4d0c-a8f8-ad97d998fc24,Camry,XLE,2026,0,43244,,,,,,Golling Toyota of Warren,,None shown,No,,2026-09-20
+48197,100,3ae755d0-a032-4964-bea8-3cd938ff98a1,Camry,XSE,2026,0,43342,,,,,,Spartan Toyota,,None shown,No,,2026-09-20
+48197,100,6cd28374-82e4-444d-9dc7-682a676a6587,Camry,XSE,2026,2,40734,,,,,,Sunshine Toyota,,None shown,No,,2026-09-20
+48197,100,7ee9849f-5849-4751-86a6-e0bc602cab8d,Camry,SE,2026,2,35304,,,,,,Sunshine Toyota,,None shown,No,,2026-09-20
+48197,100,67c3d9ab-d3a3-493b-90e5-613fd094fe68,Camry,SE,2026,4,35984,,,,,,Suburban Toyota of Farmington Hills,,None shown,No,,2026-09-20
+48197,100,d29ff957-58f8-4704-8cce-cfd85aa1c625,Camry,LE,2026,0,31678,,,,,,Page Toyota,,None shown,No,,2026-09-20
+48197,100,444ab7ec-5f85-430b-b32b-093f7858f308,Camry,SE,2026,6,33990,,,,,,Suburban Toyota of Farmington Hills,,None shown,No,,2026-09-20
+48197,100,f6fb0ac4-4511-440b-b571-28d97bf69cb3,Camry,SE,2026,0,35059,,,,,,Victory Toyota Canton,,None shown,No,,2026-09-20
+48197,100,5fca6d9c-b82a-4db4-95f8-925ffb6796dc,Camry,Nightshade,2026,4,36023,,,,,,Suburban Toyota of Farmington Hills,,None shown,No,,2026-09-20
+48197,100,d82d7efa-35fd-47eb-8150-e6993c7b6aed,Camry,XSE,2026,0,43742,,,,,,Page Toyota,,None shown,No,,2026-09-20
+48197,100,3fa8a669-16be-40b6-a421-0eeb58f9fb9e,Camry,XLE,2026,4,38544,,,,,,Suburban Toyota of Farmington Hills,,None shown,No,,2026-09-20
+48197,100,b78d3432-b71f-4db8-b227-3a03d5dbc8f8,Camry,XSE,2025,0,40094,,,,,,Page Toyota,,None shown,No,,2026-09-20
+48197,100,878f5444-0655-4714-8199-bf4391c53709,Camry,SE,2020,48626,23255,$420,Detroit,MI,24,Good Deal,Sky Auto Sales,,None shown,No,,2026-09-20
+48197,100,2ab8832d-0ba2-454c-b083-96562880c7ff,Camry,SE,2014,150526,11313,$204,Wayne,MI,16,Fair Deal,"Law Auto Sales, Inc",,None shown,No,Price drop $500,2026-09-20
+48197,100,c8d28e64-37b6-471f-95e4-1b781db2508f,Camry,SE,2020,38686,22549,$408,Troy,MI,34,Good Deal,Suburban Subaru of Troy,4.8,None shown,No,Price drop $331,2026-09-20
+48197,100,138a8a69-d0f0-46ff-908b-8e683e4c336a,Camry,L,2019,139216,14275,$258,Genesee,MI,64,Good Deal,AA Auto Dealership,,None shown,No,,2026-09-20
+48197,100,d25deae5-9d99-4a5b-bb22-4f506ce9da61,Camry,LE,2015,52643,16255,$294,Detroit,MI,24,Great Deal,Extreme Car Center Inc,,None shown,No,,2026-09-20
+48197,100,088bf661-48c5-4bd7-b326-9badd1633125,Camry,LE,2026,31085,27642,$500,Canton,MI,9,Great Deal,Victory Toyota Canton,4.5,None shown,Yes,,2026-09-20
+48197,100,360f7bfa-c09f-471b-a60c-2055e11429c7,Camry,XLE,2018,46710,23275,$421,Troy,MI,36,Good Deal,Suburban Ford of Troy,4.9,None shown,Yes,,2026-09-20
+48197,100,6684ee35-1f34-455a-8562-48a1441ae747,Camry,LE,2025,29444,26275,$475,Shelby Township,MI,44,Good Deal,Autohaven LLC,,None shown,No,2025 Award Finalist,2026-09-20
+48197,100,5c512729-4a92-4ded-86d5-82cc377f30c4,Camry,SE,2026,2553,32813,$593,Farmington Hills,MI,22,Good Deal,Suburban Toyota of Farmington Hills,4.9,None shown,No,Price drop $262,2026-09-20
+48197,100,85423073-1330-47b8-b2b6-49b5fe2107e5,Camry,SE,2025,69318,26113,$472,Troy,MI,34,Good Deal,Suburban Toyota of Troy,4.7,None shown,No,Price drop $1K; High Demand,2026-09-20
+48197,100,f99ff29b-5e1f-4403-86d2-377c91cf086b,Camry,XSE,2024,57476,28077,$507,$466 delivery from Calumet City,IL,207,Good Deal,Advantage Toyota of River Oaks,4.5,466,Yes,American-Made Index,2026-09-20
+48197,100,f773e5be-c4e6-4468-a0c9-b8b63d0d7d16,Camry,XSE,2026,8606,41146,$744,$354 delivery from Naperville,IL,236,Good Deal,Toyota of Naperville,4.9,354,Yes,Price drop $301,2026-09-20
+48197,100,4c2d9a60-30ec-4040-863e-c1b7aadfee7a,Camry,SE,2018,89453,17265,$312,Dexter,MI,16,Great Deal,LaFontaine Chevrolet of Dexter,4.8,None shown,No,,2026-09-20
+48197,100,6c184997-8a34-4b8d-8dee-79b7ae5bddc7,Camry,XLE,2021,56561,24514,$443,Birch Run,MI,74,Great Deal,LaFontaine Ford Birch Run,4.4,None shown,No,Price drop $200,2026-09-20
+48197,100,3032e452-d085-4d63-99ea-bc5074c0053f,Camry,LE,2011,175625,6118,$111,Southfield,MI,28,Fair Deal,"Glassman Automotive Group, Inc",4.9,None shown,No,,2026-09-20
+48197,100,fc9ec177-e446-48f0-bffa-40c90347b226,Camry,XSE,2019,103995,20779,$376,Sterling Heights,MI,41,Fair Deal,Suburban Ford of Sterling Heights,4.6,None shown,Yes,High Demand,2026-09-20
+48197,100,abb6733f-f75e-4c19-b25a-976e686723b3,Camry,XSE,2026,663,39333,$711,Rochester Hills,MI,42,Good Deal,Fox Toyota Volkswagen,4.8,None shown,No,Price drop $1.5K; High Demand,2026-09-20
+48197,100,9f701a89-a7ec-4dc3-8281-12e040fc1017,Camry,SE,2026,26608,30161,$545,Canton,MI,9,Good Deal,Victory Toyota Canton,4.5,None shown,Yes,Price drop $250,2026-09-20
+48197,100,65ba9f12-b095-497c-8159-888ececd6a1c,Camry,,2019,63558,25179,$455,Sterling Heights,MI,41,Fair Deal,Suburban Ford of Sterling Heights,4.6,None shown,Yes,,2026-09-20
+48197,100,4c2d9a60-30ec-4040-863e-c1b7aadfee7a,Camry,SE,2018,89453,17265,$312,Dexter,MI,16,Great Deal,LaFontaine Chevrolet of Dexter,4.8,None shown,No,,2026-09-20
+48197,100,dd967c0e-8f4c-40a4-b27c-4b4caeec96be,Camry,SE,2025,64134,26651,$482,Ann Arbor,MI,11,Good Deal,Suburban Chrysler Dodge Jeep RAM of Ann Arbor,4.6,None shown,No,Price drop $430; 2025 Award Finalist,2026-09-20
+48197,100,d5bf19f9-9668-49ff-ba86-472aa4b63d70,Camry,SE,2025,54395,27909,$504,Dearborn,MI,25,Good Deal,LaFontaine Buick GMC of Dearborn,4.7,None shown,Yes,Price drop $400; 2025 Award Finalist,2026-09-20
+48197,100,921c54de-607d-40ce-a7fd-abeff44eea00,Camry,SE,2020,135284,18304,$331,Ferndale,MI,32,Fair Deal,Pure Honda Ferndale,4.7,None shown,No,Price drop $500,2026-09-20
+48197,100,64cc0635-649f-4535-941f-403a06d45209,Camry,,2022,81920,22179,$401,Sterling Heights,MI,41,Fair Deal,Suburban Ford of Sterling Heights,4.6,None shown,No,,2026-09-20
+48197,100,ac31ba29-dfde-4cd1-bebe-01e47982dcf8,Camry,XSE,2025,0,42383,,,,,,Page Toyota,,None shown,No,,2026-09-20
+48197,100,13be74e9-20db-438e-88ff-534fe8ee726a,Camry,XSE,2026,0,44541,,,,,,Spartan Toyota,,None shown,No,,2026-09-20
+48197,100,756dea32-a396-44e5-ac91-2e9d8705dec6,Camry,XSE,2026,0,43593,,,,,,Spartan Toyota,,None shown,No,,2026-09-20
+48197,100,6244c981-f083-44f6-ae2d-a170bf1e86a4,Camry,SE,2025,0,35462,,,,,,Page Toyota,,None shown,No,,2026-09-20
+48197,100,76a06ee2-a149-4dd3-9678-52ed888be295,Camry,XSE,2026,0,43017,,,,,,Spartan Toyota,,None shown,No,,2026-09-20
+48197,100,37121445-4603-46f1-afb3-a95f31ca7caa,Camry,XSE,2026,0,44345,,,,,,Spartan Toyota,,None shown,No,,2026-09-20
+48197,100,e09fe9bb-3307-45bd-84f5-619f6e6dd190,Camry,XSE,2026,7,44138,,,,,,Fox Toyota Volkswagen,,None shown,No,,2026-09-20
+48197,100,47c33fcb-e010-4091-bb20-150a346ed7e8,Camry,XSE,2026,0,40594,,,,,,Golling Toyota of Warren,,None shown,No,,2026-09-20
+48197,100,f76a7a28-c0d3-4cbb-805c-d16ad62bd05c,Camry,SE,2026,0,34458,,,,,,Spartan Toyota,,None shown,No,,2026-09-20
+48197,100,73e97f33-9845-46b8-8b30-334b3522aa45,Camry,XSE,2026,0,42688,,,,,,Spartan Toyota,,None shown,No,,2026-09-20
+48197,100,8d5365e0-17ce-4f42-b850-fd436524fb08,Camry,SE,2026,0,34458,,,,,,Spartan Toyota,,None shown,No,,2026-09-20
+48197,100,0488f9eb-ff2c-4195-9d80-16828e442cfb,Camry,SE,2025,0,34423,,,,,,Page Toyota,,None shown,No,,2026-09-20
+48197,100,ad7d8d52-6efa-4f8a-ba1e-9e2f9dc9a0f3,Camry,Nightshade,2026,9209,33780,$610,Warren,MI,37,Good Deal,Golling Toyota of Warren,4.7,None shown,No,Price drop $400,2026-09-20
+48197,100,973fbbcd-5894-45be-8ab7-0cbb34dca8ec,Camry,SE,2026,1950,31926,$577,Rochester Hills,MI,42,Good Deal,Fox Toyota Volkswagen,4.8,None shown,No,,2026-09-20
+48197,100,1c0ec4d9-893c-4cae-b75b-c0c3be119235,Camry,XSE,2025,32858,36274,$656,Sterling Heights,MI,41,Good Deal,Suburban Ford of Sterling Heights,4.6,None shown,No,2025 Award Finalist,2026-09-20
+48197,100,90e70a64-7e26-47ae-901c-eea30930116f,Camry,XSE,2026,6204,37862,$684,Farmington Hills,MI,22,Good Deal,Suburban Toyota of Farmington Hills,4.9,None shown,Yes,Price drop $1.8K,2026-09-20
+48197,100,d5fa1f45-3c89-4e15-94b0-cf99f2ca1810,Camry,LE,2025,62236,32779,$592,Sterling Heights,MI,41,Fair Deal,Suburban Ford of Sterling Heights,4.6,None shown,No,2025 Award Finalist,2026-09-20
+48197,100,c4817e72-d653-4d6f-af6b-00353f39c8ba,Camry,SE,2024,53857,23820,$430,Canton,MI,9,Good Deal,Victory Toyota Canton,4.5,None shown,No,American-Made Index,2026-09-20
+48197,100,c504d469-fcf4-4e45-a59c-9d514f5cb401,Camry,XSE,2024,64727,26724,$483,Sheffield Village,OH,96,Good Deal,Montrose Kia,4.6,None shown,No,American-Made Index,2026-09-20
+48197,100,3c0321cf-120e-4f62-8f22-664090351ab1,Camry,XSE,2023,18175,32808,$593,Sturgis,MI,97,Good Deal,Jim Stykemain Chevrolet GMC,,None shown,No,,2026-09-20
+48197,100,09aa4ba2-eb5e-4612-a166-35c92988df6b,Camry,LE,2026,28326,27847,$503,Canton,MI,9,Great Deal,Victory Toyota Canton,4.5,None shown,Yes,,2026-09-20
+48197,100,aa21bc7a-9a39-48b6-9200-0617b768f1e1,Camry,XLE,2025,8541,37695,$681,Bloomfield Hills,MI,34,Good Deal,Golling Chrysler Dodge Jeep RAM,4.8,None shown,No,2025 Award Finalist,2026-09-20
+48197,100,954b133b-6668-4502-a0a6-57b183b61cc9,Camry,XSE,2021,100566,24908,$450,$219 delivery from Des Plaines,IL,219,Good Deal,Jidd Motors Mitsubishi,4.4,219,No,,2026-09-20
+48197,100,968f0b1b-96be-47c0-9e12-def8afe7c3a3,Camry,LE,2025,24640,26872,$486,$399 delivery from Cicero,IL,213,Great Deal,Baha Auto of Cicero,,399,No,2025 Award Finalist,2026-09-20
+48197,100,6ff8ffc6-f888-4d63-a990-77c696486fdb,Camry,LE,2004,250557,3280,$59,Okemos,MI,54,Great Deal,Serra Auto Campus,2.6,None shown,No,,2026-09-20
+48197,100,0237ebe7-1939-4e97-8dc1-64c690852e1e,Camry,XSE,2023,38509,31847,$576,Bay City,MI,99,Good Deal,Labadie Toyota,4.1,None shown,No,Price drop $238; High Demand,2026-09-20
+48197,100,e4e10f81-25f9-4608-bd1b-53e291bebe70,Camry,SE,2025,38625,27810,$503,Canton,MI,9,Good Deal,Victory Toyota Canton,4.5,None shown,No,Price drop $338; 2025 Award Finalist,2026-09-20
+48197,100,0a04c4c7-57b2-4188-8dc6-c4d41de05e90,Camry,SE,2025,11987,32571,$589,Bay City,MI,99,Good Deal,Labadie Toyota,4.1,None shown,No,Price drop $200; 2025 Award Finalist,2026-09-20
+48197,100,8b49b893-df14-4374-a51a-d39e0f91149d,Camry,XSE,2018,61433,26018,$470,Bay City,MI,99,Good Deal,Labadie Toyota,4.1,None shown,No,,2026-09-20
+48197,100,91736dc1-ec0e-4f52-9c48-9354f5b3fa69,Camry,SE,2025,46970,27525,$497,Canton,MI,9,Good Deal,Victory Toyota Canton,4.5,None shown,Yes,2025 Award Finalist,2026-09-20
+48197,100,cb8da0d2-25b8-49fe-937e-377bd570ada7,Camry,LE,2026,29301,27608,$499,Canton,MI,9,Great Deal,Victory Toyota Canton,4.5,None shown,No,,2026-09-20
+48197,100,e18cd249-2d27-44e7-8273-4e353a663bb6,Camry,SE,2025,40113,29697,$537,Sylvania,OH,34,Good Deal,Dave White Acura,4.6,None shown,No,Price drop $201; 2025 Award Finalist,2026-09-20
+48197,100,86ec12b9-59a4-4c49-80bd-00a0309505ed,Camry,LE,2025,42997,26119,$472,Lansing,MI,57,Fair Deal,Spartan Toyota,4.6,None shown,No,Price drop $3.7K; 2025 Award Finalist,2026-09-20
+48197,100,9a65365b-dc3c-4af6-93cf-a92797708495,Camry,LE,2024,106859,22304,$403,Lansing,MI,57,Good Deal,Spartan Toyota,4.6,None shown,No,Price drop $677; American-Made Index,2026-09-20
+48197,100,37fc324e-be34-4800-b91e-cfbc2b09a282,Camry,SE,2025,59105,28108,$508,Bay City,MI,99,Good Deal,Labadie Toyota,4.1,None shown,No,Price drop $200; 2025 Award Finalist,2026-09-20
+48197,100,b2c6ebe0-3466-4e56-9979-e99519597710,Camry,LE,2024,23567,26403,$477,Canton,MI,9,Good Deal,Victory Toyota Canton,4.5,None shown,Yes,American-Made Index,2026-09-20
+48197,100,19d1d44a-f0d8-4812-a7a5-f68b31a08b13,Camry,SE,2026,2,37984,,,,,,Sunshine Toyota,,None shown,No,,2026-09-20
+48197,100,ff428fa9-ff4b-4d8b-b9eb-5d7cbac54ff8,Camry,SE,2026,2,34304,,,,,,Sunshine Toyota,,None shown,No,,2026-09-20
+48197,100,03d1ecfb-7488-4f18-9d81-f542dd9f183d,Camry,XLE,2026,4,43103,,,,,,Suburban Toyota of Troy,,None shown,No,,2026-09-20
+48197,100,7508329c-9ef8-40fa-a405-05ffa0981d35,Camry,SE,2026,4,34189,,,,,,Suburban Toyota of Troy,,None shown,No,,2026-09-20
+48197,100,a3f30de3-bc64-4890-94bb-b9edf0a4059f,Camry,SE,2026,2,34734,,,,,,Sunshine Toyota,,None shown,No,,2026-09-20
+48197,100,e02f0d26-7450-4250-9039-1bbd67bd446a,Camry,SE,2025,0,34233,,,,,,Page Toyota,,None shown,No,,2026-09-20
+48197,100,74dbd102-00e0-4b49-8568-47926b257521,Camry,SE,2025,0,36188,,,,,,Page Toyota,,None shown,No,,2026-09-20
+48197,100,87f252ba-a2ff-432b-b5a4-1a57397fb4c6,Camry,LE,2026,0,35177,,,,,,Spartan Toyota,,None shown,No,,2026-09-20
+48197,100,e22953cb-e192-4bcd-ba36-4dbfbcde6253,Camry,SE,2025,0,34033,,,,,,Page Toyota,,None shown,No,,2026-09-20
+48197,100,e1a9de6e-345f-49b1-8810-d33dd3251744,Camry,LE,2026,0,33513,,,,,,Spartan Toyota,,None shown,No,,2026-09-20
+48197,100,94ec8244-b126-45e3-a8f1-8bd4e4dd70f6,Camry,SE,2026,4,37010,,,,,,Suburban Toyota of Farmington Hills,,None shown,No,,2026-09-20
+48197,100,491e3c5e-d48b-43fd-bf3e-f60821d943ae,Camry,XSE,2026,3,42518,,,,,,Fox Toyota Volkswagen,,None shown,No,,2026-09-20
+48197,100,7cf26a83-3337-4f82-a411-c091bdfabb84,Camry,LE,2024,70063,23615,$427,Lansing,MI,57,Good Deal,Spartan Toyota,4.6,None shown,No,American-Made Index,2026-09-20
+48197,100,104acdb0-50e5-40d3-ad2b-605fdcfed8cf,Camry,SE,2025,54431,27304,$493,Lansing,MI,57,Good Deal,Spartan Toyota,4.6,None shown,No,Price drop $399; High Demand,2026-09-20
+48197,100,4932fdaa-faee-4d8e-b722-ba118385c5cd,Camry,LE,2025,60340,25734,$465,Lansing,MI,57,Fair Deal,Spartan Toyota,4.6,None shown,No,Price drop $2.5K; 2025 Award Finalist,2026-09-20
+48197,100,22121731-0282-412a-a7b0-1985d475c7ce,Camry,SE,2025,22322,31151,$563,Bay City,MI,99,Good Deal,Labadie Toyota,4.1,None shown,No,Price drop $100; 2025 Award Finalist,2026-09-20
+48197,100,2ba1b2b4-71ed-4075-8bf8-7a742e0cd8ec,Camry,LE,2025,53777,26850,$485,Lansing,MI,57,Good Deal,Spartan Toyota,4.6,None shown,No,2025 Award Finalist,2026-09-20
+48197,100,9467f171-56c3-4728-83f8-ab2bb1228bc8,Camry,SE,2015,95009,13497,$244,Hastings,MI,90,,Broadmoor Motors Hastings,,None shown,No,,2026-09-20
+48197,100,a733c1fa-d968-4b85-a309-3a0f50d79694,Camry,SE,2012,199353,6999,$126,Detroit,MI,33,,Top Gearz Auto Sales,,None shown,No,,2026-09-20
+48197,100,d6edfae7-444d-4183-ad8d-6416010b422c,Camry,SE,2022,34799,27905,$504,Wauseon,OH,52,,Jay’s GMC,,None shown,No,,2026-09-20
+48197,100,ba8eedf5-5287-4d17-864d-80d78a2b0324,Camry,XSE,2026,12072,37304,$674,Southfield,MI,25,,Page Toyota,4.5,None shown,No,Price drop $1K,2026-09-20
+48197,100,1e4b9bbe-d749-45df-8210-8d25fa56445a,Camry,SE,2021,55995,21995,$397,Redford,MI,23,High Demand,US 24 Auto Group - Redford,,None shown,No,,2026-09-20
+48197,100,09d908ac-fe01-4e16-a940-75236cff3329,Camry,XLE,2023,27320,28714,$519,$399 delivery from Fox Lake,IL,234,Good Deal,Toyota of Fox Lake,4.5,399,No,Price drop $189,2026-09-20
+48197,100,c569086f-231d-407a-9ff0-a52284e4e15b,Camry,XSE,2019,116817,19903,$360,$399 delivery from Fox Lake,IL,234,Good Deal,Toyota of Fox Lake,4.5,399,No,Price drop $1K,2026-09-20
+48197,100,4c2d9a60-30ec-4040-863e-c1b7aadfee7a,Camry,SE,2018,89453,17265,$312,Dexter,MI,16,Great Deal,LaFontaine Chevrolet of Dexter,4.8,None shown,No,,2026-09-20
+48197,100,033079f2-32cd-4a52-b4cc-b1ac17aa2607,Camry,XSE,2019,98800,18998,$343,Taylor,MI,19,High Demand,US 24 Auto Group - Taylor,,None shown,No,Price drop $1K,2026-09-20
+48197,100,004172c8-3db6-4e59-b2af-5f5300d403a4,Camry,LE,2015,98693,14700,$266,Garrett,IN,98,,Jim Stykemain Ford,,None shown,No,,2026-09-20
+48197,100,84ecded5-87e8-4f37-98ea-e378548dd1b0,Camry,SE,2025,52001,27804,$502,Southfield,MI,25,2025 Award Finalist,Page Toyota,4.5,None shown,No,,2026-09-20
+48197,100,47ab8542-0f89-498d-851b-c43d66ce927a,Camry,LE,2022,33760,26804,$484,Southfield,MI,25,,Page Toyota,4.5,None shown,Yes,,2026-09-20
+48197,100,89f2fcdd-bdd6-4c61-8330-537d7c0618ec,Camry,SE,2019,74245,19990,$361,Jackson,MI,43,High Demand,J&J Used Auto,,None shown,No,,2026-09-20
+48197,100,e1bb426f-2e46-40e7-b5f5-bc172217abe4,Camry,SE,2025,46045,27430,$496,Findlay,OH,80,2025 Award Finalist,Great Lakes Subaru,4.7,None shown,No,Price drop $340,2026-09-20
+48197,100,51d74696-d674-4c20-bbb3-f4c9a6f15497,Camry,XLE,2026,3850,41304,$746,Southfield,MI,25,,Page Toyota,4.5,None shown,No,,2026-09-20
+48197,100,9e245686-b49a-4b5d-bcc2-b6ed004c32e9,Camry,LE,2020,92867,17995,$325,Redford,MI,23,,US 24 Auto Group - Redford,,None shown,No,,2026-09-20
+48197,100,3f29bdd9-f48a-47ff-9841-944a1350983b,Camry,SE,2024,52558,25304,$457,Southfield,MI,25,American-Made Index,Page Toyota,4.5,None shown,Yes,High Demand,2026-09-20
+48197,100,c503c6f9-a1bb-4bb4-92f6-61afe946389f,Camry,SE,2018,109222,15566,$281,Bowling Green,OH,56,,Halleck Auto Sales,,None shown,No,,2026-09-20
+48197,100,1e507946-727c-4f5b-952e-4633ccae70a5,Camry,SE,2019,88278,19900,$360,Kalamazoo,MI,98,,Motorcarsonline.com Kalamazoo,1.6,None shown,No,,2026-09-20
+48197,100,cfe229dd-5d38-4966-8e0b-51321a046dbd,Camry,XLE,2026,0,38253,,,,,,Suburban Toyota of Farmington Hills,,None shown,No,,2026-09-20
+48197,100,d30a1ee3-a122-4d60-b707-90d0adf639a6,Camry,XLE,2026,0,39094,,,,,,Golling Toyota of Warren,,None shown,No,,2026-09-20
+48197,100,e7880792-bef8-4d36-88a5-d84fd7aad88c,Camry,LE,2026,0,34093,,,,,,Page Toyota,,None shown,No,,2026-09-20
+48197,100,24cc539b-d193-4ed8-bd5b-c4b43e22d2d7,Camry,LE,2025,0,31669,,,,,,Page Toyota,,None shown,No,,2026-09-20
+48197,100,d1591a37-eb00-4794-82b6-4da7dd06f36f,Camry,SE,2026,0,37217,,,,,,Spartan Toyota,,None shown,No,,2026-09-20
+48197,100,f13f5ce0-b48c-48ca-96ab-287d76b02f79,Camry,SE,2026,0,34933,,,,,,Spartan Toyota,,None shown,No,,2026-09-20
+48197,100,6d72f110-83c2-41fa-8db5-0668b9eb9788,Camry,SE,2026,0,35965,,,,,,Spartan Toyota,,None shown,No,,2026-09-20
+48197,100,483aff8d-bb2f-42bf-83b2-9ccea71ffffc,Camry,SE,2026,0,36002,,,,,,Spartan Toyota,,None shown,No,,2026-09-20
+48197,100,625bfb2a-36e7-4701-a9d9-c77255f0627e,Camry,XLE,2026,0,42288,,,,,,Spartan Toyota,,None shown,No,,2026-09-20
+48197,100,2f838af4-ec35-412a-8295-007e5a538f4a,Camry,SE,2026,4,35239,,,,,,Suburban Toyota of Troy,,None shown,No,,2026-09-20
+48197,100,12722675-3bfe-40d6-a31d-e60e47da52b0,Camry,SE,2026,0,34657,,,,,,Spartan Toyota,,None shown,No,,2026-09-20
+48197,100,897ff5ac-b2f5-4fbd-954f-7b2308854cef,Camry,SE,2026,0,37638,,,,,,Spartan Toyota,,None shown,No,,2026-09-20
+48197,100,743ee28c-7e63-4bca-83c6-df0fde6ebc31,Camry,SE,2025,46037,27554,$498,Southfield,MI,25,2025 Award Finalist,Page Toyota,4.5,None shown,No,Price drop $750,2026-09-20
+48197,100,72bf6946-c7f3-4822-b511-7b883212bb0c,Camry,SE,2021,61246,23294,$421,Bay City,MI,98,Good Deal,Labadie Buick GMC,3.2,None shown,No,,2026-09-20
+48197,100,9a976cab-f3ab-4663-9a67-6fbdc5111dbe,Camry,XSE,2018,104755,20152,$364,Woodville,OH,46,Good Deal,Rouen Chrysler Jeep Dodge Ram,3.0,None shown,No,Price drop $238,2026-09-20
+48197,100,06c77fad-3a6e-40ff-9b0f-4f7a9118e95b,Camry,SE,2017,107800,13998,$253,Maumee,OH,43,,Price Pro,3.5,None shown,No,,2026-09-20
+48197,100,3aac660f-49bc-48f0-8eaf-796888e69907,Camry,SE,2026,800,34500,$623,Brighton,MI,28,,Conely Auto Sales,,None shown,No,,2026-09-20
+48197,100,d8c74b09-f013-42c4-87b8-912300b9f9b2,Camry,SE,2018,61333,19995,$361,Wayne,MI,16,High Demand,Road Runner Auto Sales,3.8,None shown,No,,2026-09-20
+48197,100,3ec4abf6-49b9-4bf1-b81b-281a64faa1a3,Camry,SE,2018,76547,18500,$334,Lansing,MI,57,High Demand,Motorcarsonline.com Lansing,4.3,None shown,No,,2026-09-20
+48197,100,959d4d3e-5d4d-4ba2-baa9-ce7f2e1834f9,Camry,SE,2024,56137,26304,$475,Southfield,MI,25,American-Made Index,Page Toyota,4.5,None shown,Yes,High Demand,2026-09-20
+48197,100,877ed49b-2fd1-46a4-a66e-45a7b2f1acd6,Camry,XSE,2026,434,39700,$717,Lansing,MI,57,,Motorcarsonline.com Lansing,4.3,None shown,No,,2026-09-20
+48197,100,783e7dc1-9eac-45d2-aa9e-de045a431e8d,Camry,LE,2025,19693,28500,$515,Brighton,MI,28,2025 Award Finalist,Conely Auto Sales,,None shown,No,,2026-09-20
+48197,100,0378220e-653a-4628-9807-e45d75014350,Camry,SE,2024,31200,28393,$513,$399 delivery from Milford,OH,212,Good Deal,Crossroads Car and Truck,4.2,399,No,American-Made Index,2026-09-20
+48197,100,9263ae67-b49d-453f-9599-7f0ff4b2db2a,Camry,LE,2026,21016,30995,$560,$399 delivery from Palos Hills,IL,218,Good Deal,Baha Auto Group,4.0,399,No,,2026-09-20
+48197,100,ed82f3a4-e693-4273-ba5e-a8a5ccb3ce1e,Camry,LE,2024,55788,23829,$431,Grand Blanc Charter Township,MI,52,Good Deal,Al Serra Auto Plaza,4.5,None shown,Yes,Price drop $362; American-Made Index,2026-09-20
+48197,100,12730228-4ae3-4a00-9888-80b7b074a821,Camry,XSE,2021,71639,25280,$457,Okemos,MI,54,Good Deal,Serra Auto Campus,2.6,None shown,No,Price drop $1K,2026-09-20
+48197,100,5ff01f96-f66d-4019-9c76-7b4a3c8a707b,Camry,SE,2021,53782,20853,$377,Michigan Center,MI,37,Great Deal,Monster Motors,2.7,None shown,No,Price drop $226,2026-09-20
+48197,100,33277400-4273-4ef4-b998-e2891b78705c,Camry,LE,2020,46160,20279,$366,Michigan Center,MI,37,Great Deal,Monster Motors,2.7,None shown,No,Price drop $900,2026-09-20
+48197,100,2fc32b44-e9f7-4583-9946-5eb39eaf256a,Camry,XSE,2018,39545,23094,$417,Michigan Center,MI,37,Good Deal,Monster Motors,2.7,None shown,No,High Demand,2026-09-20
+48197,100,c6facd75-09ba-4b82-9200-7c0dd1e54a63,Camry,TRD,2020,88758,25280,$457,Okemos,MI,54,Great Deal,Serra Auto Campus,2.6,None shown,No,Price drop $863,2026-09-20
+48197,100,301d9ca2-b63e-47ae-aa3f-0004a18ac8a1,Camry,LE,2025,55598,26487,$479,Jackson,MI,39,Good Deal,Art Moehn Chevrolet,3.3,None shown,No,Price drop $304; 2025 Award Finalist,2026-09-20
+48197,100,5ca93fdc-0867-4e81-b90e-6ce7a6a20a24,Camry,LE,2025,70213,24989,$452,Jackson,MI,39,2025 Award Finalist,Art Moehn Honda,,None shown,No,Price drop $500,2026-09-20
+48197,100,1ac5d524-276c-4eb2-94fd-b5dfcb92c728,Camry,XSE,2024,17116,33280,$601,Okemos,MI,54,Good Deal,Serra Auto Campus,2.6,None shown,No,American-Made Index,2026-09-20
+48197,100,f4de2883-98d1-4d71-9a90-86af1b5a6d9b,Camry,SE,2022,59003,23592,$426,Rochester Hills,MI,42,Fair Deal,Fox Toyota Volkswagen,4.8,None shown,No,,2026-09-20
+48197,100,96e92c79-4e9a-43f4-a55b-6bdb17f98ea7,Camry,LE,2025,58443,25947,$469,Jackson,MI,39,Good Deal,Art Moehn Chevrolet,3.3,None shown,No,Price drop $304; 2025 Award Finalist,2026-09-20
+48197,100,6f3405a8-580d-41c0-8fd0-3559fade2236,Camry,XLE,2018,65087,20156,$364,Michigan Center,MI,37,Good Deal,Monster Motors,2.7,None shown,No,,2026-09-20
+48197,100,ee0e641e-3a85-4ce1-8fed-2e42a7dde90c,Camry,XLE,2026,0,40606,,,,,,Suburban Toyota of Farmington Hills,,None shown,No,,2026-09-20
+48197,100,63c3bad0-923f-462e-ab38-05b605594b56,Camry,SE,2026,0,39086,,,,,,Spartan Toyota,,None shown,No,,2026-09-20
+48197,100,860a6826-65b7-4f3a-a051-253921b626aa,Camry,SE,2026,0,36987,,,,,,Spartan Toyota,,None shown,No,,2026-09-20
+48197,100,6ec48753-f16a-406a-ab00-5ddfcf2a3484,Camry,SE,2026,0,35627,,,,,,Spartan Toyota,,None shown,No,,2026-09-20
+48197,100,5fe32ef6-8f8a-4bc0-86e8-4e80c24dfb87,Camry,LE,2026,0,34878,,,,,,Labadie Toyota,,None shown,No,,2026-09-20
+48197,100,10228529-366d-4da7-a7a4-f261bc39bfe2,Camry,SE,2026,0,33774,,,,,,Szott M-59 Toyota,,None shown,No,,2026-09-20
+48197,100,32974aed-8571-439a-aa55-881c7efce2df,Camry,XLE,2026,0,43174,,,,,,Victory Toyota Canton,,None shown,No,,2026-09-20
+48197,100,1ace2b41-e8b0-48df-b8d4-dfabbe86506b,Camry,SE,2026,0,35022,,,,,,Spartan Toyota,,None shown,No,,2026-09-20
+48197,100,d066d524-f5e6-426d-86f9-9db7588164c0,Camry,SE,2026,0,35328,,,,,,Spartan Toyota,,None shown,No,,2026-09-20
+48197,100,98c43567-245c-4a28-b0ec-a78063e3dfa5,Camry,LE,2026,0,33493,,,,,,Spartan Toyota,,None shown,No,,2026-09-20
+48197,100,25a26afa-f0ac-45e8-851d-6cbdec20e049,Camry,XSE,2026,0,41019,,,,,,Szott M-59 Toyota,,None shown,No,,2026-09-20
+48197,100,6928daac-781d-4b42-a4b1-36dd88eef2a9,Camry,SE,2026,4,34888,,,,,,Suburban Toyota of Farmington Hills,,None shown,No,,2026-09-20
+48197,100,5e7bc354-4ad6-41e9-b007-679f81bf945a,Camry,XSE,2026,434,39700,$717,Kalamazoo,MI,98,,Motorcarsonline.com Kalamazoo,1.6,None shown,No,,2026-09-20
+48197,100,d0ae0f7c-4ac9-4941-9afb-3fb190b280e3,Camry,SE,2026,11561,32700,$591,Jackson,MI,39,,Seymour Ford Lincoln,4.8,None shown,Yes,,2026-09-20
+48197,100,86cf6a2b-1fbd-4293-bd76-9fd6edeeab6a,Camry,SE,2024,88067,25390,$459,Archbold,OH,59,American-Made Index,Terry Henricks Ford,,None shown,Yes,,2026-09-20
+48197,100,92d22348-e214-4ae8-b96f-81ed33d83df4,Camry,,1999,137586,3275,$59,Ann Arbor,MI,11,Great Deal,Suburban Chevrolet Cadillac of Ann Arbor,4.4,None shown,No,,2026-09-20
+48197,100,01ed6d80-5fc6-4b71-9a5d-2524734566fc,Camry,LE,2011,218433,5302,$96,Farmington Hills,MI,22,Fair Deal,Suburban Toyota of Farmington Hills,4.9,None shown,No,Price drop $510,2026-09-20
+48197,100,b30ffed7-7967-489a-9e75-c33b8b46353d,Camry,SE,2026,95,33128,$599,Farmington Hills,MI,22,,Suburban Toyota of Farmington Hills,4.9,None shown,No,Price drop $879,2026-09-20
+48197,100,4868d8c1-1f31-4b08-8e16-503ce39685f0,Camry,SE,2026,15,37893,$685,Southfield,MI,25,,Page Toyota,4.5,None shown,No,,2026-09-20
+48197,100,183ca9fd-8485-4a79-a651-b84541009383,Camry,SE,2007,195000,3900,$70,Deer Creek,MI,37,,,,None shown,No,,2026-09-20
+48197,100,ee64b2e5-53b9-4a86-a66e-167a10ce4921,Camry,LE,2022,120300,16500,$298,Perrysburg,OH,47,,,,None shown,No,,2026-09-20
+48197,100,6ff8ffc6-f888-4d63-a990-77c696486fdb,Camry,LE,2004,250557,3280,$59,Okemos,MI,54,Great Deal,Serra Auto Campus,2.6,None shown,No,,2026-09-20
+48197,100,bf6dcd03-73c2-4dc0-9d3a-c1cf9531c3ea,Camry,XSE,2022,71531,28272,$511,$267 delivery from Elmhurst,IL,223,Good Deal,Elmhurst Chrysler Dodge Jeep Ram,4.0,267,No,,2026-09-20
+48197,100,21d58065-c369-4c18-8bd5-62f8a2bb2968,Camry,SE,2025,48970,27077,$489,$466 delivery from Calumet City,IL,207,Good Deal,Advantage Toyota of River Oaks,4.5,466,Yes,Price drop $1.4K; 2025 Award Finalist,2026-09-20
+48197,100,ed82f3a4-e693-4273-ba5e-a8a5ccb3ce1e,Camry,LE,2024,55788,23829,$431,Grand Blanc Charter Township,MI,52,Good Deal,Al Serra Auto Plaza,4.5,None shown,Yes,Price drop $362; American-Made Index,2026-09-20
+48197,100,b427d00d-63d1-4376-b7f5-d5a4b7e99be4,Camry,SE,2022,62378,20275,$366,Chesaning,MI,74,,Showcase Auto Sales LLC,2.4,None shown,No,,2026-09-20
+48197,100,ea0b1ada-f13a-49f3-aca8-eb5a936f98fd,Camry,LE,2011,62572,11384,$206,Elyria,OH,96,Great Deal,Ohio Car Mart,,None shown,No,Price drop $500,2026-09-20
+48197,100,898a27d6-5058-49f5-9d72-e0f917f14ddf,Camry,XSE,2025,11509,38311,$692,Farmington Hills,MI,22,Good Deal,Suburban Toyota of Farmington Hills,4.9,None shown,No,2025 Award Finalist,2026-09-20
+48197,100,5bf0426e-2978-43c2-af1a-44edd50363c9,Camry,SE,2026,95,33128,$599,Farmington Hills,MI,22,,Suburban Toyota of Farmington Hills,4.9,None shown,Yes,Price drop $879,2026-09-20
+48197,100,70e42042-d8c3-46a3-9d7e-6ce005a843d5,Camry,SE,2026,8,33134,$599,Farmington Hills,MI,22,,Suburban Toyota of Farmington Hills,4.9,None shown,No,Price drop $545,2026-09-20
+48197,100,f74e4098-9161-45e0-ace2-54f4581e97a1,Camry,SE,2024,30322,27813,$503,Farmington Hills,MI,22,Good Deal,Suburban Toyota of Farmington Hills,4.9,None shown,Yes,American-Made Index,2026-09-20
+48197,100,9c5eb3ff-9c33-4d7a-9c62-481675800b75,Camry,SE,2026,8,33458,$605,Farmington Hills,MI,22,,Suburban Toyota of Farmington Hills,4.9,None shown,No,Price drop $888,2026-09-20
+48197,100,cf082125-2950-4049-945b-b4f91a416b53,Camry,LE,2015,41301,17812,$322,Farmington Hills,MI,22,Great Deal,Suburban Toyota of Farmington Hills,4.9,None shown,No,High Demand,2026-09-20
+48197,100,5f70579c-6463-4afb-beb5-fbdb8d52d581,Camry,SE,2026,800,,,Brighton,MI,28,,Conely Auto Sales,,None shown,No,,2026-09-20
+48197,100,ff4752fe-01f9-4133-8aed-1f2e638f5d30,Camry,XLE,2018,62787,19292,$349,Bloomfield Hills,MI,34,Great Deal,Page Honda of Bloomfield,4.5,None shown,No,High Demand,2026-09-20
+48197,100,80b428f7-d73f-4085-b711-9313fcaba29b,Camry,SE,2025,18022,31027,$561,Troy,MI,34,Good Deal,Suburban Toyota of Troy,4.7,None shown,No,Price drop $579; 2025 Award Finalist,2026-09-20
+48197,100,ee65eb48-c050-4548-ad4e-1535e9b6818d,Camry,SE,2026,0,38743,,,,,,Spartan Toyota,,None shown,No,,2026-09-20
+48197,100,f48270d0-7aa0-48ed-9733-5d9f06d17dbe,Camry,LE,2026,10,32893,,,,,,Suburban Toyota of Farmington Hills,,None shown,No,,2026-09-20
+48197,100,70c7b2e2-4ab3-4269-9b5a-14a49528e926,Camry,LE,2026,0,33053,,,,,,Labadie Toyota,,None shown,No,,2026-09-20
+48197,100,edb988de-57e9-4362-ba6d-1be31597b0a9,Camry,LE,2026,0,33188,,,,,,Labadie Toyota,,None shown,No,,2026-09-20
+48197,100,a1c99296-ed36-4337-a48e-1297674d334a,Camry,SE,2026,0,35032,,,,,,Golling Toyota of Warren,,None shown,No,,2026-09-20
+48197,100,e8c6d2a5-a02c-4e5f-af39-26a1cbc18d84,Camry,XLE,2026,0,37605,,,,,,Jim White Toyota,,None shown,No,,2026-09-20
+48197,100,0743c4c2-27c0-4eea-95f3-943588a0a251,Camry,LE,2026,0,32384,,,,,,Jim White Toyota,,None shown,No,,2026-09-20
+48197,100,53540bd1-ace7-423f-9fe6-0debfc19841d,Camry,SE,2025,0,33017,,,,,,Page Toyota,,None shown,No,,2026-09-20
+48197,100,c28cc7d0-da89-4524-9d32-f8d10e93279a,Camry,LE,2026,0,32739,,,,,,Victory Toyota Canton,,None shown,No,,2026-09-20
+48197,100,4ece26d0-23c0-4f7a-94cb-729da5df500a,Camry,XSE,2026,0,42374,,,,,,Victory Toyota Canton,,None shown,No,,2026-09-20
+48197,100,a4579014-6f9e-4bd8-b8d4-c03f983ec5d5,Camry,SE,2026,0,34431,,,,,,Victory Toyota Canton,,None shown,No,,2026-09-20
+48197,100,3fadd377-35f6-437d-9f89-7c93c98e4e5b,Camry,SE,2026,0,36419,,,,,,Victory Toyota Canton,,None shown,No,,2026-09-20
+48197,100,33e61f72-0c34-4a86-b51d-665b3b2f0d99,Camry,SE,2013,143228,12184,$220,Troy,MI,34,,Suburban Toyota of Troy,4.7,None shown,No,,2026-09-20
+48197,100,2f29b8e8-f72e-4347-bc0c-31d86823a1d6,Camry,SE,2023,81704,22990,$415,Troy,MI,34,Good Deal,Suburban Toyota of Troy,4.7,None shown,No,,2026-09-20
+48197,100,f815ee2a-3cb4-4bc4-97ed-ac7121d44d06,Camry,XSE,2020,76866,23958,$433,Troy,MI,34,Good Deal,Suburban Toyota of Troy,4.7,None shown,No,,2026-09-20
+48197,100,7a7c1194-0100-453a-a0a9-1e2d89ec4526,Camry,LE,2024,63267,24524,$443,Troy,MI,34,Good Deal,Suburban Toyota of Troy,4.7,None shown,No,Price drop $580; American-Made Index,2026-09-20
+48197,100,0d409aee-7c0a-4237-8773-a9d080438799,Camry,SE,2026,3859,33113,$598,Troy,MI,34,Good Deal,Suburban Toyota of Troy,4.7,None shown,No,,2026-09-20
+48197,100,1fca6db9-7d29-48bb-8429-2a7a8be0e228,Camry,SE,2025,32710,29032,$525,Troy,MI,34,Good Deal,Suburban Toyota of Troy,4.7,None shown,No,Price drop $1.4K; 2025 Award Finalist,2026-09-20
+48197,100,f2fcd053-3a91-4475-9cbe-35a1143da2f8,Camry,SE,2023,184851,17613,$318,Troy,MI,34,Good Deal,Suburban Toyota of Troy,4.7,None shown,No,,2026-09-20
+48197,100,0c507ee6-ab1c-4a84-94fe-9551056ea612,Camry,LE,2005,40291,9313,$168,Waterford,MI,34,Great Deal,Suburban Ford of Waterford,4.1,None shown,No,,2026-09-20
+48197,100,22494266-c905-414b-b7f1-bbd7c1a09ef4,Camry,LE,2020,80760,18990,$343,Toledo,OH,37,High Demand,Yark Chrysler Dodge Jeep Ram,4.5,None shown,No,,2026-09-20
+48197,100,78788dd8-177e-4f6d-87c2-add88e6a0616,Camry,LE,2020,70217,0,$0,Michigan Center,MI,37,,Monster Motors,2.7,None shown,No,,2026-09-20
+48197,100,2cb01348-a25d-4a54-b901-65638c3649bb,Camry,SE,2023,53690,26408,$477,$399 delivery from Fox Lake,IL,234,Good Deal,Toyota of Fox Lake,4.5,399,No,Price drop $495,2026-09-20
+48197,100,46590682-2f45-4f7d-9bf9-db6e99f61aac,Camry,XLE,2025,28064,35898,$649,$219 delivery from Des Plaines,IL,219,Good Deal,Jidd Motors Mitsubishi,4.4,219,No,2025 Award Finalist,2026-09-20
+48197,100,c9efce2a-6c5a-4995-93a8-42d6562a0b55,Camry,LE,2025,13458,26343,$476,Bedford,OH,121,Great Deal,North Coast Mitsubishi Bedford,4.6,None shown,No,Price drop $598; 2025 Award Finalist,2026-09-20
+48197,100,4f0a2c75-1d02-4c1b-9802-2a045be82e49,Camry,XLE,2026,5548,37049,$670,Dublin,OH,148,Good Deal,Tansky Sawmill Toyota,4.4,None shown,No,Price drop $129,2026-09-20
+48197,100,ceacc5ca-5ef7-4b2f-a03d-1dd08b38c0b7,Camry,SE,2023,73866,20347,$368,Streetsboro,OH,134,Great Deal,Kia of Streetsboro,4.6,None shown,No,Price drop $400,2026-09-20
+48197,100,f2d3a707-1bea-4cfd-b2ed-1213fa1c28d4,Camry,SE,2024,33743,31438,$568,Brunswick,OH,116,Good Deal,Brunswick Auto Mart,4.7,None shown,No,American-Made Index,2026-09-20
+48197,100,5e5e7853-e782-430f-8dad-c1d2b48d2f46,Camry,SE,2014,151764,10391,$188,Bedford,OH,121,Good Deal,Toyota of Bedford,4.7,None shown,No,,2026-09-20
+48197,100,1055ba48-770b-4ddb-9587-8990679c0c9a,Camry,LE,2023,61497,20639,$373,Cleveland,OH,112,Good Deal,North Coast Mitsubishi West Cleveland,4.7,None shown,No,Price drop $300,2026-09-20
+48197,100,cdd08a91-f6e3-4514-83b7-63dea1959071,Camry,LE,2023,50753,24241,$438,Kent,OH,137,Good Deal,Toyota of Kent,4.9,None shown,No,Price drop $704,2026-09-20
+48197,100,67a81959-2ced-4b71-ac4b-1b4496e48aa8,Camry,XSE,2024,62963,27437,$496,Akron,OH,136,Good Deal,Ken Ganley Toyota Akron,4.7,None shown,Yes,American-Made Index,2026-09-20
+48197,100,d81754df-fe4c-4146-8f17-d9ff6a1b87e3,Camry,SE,2017,91331,15948,$288,Mentor,OH,124,Good Deal,Honda of Mentor,4.9,None shown,No,High Demand,2026-09-20
+48197,100,69fa1d80-3a51-49e2-ae0f-4cc7965644d3,Camry,SE,2026,5322,34253,$619,Akron,OH,134,Fair Deal,Great Lakes Honda,4.6,None shown,No,Price drop $780,2026-09-20
+48197,100,740194fe-9bc4-4526-b545-41545e1ae258,Camry,SE,2020,92823,19821,$358,Mentor,OH,125,Good Deal,Ken Ganley Kia Mentor,4.6,None shown,No,Price drop $215,2026-09-20
+48197,100,b70c5350-c416-488d-a029-acc47fd2adf3,Camry,LE,2023,18569,28373,$513,Brook Park,OH,110,Fair Deal,Victory Toyota of Brook Park,4.7,None shown,Yes,,2026-09-20

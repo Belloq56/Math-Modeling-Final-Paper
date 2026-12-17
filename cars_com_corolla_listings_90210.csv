@@ -1,0 +1,913 @@
+﻿Query Location Zip,Search Radius (miles),Listing ID,Car Base Model,Trim Level,Year,Mileage,Price,Estimated Monthly Payment,City,State,Distance from Central Location (mi),Deal Indicator,Dealership,Dealership Rating,Delivery Charge,Certified Pre-Owned,Notes,Date Extracted
+90210,100,272dbadf-929d-4eee-aa50-fb29b011e4f1,Corolla,S Plus,2016,118065,12985,$243,Los Angeles,CA,10,Good Deal,Nissan of Downtown L.A.,4.7,None shown,No,Price drop $305,2026-09-20
+90210,100,7c854a10-b0c4-47b4-a0a2-53f957caeeec,Corolla,LE,2023,79221,20052,$375,Lancaster,CA,43,Good Deal,Toyota of Lancaster,4.4,None shown,Yes,,2026-09-20
+90210,100,e7ed186e-1328-4ef6-93ef-df9b05db5eed,Corolla,LE,2025,51225,21621,$405,Lancaster,CA,43,Good Deal,Toyota of Lancaster,4.4,None shown,Yes,Price drop $373,2026-09-20
+90210,100,26d0ec94-ce07-4ecc-a03c-5255951e41e2,Corolla,LE,2024,51410,19995,$374,Cerritos,CA,25,Good Deal,AutoNation Toyota Cerritos,4.8,None shown,No,High Demand,2026-09-20
+90210,100,f368c3e9-c8c3-43f8-962c-0a4e1c81e92f,Corolla,LE,2018,85104,15470,$289,Valencia,CA,24,Good Deal,Valencia BMW,4.6,None shown,No,Price drop $528; High Demand,2026-09-20
+90210,100,d83aa5b0-1667-4659-97b9-6a76246ec3bb,Corolla,XLE,2018,88955,16266,$304,Santa Clarita,CA,24,Good Deal,AutoNation Chrysler Dodge Jeep Ram Valencia,4.3,None shown,No,Price drop $1.2K,2026-09-20
+90210,100,4a2056d2-4561-444d-bfaa-d71892234e95,Corolla,LE,2019,69795,17895,$335,Bakersfield,CA,93,Good Deal,DriveTime of Bakersfield,5.0,None shown,No,,2026-09-20
+90210,100,479dbee4-c4a1-403d-9718-63dd7f66e70f,Corolla,S,2011,102853,11084,$207,Carlsbad,CA,92,Fair Deal,AutoNation Mazda Carlsbad,4.8,None shown,No,High Demand,2026-09-20
+90210,100,e8928bdb-8d85-4ff2-b627-e42baee1c555,Corolla,SE,2024,54772,21080,$394,Hemet,CA,84,Great Deal,Pedder Nissan,4.6,None shown,No,,2026-09-20
+90210,100,286e8ee1-2b1d-499d-a0dc-4e10a9099fd7,Corolla,LE,2024,31612,21084,$395,Los Angeles,CA,10,Good Deal,Porsche Downtown LA,5.0,None shown,No,,2026-09-20
+90210,100,ccb5e212-07d0-4e8a-85b1-cae26ef160e7,Corolla,XSE,2018,95878,17650,$330,Tustin,CA,44,Good Deal,AutoNation INFINITI Tustin,3.9,None shown,No,Price drop $340,2026-09-20
+90210,100,cae5a0bd-98a7-465f-986a-3d3c9b7f575e,Corolla,SE,2026,83,28473,,,,,,Toyota of Santa Barbara,,None shown,No,,2026-09-20
+90210,100,9ec968c5-980c-426a-a9e3-c0f14961a3e5,Corolla,XSE,2026,2,31643,,,,,,Toyota of Santa Barbara,,None shown,No,,2026-09-20
+90210,100,5f46d693-6629-4d2d-8bff-39ee1e0ff772,Corolla,XSE,2026,6,30063,,,,,,AutoNation Toyota Irvine,,None shown,No,,2026-09-20
+90210,100,90b33c23-dde1-406e-af0f-bb42572181ee,Corolla,LE,2026,0,24851,,,,,,Tustin Toyota,,None shown,No,,2026-09-20
+90210,100,b99807a9-194f-45da-bec8-e224370d69f3,Corolla,XSE,2026,5,32903,,,,,,Toyota of Lancaster,,None shown,No,,2026-09-20
+90210,100,3c01cd99-ff3e-42fb-83b1-285647f718e8,Corolla,XSE,2026,0,32640,,,,,,Beach Cities Toyota,,None shown,No,,2026-09-20
+90210,100,7ecc1833-80b7-434e-9e50-a15c7bab1cf4,Corolla,XSE,2026,10,30562,,,,,,AutoNation Toyota Irvine,,None shown,No,,2026-09-20
+90210,100,2c42b63d-a44b-46cd-bca4-ab4f3e6de514,Corolla,L,2026,0,41984,,,,,,Northridge Toyota,,None shown,No,,2026-09-20
+90210,100,ef981d44-7c17-4930-ab3e-1f52540fe24c,Corolla,L,2026,51,42258,,,,,,Claremont Toyota,,None shown,No,,2026-09-20
+90210,100,b260928f-f114-4880-b5c9-fb61878d526f,Corolla,XSE,2026,5,31768,,,,,,Wondries Toyota,,None shown,No,,2026-09-20
+90210,100,7dba6229-a618-4fb2-b05c-679f61dc54ea,Corolla,LE,2026,6,26413,,,,,,Toyota of Santa Barbara,,None shown,No,,2026-09-20
+90210,100,e8234f56-ac54-4856-a271-c0d9cde81bc8,Corolla,L,2026,10,42864,,,,,,AutoNation Toyota Buena Park,,None shown,No,,2026-09-20
+90210,100,c3254e13-5ada-44de-847c-bd10ff6261bc,Corolla,SE,2019,56620,17985,$337,Costa Mesa,CA,41,Good Deal,Orange Coast Chrysler Jeep Dodge Ram Fiat,3.9,None shown,No,High Demand,2026-09-20
+90210,100,272dbadf-929d-4eee-aa50-fb29b011e4f1,Corolla,S Plus,2016,118065,12985,$243,Los Angeles,CA,10,Good Deal,Nissan of Downtown L.A.,4.7,None shown,No,Price drop $305,2026-09-20
+90210,100,bc6456e9-7d5d-4d90-9203-874368b4c2b9,Corolla,LE,2019,87049,15478,$290,Newport Beach,CA,45,Good Deal,Fletcher Jones Motorcars,4.4,None shown,No,Price drop $501,2026-09-20
+90210,100,4a3a6e1d-72ea-4627-b4ba-ec5498030c80,Corolla,LE,2024,48563,20080,$376,Hemet,CA,84,Good Deal,Pedder Nissan,4.6,None shown,No,High Demand,2026-09-20
+90210,100,7c854a10-b0c4-47b4-a0a2-53f957caeeec,Corolla,LE,2023,79221,20052,$375,Lancaster,CA,43,Good Deal,Toyota of Lancaster,4.4,None shown,Yes,,2026-09-20
+90210,100,ad2a4604-ac29-461d-a3fb-c96897ebf7d0,Corolla,LE,2018,106441,14499,$271,Alhambra,CA,16,Good Deal,Wondries Toyota,4.5,None shown,No,High Demand,2026-09-20
+90210,100,1f66589d-c59b-4cb9-b119-016d1f9b964e,Corolla,LE,2019,81943,15809,$296,Huntington Beach,CA,38,Good Deal,Norm Reeves Honda SuperstoreHuntington Beach,4.8,None shown,No,Price drop $2.3K,2026-09-20
+90210,100,4a3a6e1d-72ea-4627-b4ba-ec5498030c80,Corolla,LE,2024,48563,20080,$376,Hemet,CA,84,Good Deal,Pedder Nissan,4.6,None shown,No,High Demand,2026-09-20
+90210,100,84bbcae8-be89-4a38-bce7-00abc6be708f,Corolla,LE,2024,73200,21717,$406,Manhattan Beach,CA,15,Fair Deal,Manhattan Beach Toyota,4.8,None shown,Yes,,2026-09-20
+90210,100,50342358-9a35-4247-9c79-f8043e2ada99,Corolla,LE,2024,62205,19880,$372,Hemet,CA,84,Good Deal,Pedder Nissan,4.6,None shown,No,Price drop $200,2026-09-20
+90210,100,15fb1d63-3e3d-4803-a8c9-dd884fbb9b35,Corolla,LE,2023,75309,19910,$373,Westminster,CA,35,Fair Deal,Beach Cities Toyota,4.6,None shown,No,,2026-09-20
+90210,100,86aa3d5c-2208-4373-98fd-790b9f1b2c8f,Corolla,Nightshade,2024,30175,24998,$468,Free delivery to Burbank,CA,9,Good Deal,CarMax Kearny Mesa,4.4,0,No,,2026-09-20
+90210,100,ea931cfa-5c46-496e-a469-10a9c98b00ee,Corolla,SE,2018,87868,17998,$337,Free delivery to Burbank,CA,9,,CarMax Kearny Mesa,4.4,0,No,,2026-09-20
+90210,100,4c6edafd-62ef-4524-9d40-0358ffcdde43,Corolla,SE,2022,39436,18987,$355,Pacoima,CA,11,Great Deal,Karplus Warehouse Inc.,4.4,None shown,No,,2026-09-20
+90210,100,b7c8a96c-daee-4f74-86fe-66493e8713d1,Corolla,LE,2024,47355,21466,$402,Hemet,CA,86,Good Deal,Hemet Chrysler Dodge Jeep Ram,4.0,None shown,No,,2026-09-20
+90210,100,9777cc74-40fb-46d2-a70d-07c3ead6d83b,Corolla,LE,2024,54001,21842,$409,Lancaster,CA,43,Good Deal,Toyota of Lancaster,4.4,None shown,Yes,High Demand,2026-09-20
+90210,100,973b5f76-a69d-48a6-91c0-6dfa8d350ab5,Corolla,SE,2025,4833,25622,$479,Temecula,CA,84,Good Deal,Temecula Hyundai,4.6,None shown,No,,2026-09-20
+90210,100,b7c8a96c-daee-4f74-86fe-66493e8713d1,Corolla,LE,2024,47355,21466,$402,Hemet,CA,86,Good Deal,Hemet Chrysler Dodge Jeep Ram,4.0,None shown,No,,2026-09-20
+90210,100,22a10007-3af3-4e6d-98dc-62872fd4a835,Corolla,LE,2024,41218,20122,$377,Los Angeles,CA,10,Great Deal,Kia Downtown Los Angeles,4.3,None shown,No,,2026-09-20
+90210,100,9235d011-9eee-4667-9065-70e3aa7b2a2b,Corolla,LE,2024,69346,18084,$338,Anaheim,CA,37,Good Deal,Hardin Buick GMC,4.6,None shown,No,,2026-09-20
+90210,100,e4ce6d8a-91a8-40dc-89be-cb2bda109cd1,Corolla,LE,2020,69315,17985,$337,Los Angeles,CA,5,Good Deal,North Hollywood Toyota,4.5,None shown,No,High Demand,2026-09-20
+90210,100,e8928bdb-8d85-4ff2-b627-e42baee1c555,Corolla,SE,2024,54772,21080,$394,Hemet,CA,84,Great Deal,Pedder Nissan,4.6,None shown,No,,2026-09-20
+90210,100,36b3b4a1-0213-4139-90d0-b49c5bac327b,Corolla,LE,2025,33610,21785,$408,Claremont,CA,40,Good Deal,Claremont Toyota,4.3,None shown,Yes,Price drop $200,2026-09-20
+90210,100,1c5fa8e2-2351-45e9-82d9-40a09b228e1d,Corolla,LE,2023,33307,22162,$415,Huntington Beach,CA,36,Fair Deal,Huntington Beach Chrysler Dodge Jeep Ram,4.5,None shown,No,High Demand,2026-09-20
+90210,100,435b012b-bb62-4a1b-98fc-c14d21ac246d,Corolla,LE,2024,30449,22621,$423,Temecula,CA,83,Good Deal,Temecula Valley Toyota,4.9,None shown,Yes,Price drop $301,2026-09-20
+90210,100,534970e4-417c-4420-a62e-a2bb17064d93,Corolla,SE,2027,10,27338,,,,,,AutoNation Toyota Buena Park,,None shown,No,,2026-09-20
+90210,100,f68f3676-9a8d-4410-93ac-28047bd360be,Corolla,SE,2026,1,28383,,,,,,Toyota of Hollywood,,None shown,No,,2026-09-20
+90210,100,c7225749-aa8c-4b90-bdc4-4d918dd176bf,Corolla,LE,2027,10,25119,,,,,,AutoNation Toyota Cerritos,,None shown,No,,2026-09-20
+90210,100,9938fcf6-44f5-41f8-a97f-f10c073294d5,Corolla,LE,2027,0,25389,,,,,,Longo Toyota,,None shown,No,,2026-09-20
+90210,100,f5a5e6e3-b0d2-4eca-a9c0-ef0544cade54,Corolla,SE,2026,4,28384,,,,,,Toyota of Santa Barbara,,None shown,No,,2026-09-20
+90210,100,283779e0-22de-46a6-8a9c-c9ccd55bb4e8,Corolla,SE,2026,10,28737,,,,,,AutoNation Toyota Buena Park,,None shown,No,,2026-09-20
+90210,100,4c98172a-78e8-4d3b-bf58-a147f7e2de4c,Corolla,LE,2026,5,25193,,,,,,Toyota of Anaheim,,None shown,No,,2026-09-20
+90210,100,b7954f96-226a-4bfa-ba89-6837c928afbd,Corolla,SE,2027,10,26848,,,,,,AutoNation Toyota Cerritos,,None shown,No,,2026-09-20
+90210,100,15c8a9e8-1ac0-47f6-94e1-a015dbcbcf53,Corolla,XSE,2026,5,33342,,,,,,Toyota of Riverside,,None shown,No,,2026-09-20
+90210,100,dc0d9ad2-727f-44a5-89b7-07e1e99102b9,Corolla,LE,2026,2,26413,,,,,,Toyota of Santa Barbara,,None shown,No,,2026-09-20
+90210,100,a5d2e554-b4b3-49a2-b304-104957c1d919,Corolla,SE,2027,10,27978,,,,,,AutoNation Toyota Buena Park,,None shown,No,,2026-09-20
+90210,100,178832db-e604-40c1-8ba3-0fad6d4cad3e,Corolla,SE,2027,5,27698,,,,,,Toyota of Huntington Beach,,None shown,No,,2026-09-20
+90210,100,468fac75-afe4-455a-a24a-e566a0682ec1,Corolla,SE,2024,27851,24656,$461,Norwalk,CA,23,Good Deal,Norwalk Toyota,4.3,None shown,Yes,Price drop $659,2026-09-20
+90210,100,c1a9b9a5-5d30-42ce-921d-5369b9957532,Corolla,LE,2026,17095,26042,$487,Moreno Valley,CA,72,Good Deal,Moss Bros. Honda of Moreno Valley,4.5,None shown,No,Price drop $500,2026-09-20
+90210,100,e7ed186e-1328-4ef6-93ef-df9b05db5eed,Corolla,LE,2025,51225,21621,$405,Lancaster,CA,43,Good Deal,Toyota of Lancaster,4.4,None shown,Yes,Price drop $373,2026-09-20
+90210,100,3c222258-43f5-4c56-bbf5-45a9ca46ade2,Corolla,LE,2024,49634,20463,$383,Whittier,CA,25,Good Deal,Ocean Honda of Whittier,4.7,None shown,No,,2026-09-20
+90210,100,02bf147f-7135-4b94-badd-40efffb93f83,Corolla,XSE,2025,19386,27267,$510,Santa Monica,CA,7,Good Deal,BMW of Santa Monica,4.0,None shown,No,Price drop $401,2026-09-20
+90210,100,cc15282d-12c4-496c-bb85-de6feb7a7867,Corolla,SE,2024,32638,22922,$429,Torrance,CA,22,Good Deal,South Bay Lexus,4.9,None shown,No,High Demand,2026-09-20
+90210,100,aa091aad-d7f0-4b22-a9ef-af89537078c7,Corolla,SE,2022,45954,21117,$395,Los Angeles,CA,6,Good Deal,Van Nuys Chrysler Dodge Jeep Ram,4.0,None shown,No,Price drop $255; High Demand,2026-09-20
+90210,100,14a55ed9-f1e9-4794-8069-d3d37e96ffac,Corolla,LE,2024,53346,22160,$415,Ventura,CA,47,Good Deal,Ventura Toyota,5.0,None shown,Yes,,2026-09-20
+90210,100,d473accc-894d-4103-9b71-79977432ec46,Corolla,LE,2024,49001,21721,$406,Lancaster,CA,43,Good Deal,Toyota of Lancaster,4.4,None shown,Yes,,2026-09-20
+90210,100,77ae9b07-0105-4b4c-aca7-f5f9d3c49bef,Corolla,SE,2025,9304,26887,$503,Carson,CA,22,Good Deal,Kia of Carson,4.9,None shown,No,,2026-09-20
+90210,100,5c9e5b40-33f0-4f33-bf31-7400cbe71d53,Corolla,LE,2020,52622,21998,$412,$149 delivery to Burbank,CA,9,Fair Deal,CarMax Scottsdale,4.1,149,No,,2026-09-20
+90210,100,e3785214-68fe-4fe3-9e71-37e3a6965bb7,Corolla,LE,2021,19134,21998,$412,$149 delivery to Burbank,CA,9,Good Deal,CarMax Modesto,4.6,149,No,,2026-09-20
+90210,100,b43a02b8-4031-4e3f-adac-d16da9290aa7,Corolla,XSE,2023,52893,24560,$460,West Covina,CA,31,Good Deal,Envision Toyota of West Covina,4.4,None shown,No,,2026-09-20
+90210,100,b7c8a96c-daee-4f74-86fe-66493e8713d1,Corolla,LE,2024,47355,21466,$402,Hemet,CA,86,Good Deal,Hemet Chrysler Dodge Jeep Ram,4.0,None shown,No,,2026-09-20
+90210,100,9777cc74-40fb-46d2-a70d-07c3ead6d83b,Corolla,LE,2024,54001,21842,$409,Lancaster,CA,43,Good Deal,Toyota of Lancaster,4.4,None shown,Yes,High Demand,2026-09-20
+90210,100,f95a7a47-aa6d-433c-b7c8-c9cd1c79fbe4,Corolla,SE,2026,1188,26120,$489,Corona,CA,50,Great Deal,Toyota Corona,4.7,None shown,No,Price drop $512,2026-09-20
+90210,100,43bd1484-5750-47cb-b320-e333eed7a434,Corolla,SE,2024,23017,24080,$451,Anaheim,CA,42,Good Deal,Weir Canyon Honda,4.8,None shown,No,Price drop $200; High Demand,2026-09-20
+90210,100,66c57c2b-af58-482d-b429-71190f02920c,Corolla,LE,2025,15009,23569,$441,Riverside,CA,59,Good Deal,Moss Bros Chrysler Dodge Jeep RAM Riverside,4.1,None shown,No,Price drop $1.4K; High Demand,2026-09-20
+90210,100,c4c8541c-6ed4-46dd-a740-51b6dfaec048,Corolla,SE,2022,55170,22120,$414,Downey,CA,22,Good Deal,Precision Honda,4.7,None shown,No,,2026-09-20
+90210,100,f9e1dbae-b19c-4b92-b840-a331e0849396,Corolla,LE,2022,44368,20862,$390,Victorville,CA,69,Good Deal,Valley Hi Nissan,4.9,None shown,No,High Demand,2026-09-20
+90210,100,e8928bdb-8d85-4ff2-b627-e42baee1c555,Corolla,SE,2024,54772,21080,$394,Hemet,CA,84,Great Deal,Pedder Nissan,4.6,None shown,No,,2026-09-20
+90210,100,08a46ff3-35aa-47d9-9422-ef7bac2f6181,Corolla,LE,2020,11954,22998,$430,Torrance,CA,17,Good Deal,CarMax Torrance,4.6,None shown,No,,2026-09-20
+90210,100,a519036f-a342-4b59-b1c4-4e3bf969eb1e,Corolla,XSE,2023,41599,26622,$498,Tustin,CA,44,Fair Deal,Tustin Toyota,4.5,None shown,Yes,Price drop $172,2026-09-20
+90210,100,f47f7b0d-a15d-4c8a-8b7f-ecbcd5076ade,Corolla,S,2013,100415,14083,$264,Vista,CA,94,Fair Deal,Vista Auto Sales,4.8,None shown,No,,2026-09-20
+90210,100,567d9ce9-735f-4529-91bf-2cc9ca6e9020,Corolla,L,2026,5,42773,,,,,,Toyota of Huntington Beach,,None shown,No,,2026-09-20
+90210,100,b1290abc-fd98-4170-80b6-7e871ffdf8e6,Corolla,LE,2026,5,26413,,,,,,Toyota of Santa Barbara,,None shown,No,,2026-09-20
+90210,100,031d2ff1-8742-4f96-a431-66b551b0f5b1,Corolla,SE,2026,3,28967,,,,,,Toyota of Santa Barbara,,None shown,No,,2026-09-20
+90210,100,62ac4166-fa91-44df-89a1-f9d22aaf79e6,Corolla,LE,2026,50,24542,,,,,,Tustin Toyota,,None shown,No,,2026-09-20
+90210,100,0837b300-3f10-495b-bca1-dd94a076854f,Corolla,SE,2027,0,27313,,,,,,Cabe Toyota,,None shown,No,,2026-09-20
+90210,100,d0472f45-be34-43fb-9471-f4628e7f7501,Corolla,SE,2027,0,28672,,,,,,Longo Toyota,,None shown,No,,2026-09-20
+90210,100,9954f809-4586-4be0-813c-71a1f4a8476c,Corolla,SE,2026,2,28488,,,,,,AutoNation Toyota Cerritos,,None shown,No,,2026-09-20
+90210,100,988fe8c5-4571-49f9-8f6c-4dd47e771f0e,Corolla,SE,2026,5,29932,,,,,,Toyota of Riverside,,None shown,No,,2026-09-20
+90210,100,a3c1e99e-1d9a-4bf8-9275-03a525596051,Corolla,LE,2027,0,27454,,,,,,Tustin Toyota,,None shown,No,,2026-09-20
+90210,100,5d207a7c-813c-41a5-990a-066e548acfb4,Corolla,LE,2027,0,25389,,,,,,Longo Toyota,,None shown,No,,2026-09-20
+90210,100,3321fb25-6d9e-487f-bd8c-0403a9e881a0,Corolla,L,2026,0,43827,,,,,,Longo Toyota,,None shown,No,,2026-09-20
+90210,100,26f89b9f-41a0-4e36-954d-b3a4544df547,Corolla,L,2026,0,43827,,,,,,Longo Toyota,,None shown,No,,2026-09-20
+90210,100,c8ebabf9-c1d7-48dd-b9e8-82d0b4ea5271,Corolla,LE,2023,73858,16484,$308,Fullerton,CA,32,Great Deal,Sterling Imports,4.7,None shown,No,Price drop $115,2026-09-20
+90210,100,4c6edafd-62ef-4524-9d40-0358ffcdde43,Corolla,SE,2022,39436,18987,$355,Pacoima,CA,11,Great Deal,Karplus Warehouse Inc.,4.4,None shown,No,,2026-09-20
+90210,100,e7ed186e-1328-4ef6-93ef-df9b05db5eed,Corolla,LE,2025,51225,21621,$405,Lancaster,CA,43,Good Deal,Toyota of Lancaster,4.4,None shown,Yes,Price drop $373,2026-09-20
+90210,100,3fae8f8c-58f2-45ee-9aaf-9c8e02bbe2b9,Corolla,SE,2023,117029,16168,$303,Glendora,CA,34,Great Deal,Glendora Chevrolet,4.4,None shown,No,,2026-09-20
+90210,100,338182fe-29b6-4bdb-84f0-066b71dc0945,Corolla,LE,2019,56099,18998,$355,Bakersfield,CA,90,Good Deal,CarMax Bakersfield,4.8,None shown,No,Price drop $1K,2026-09-20
+90210,100,b43a02b8-4031-4e3f-adac-d16da9290aa7,Corolla,XSE,2023,52893,24560,$460,West Covina,CA,31,Good Deal,Envision Toyota of West Covina,4.4,None shown,No,,2026-09-20
+90210,100,d2fd3ba9-e338-4850-ad1a-54c6d56be198,Corolla,LE,2024,36764,20694,$387,Santa Monica,CA,7,Good Deal,Honda Santa Monica,4.4,None shown,No,Price drop $1.9K,2026-09-20
+90210,100,962b7ba3-2f2f-4dc1-b476-6d880d9d32be,Corolla,SE,2018,10801,21998,$412,Duarte,CA,25,Good Deal,CarMax San Gabriel Valley/Duarte,4.4,None shown,No,,2026-09-20
+90210,100,d473accc-894d-4103-9b71-79977432ec46,Corolla,LE,2024,49001,21721,$406,Lancaster,CA,43,Good Deal,Toyota of Lancaster,4.4,None shown,Yes,,2026-09-20
+90210,100,779a2502-57d7-4f23-8d34-a27b95bc998f,Corolla,SE,2021,54043,18785,$351,Santa Ana,CA,40,Great Deal,California Motors Direct,4.0,None shown,No,,2026-09-20
+90210,100,e5d74219-9af9-4f4f-b9ff-536538c5d234,Corolla,LE,2018,87520,16998,$318,Free delivery to Burbank,CA,9,Good Deal,CarMax Palm Desert,4.7,0,No,,2026-09-20
+90210,100,b3225254-e538-4607-aaa4-349953cee500,Corolla,LE,2023,37026,20998,$393,$149 delivery to Burbank,CA,9,,CarMax Fresno,4.5,149,No,,2026-09-20
+90210,100,e4ce6d8a-91a8-40dc-89be-cb2bda109cd1,Corolla,LE,2020,69315,17985,$337,Los Angeles,CA,5,Good Deal,North Hollywood Toyota,4.5,None shown,No,High Demand,2026-09-20
+90210,100,b7c8a96c-daee-4f74-86fe-66493e8713d1,Corolla,LE,2024,47355,21466,$402,Hemet,CA,86,Good Deal,Hemet Chrysler Dodge Jeep Ram,4.0,None shown,No,,2026-09-20
+90210,100,9777cc74-40fb-46d2-a70d-07c3ead6d83b,Corolla,LE,2024,54001,21842,$409,Lancaster,CA,43,Good Deal,Toyota of Lancaster,4.4,None shown,Yes,High Demand,2026-09-20
+90210,100,b9c6e2b6-95f3-4369-9452-a523dd4c46fa,Corolla,LE,2026,16995,23998,$449,Canoga Park,CA,14,Great Deal,CarMax Canoga Park,4.4,None shown,No,,2026-09-20
+90210,100,e0748510-cd1c-41b1-90d9-c33fdd9bd772,Corolla,LE,2024,56782,19084,$357,Garden Grove,CA,35,Good Deal,Garden Grove Nissan,4.5,None shown,No,,2026-09-20
+90210,100,0e2c1ba8-4a43-46b5-82d7-1a18af8f1abe,Corolla,LE,2022,55755,17419,$326,Inglewood,CA,12,Good Deal,CAR LUX,4.0,None shown,No,High Demand,2026-09-20
+90210,100,8f8ed229-0a98-415c-acd6-c11210099226,Corolla,LE,2025,43482,19585,$366,Los Angeles,CA,6,Great Deal,Sunrise Ford - North Hollywood,4.5,None shown,Yes,Price drop $300,2026-09-20
+90210,100,a9900bb4-f64d-4f10-8877-18b0024730c4,Corolla,LE Plus,2016,77926,16998,$318,Oxnard,CA,43,Good Deal,CarMax Oxnard,4.6,None shown,No,,2026-09-20
+90210,100,e8928bdb-8d85-4ff2-b627-e42baee1c555,Corolla,SE,2024,54772,21080,$394,Hemet,CA,84,Great Deal,Pedder Nissan,4.6,None shown,No,,2026-09-20
+90210,100,b1774ff0-569e-4624-872d-d64095824e5f,Corolla,LE Eco Plus,2015,117641,14998,$281,Palmdale,CA,38,Good Deal,CarMax Palmdale,4.6,None shown,No,,2026-09-20
+90210,100,c4d943be-0ff7-4c79-9703-7280793c731d,Corolla,SE,2020,79459,18975,$355,San Diego,CA,92,Fair Deal,Lexus Carlsbad,5.0,None shown,No,,2026-09-20
+90210,100,0f559277-2066-44a6-b113-e50a76e5b0ad,Corolla,LE,2025,8089,24998,$468,Norco,CA,51,Good Deal,CarMax Norco,4.7,None shown,No,,2026-09-20
+90210,100,0936799f-31d7-4b9d-9145-474378ba2691,Corolla,SE,2026,10,28948,,,,,,AutoNation Toyota Cerritos,,None shown,No,,2026-09-20
+90210,100,e985620e-bf6e-4b90-8081-bc7fdbb6f4ae,Corolla,LE,2027,0,26052,,,,,,Tustin Toyota,,None shown,No,,2026-09-20
+90210,100,8db686d7-cf78-47e3-990e-1fdbb6990777,Corolla,SE,2027,0,28347,,,,,,Tustin Toyota,,None shown,No,,2026-09-20
+90210,100,e4e1cbbd-3599-4030-82f7-d20f1841173e,Corolla,XSE,2026,9,33342,,,,,,Toyota of Riverside,,None shown,No,,2026-09-20
+90210,100,3eb83cd0-2552-4ea7-95a2-769f9c739a31,Corolla,SE,2025,5,26697,,,,,,Claremont Toyota,,None shown,No,,2026-09-20
+90210,100,18081fc9-48b2-43eb-b500-bb7a51d68bc1,Corolla,XSE,2026,2,33220,,,,,,Toyota Corona,,None shown,No,,2026-09-20
+90210,100,8a82d6d2-29b2-4ddc-b484-43df33d061cb,Corolla,SE,2027,10,28121,,,,,,AutoNation Toyota Irvine,,None shown,No,,2026-09-20
+90210,100,a3976f77-3989-4474-bc30-9654fcfc5887,Corolla,SE,2027,0,28672,,,,,,Longo Toyota,,None shown,No,,2026-09-20
+90210,100,b71056fe-bea2-4fb7-afb4-0cadc4905849,Corolla,LE,2027,10,25654,,,,,,AutoNation Toyota Irvine,,None shown,No,,2026-09-20
+90210,100,29a2343d-29fa-4f3f-912f-16f91f3e1773,Corolla,LE,2027,10,25654,,,,,,AutoNation Toyota Irvine,,None shown,No,,2026-09-20
+90210,100,902b4985-caaf-40d9-bff0-dfaffb6a52dd,Corolla,LE,2027,0,26090,,,,,,Tustin Toyota,,None shown,No,,2026-09-20
+90210,100,9da3c4fd-5673-41b1-b30c-c49792c4dc77,Corolla,LE,2026,20,25422,,,,,,AutoNation Toyota Cerritos,,None shown,No,,2026-09-20
+90210,100,dbdb588d-5bc1-4064-bed4-1a4c00c3687d,Corolla,SE,2025,8463,25998,$486,Oceanside,CA,91,Great Deal,CarMax Oceanside,4.3,None shown,No,,2026-09-20
+90210,100,40ea6959-5ffb-4a70-857c-5e646c8b526d,Corolla,SE,2021,88232,17643,$330,Tustin,CA,44,Great Deal,Nissan of Tustin,4.7,None shown,No,High Demand,2026-09-20
+90210,100,e7ed186e-1328-4ef6-93ef-df9b05db5eed,Corolla,LE,2025,51225,21621,$405,Lancaster,CA,43,Good Deal,Toyota of Lancaster,4.4,None shown,Yes,Price drop $373,2026-09-20
+90210,100,30f14775-186b-4713-8e41-b5eeeafa0f05,Corolla,XSE,2026,2947,28083,$525,Glendale,CA,10,Great Deal,Glendale Chevrolet,4.5,None shown,No,,2026-09-20
+90210,100,76dd6156-3315-43a8-b309-794c8d545be7,Corolla,SE,2026,16740,25373,$475,Riverside,CA,59,Good Deal,Toyota of Riverside,4.7,None shown,No,High Demand,2026-09-20
+90210,100,1e025c20-1160-45ec-8e3b-f5c4d098719b,Corolla,LE,2024,56864,20783,$389,Long Beach,CA,24,Good Deal,Cabe Toyota,5.0,None shown,Yes,Price drop $300,2026-09-20
+90210,100,89484ad8-66fb-40c1-ba8f-3e329c091ee2,Corolla,LE,2026,14248,25842,$484,Moreno Valley,CA,72,Great Deal,Moss Bros. Chrysler Dodge Jeep RAM Moreno Valley,4.4,None shown,No,,2026-09-20
+90210,100,21084f56-1110-4e93-a1ad-1747405c6d6a,Corolla,LE,2014,118004,14599,$273,Murrieta,CA,80,Fair Deal,CarMax Murrieta,4.5,None shown,No,,2026-09-20
+90210,100,d473accc-894d-4103-9b71-79977432ec46,Corolla,LE,2024,49001,21721,$406,Lancaster,CA,43,Good Deal,Toyota of Lancaster,4.4,None shown,Yes,,2026-09-20
+90210,100,dcb02d21-1cfc-49d1-8615-fe29d0904c39,Corolla,LE,2020,89268,17998,$337,Victorville,CA,69,Good Deal,CarMax Victorville,4.6,None shown,No,,2026-09-20
+90210,100,ced1d7b6-c4eb-4ff3-9ecc-fec899e76e03,Corolla,S Plus,2014,156452,10319,$193,$474 delivery from Mesa,AZ,380,Good Deal,Carizona,4.6,474,No,Price drop $275,2026-09-20
+90210,100,26707cf4-0b23-4a96-b1e6-d96061c400f6,Corolla,LE,2020,79669,18998,$355,$149 delivery to Burbank,CA,9,,CarMax Sacramento/Roseville,4.6,149,No,,2026-09-20
+90210,100,7c854a10-b0c4-47b4-a0a2-53f957caeeec,Corolla,LE,2023,79221,20052,$375,Lancaster,CA,43,Good Deal,Toyota of Lancaster,4.4,None shown,Yes,,2026-09-20
+90210,100,b7c8a96c-daee-4f74-86fe-66493e8713d1,Corolla,LE,2024,47355,21466,$402,Hemet,CA,86,Good Deal,Hemet Chrysler Dodge Jeep Ram,4.0,None shown,No,,2026-09-20
+90210,100,9777cc74-40fb-46d2-a70d-07c3ead6d83b,Corolla,LE,2024,54001,21842,$409,Lancaster,CA,43,Good Deal,Toyota of Lancaster,4.4,None shown,Yes,High Demand,2026-09-20
+90210,100,a5837b7b-17b5-4164-a09f-ca670c0e836d,Corolla,LE,2022,63778,18995,$355,Downey,CA,21,Great Deal,DriveTime of Downey,5.0,None shown,No,,2026-09-20
+90210,100,b7b3d15d-1032-4bce-bd9b-169768e18618,Corolla,LE,2026,687,26998,$505,Inglewood,CA,11,Good Deal,CarMax LAX,4.5,None shown,No,,2026-09-20
+90210,100,cf19eb40-d3af-401e-91ec-41bee4a2c664,Corolla,SE,2024,26917,24010,$449,Torrance,CA,19,Good Deal,South Bay Mazda,4.8,None shown,No,High Demand,2026-09-20
+90210,100,a7c44275-c1fa-4e00-9dba-9dfbbf3fd275,Corolla,LE,2021,55393,18850,$353,Thousand Oaks,CA,24,Good Deal,Rusnak/Westlake Audi,4.8,None shown,No,,2026-09-20
+90210,100,c0d2341c-d8d6-4b45-8f3c-8b34a0f63f9b,Corolla,SE,2023,73446,20296,$380,Lancaster,CA,42,Good Deal,"Antelope Valley Chevrolet, Inc.",4.6,None shown,No,Price drop $100; High Demand,2026-09-20
+90210,100,e8928bdb-8d85-4ff2-b627-e42baee1c555,Corolla,SE,2024,54772,21080,$394,Hemet,CA,84,Great Deal,Pedder Nissan,4.6,None shown,No,,2026-09-20
+90210,100,413d99bc-e933-43b1-b7b6-bfe410ef94f7,Corolla,XSE,2024,49696,24082,$451,Victorville,CA,69,Great Deal,Valley Hi Honda,4.8,None shown,No,Price drop $1K; High Demand,2026-09-20
+90210,100,2468de5e-2565-42aa-85d8-d6a382e6432e,Corolla,SE,2025,1460,26998,$505,Buena Park,CA,29,Great Deal,CarMax Buena Park,4.3,None shown,No,,2026-09-20
+90210,100,9bdb4dc1-3599-442f-8958-05242b2fa757,Corolla,LE,2023,54000,21285,$398,La Habra,CA,28,Good Deal,Dapper Car Sales,4.8,None shown,No,Price drop $899,2026-09-20
+90210,100,f27c6ec9-a571-497f-b22d-b8b1a9fdd47e,Corolla,LE,2027,10,25975,,,,,,AutoNation Toyota Irvine,,None shown,No,,2026-09-20
+90210,100,73c2f469-73e3-402d-95ba-2926ea85d572,Corolla,LE,2027,10,26365,,,,,,AutoNation Toyota Irvine,,None shown,No,,2026-09-20
+90210,100,75398766-7a9e-4882-9646-625da4c25354,Corolla,LE,2027,10,26137,,,,,,AutoNation Toyota Irvine,,None shown,No,,2026-09-20
+90210,100,7abb2a36-a89e-4ee8-a071-455aaebfc1e9,Corolla,SE,2027,10,27871,,,,,,AutoNation Toyota Irvine,,None shown,No,,2026-09-20
+90210,100,212bd1dc-1299-44a8-929b-3fce12d201a9,Corolla,SE,2027,10,28943,,,,,,AutoNation Toyota Buena Park,,None shown,No,,2026-09-20
+90210,100,756e749b-f494-4f7f-a7b8-81facf585461,Corolla,SE,2027,10,28943,,,,,,AutoNation Toyota Buena Park,,None shown,No,,2026-09-20
+90210,100,1fd5a457-990e-4a81-be16-001a36946978,Corolla,SE,2027,10,27070,,,,,,AutoNation Toyota Cerritos,,None shown,No,,2026-09-20
+90210,100,217fe291-b71a-4e01-b067-5a603a47111a,Corolla,LE,2026,5,25999,,,,,,Toyota of Lancaster,,None shown,No,,2026-09-20
+90210,100,58c39012-91d2-4716-9015-5d49232bc034,Corolla,LE,2027,0,25556,,,,,,Manhattan Beach Toyota,,None shown,No,,2026-09-20
+90210,100,0fedaa0a-9ec5-4bac-93df-a20f5ea96b10,Corolla,SE,2027,10,28248,,,,,,AutoNation Toyota Cerritos,,None shown,No,,2026-09-20
+90210,100,f8bbd9be-2bbb-45fa-a0c2-0a1eb01458b1,Corolla,LE,2026,0,25677,,,,,,Temecula Valley Toyota,,None shown,No,,2026-09-20
+90210,100,f2fd5358-00c9-4c9f-8d1f-77ded658dbfe,Corolla,LE,2026,2,26837,,,,,,Toyota of Riverside,,None shown,No,,2026-09-20
+90210,100,69cd0ab0-e48c-4d29-82be-0084abc67ba0,Corolla,LE,2020,103533,17998,$337,Ontario,CA,49,Good Deal,CarMax Ontario,4.7,None shown,No,,2026-09-20
+90210,100,8beaa891-5310-4f6c-a3b2-5872b885d8f6,Corolla,XSE,2021,61733,22998,$430,Burbank,CA,9,Good Deal,CarMax Burbank,4.4,None shown,No,,2026-09-20
+90210,100,e7ed186e-1328-4ef6-93ef-df9b05db5eed,Corolla,LE,2025,51225,21621,$405,Lancaster,CA,43,Good Deal,Toyota of Lancaster,4.4,None shown,Yes,Price drop $373,2026-09-20
+90210,100,cf3f683f-134f-4fe6-875a-eb3c01ecc544,Corolla,SE,2023,38462,22522,$421,Glendale,CA,10,Good Deal,Glendale Dodge Chrysler Jeep RAM,4.5,None shown,No,,2026-09-20
+90210,100,ea7b4390-e13d-46d6-9184-ea4655ab1ff1,Corolla,XSE,2024,65825,21199,$397,Claremont,CA,40,Great Deal,Knight Claremont Chrysler Dodge Jeep Ram,4.2,None shown,No,,2026-09-20
+90210,100,57c800f8-8a48-47e1-9651-6049b094f662,Corolla,LE,2024,40393,22080,$413,Glendora,CA,34,Good Deal,CardinaleWay Hyundai Glendora,4.5,None shown,No,,2026-09-20
+90210,100,e2603239-d54c-4a2e-bf83-511d57b6d23e,Corolla,LE,2025,29666,21499,$402,Norwalk,CA,23,Great Deal,Hertz Car Sales Norwalk,,None shown,No,Price drop $400,2026-09-20
+90210,100,8fea3315-98d2-4193-b4c0-0bc442a906e6,Corolla,LE,2025,30625,21699,$406,Riverside,CA,59,Great Deal,Hertz Car Sales Riverside,,None shown,No,,2026-09-20
+90210,100,d473accc-894d-4103-9b71-79977432ec46,Corolla,LE,2024,49001,21721,$406,Lancaster,CA,43,Good Deal,Toyota of Lancaster,4.4,None shown,Yes,,2026-09-20
+90210,100,b275b45a-d671-4d2a-bc2e-81852cdcccfc,Corolla,LE Plus,2014,243241,7873,$147,Goleta,CA,84,Good Deal,Toyota of Santa Barbara,,None shown,No,Price drop $111,2026-09-20
+90210,100,1210855c-e0df-4046-afc2-2f61e13bde88,Corolla,S,2013,95084,11803,$221,$474 delivery from Mesa,AZ,380,Great Deal,Carizona,4.6,474,No,Price drop $1.1K,2026-09-20
+90210,100,96690718-9e95-4cc9-9f93-6cff9cf19e8d,Corolla,LE,2025,15823,23998,$449,$149 delivery to Burbank,CA,9,,CarMax Pleasanton,4.8,149,No,,2026-09-20
+90210,100,b43a02b8-4031-4e3f-adac-d16da9290aa7,Corolla,XSE,2023,52893,24560,$460,West Covina,CA,31,Good Deal,Envision Toyota of West Covina,4.4,None shown,No,,2026-09-20
+90210,100,b7c8a96c-daee-4f74-86fe-66493e8713d1,Corolla,LE,2024,47355,21466,$402,Hemet,CA,86,Good Deal,Hemet Chrysler Dodge Jeep Ram,4.0,None shown,No,,2026-09-20
+90210,100,9777cc74-40fb-46d2-a70d-07c3ead6d83b,Corolla,LE,2024,54001,21842,$409,Lancaster,CA,43,Good Deal,Toyota of Lancaster,4.4,None shown,Yes,High Demand,2026-09-20
+90210,100,d470e1b9-4cc5-402e-b5f4-711b90a9f1b9,Corolla,LE,2011,83550,11995,$224,Norco,CA,51,Fair Deal,Mas Motors,,None shown,No,,2026-09-20
+90210,100,900e8864-8565-452d-ae3a-cc1e8564500b,Corolla,LE,2020,51438,17138,$321,Ontario,CA,45,Great Deal,Carbye,,None shown,No,,2026-09-20
+90210,100,d2151c20-8c42-413c-a820-4e5ba86a04ad,Corolla,LE Plus,2016,245901,8341,$156,Thousand Oaks,CA,25,Good Deal,805 Auto Group,,None shown,No,,2026-09-20
+90210,100,088493e4-a1d3-4710-b4a6-eedc62b805d6,Corolla,L,2017,77855,15165,$284,Covina,CA,31,Good Deal,Phat's Auto Group,,None shown,No,,2026-09-20
+90210,100,45dc6f8a-d8a7-4f88-af43-01b256cd1e76,Corolla,LE,2021,70861,16838,$315,El Monte,CA,23,Great Deal,Focus Auto Service,,None shown,No,,2026-09-20
+90210,100,e8928bdb-8d85-4ff2-b627-e42baee1c555,Corolla,SE,2024,54772,21080,$394,Hemet,CA,84,Great Deal,Pedder Nissan,4.6,None shown,No,,2026-09-20
+90210,100,f0067020-128f-4a3c-a788-b0c42c8710f4,Corolla,LE Plus,2015,74586,14995,$281,Colton,CA,63,Good Deal,Diamond Auto Exchange,,None shown,No,,2026-09-20
+90210,100,68468b62-cd0d-40c8-a10e-abfd56496604,Corolla,S,2016,116410,13010,$243,Riverside,CA,36,Good Deal,TM Motors,,None shown,No,,2026-09-20
+90210,100,bcf0552f-31e1-445a-838c-fa579d4757c3,Corolla,LE,2020,112001,13785,$258,Sunland,CA,13,Great Deal,Carforme,,None shown,No,,2026-09-20
+90210,100,1f9d12f4-e8a3-4572-8c0b-81326900cf9d,Corolla,SE,2026,10,28573,,,,,,AutoNation Toyota Cerritos,,None shown,No,,2026-09-20
+90210,100,98e7fd2f-b7c9-4291-b6fb-ffa7aebb0cd6,Corolla,LE,2026,5,27134,,,,,,Toyota of Lancaster,,None shown,No,,2026-09-20
+90210,100,f74d70b1-0941-417f-a1f0-aa27210463fa,Corolla,LE,2027,10,25119,,,,,,AutoNation Toyota Cerritos,,None shown,No,,2026-09-20
+90210,100,3f605286-ab8a-44b6-bb05-22a9ff1b34d1,Corolla,LE,2026,10,26328,,,,,,AutoNation Toyota Cerritos,,None shown,No,,2026-09-20
+90210,100,2dde0ce7-aeb1-444c-b72b-ef1b30a70d91,Corolla,XSE,2026,0,32165,,,,,,Beach Cities Toyota,,None shown,No,,2026-09-20
+90210,100,a2d03912-97b9-4cfe-aaef-b377bf433ddd,Corolla,XSE,2027,10,32503,,,,,,AutoNation Toyota Buena Park,,None shown,No,,2026-09-20
+90210,100,e8648e7f-5aa2-436c-aabc-1086c6d45b00,Corolla,LE,2027,10,26673,,,,,,AutoNation Toyota Buena Park,,None shown,No,,2026-09-20
+90210,100,8ddbe056-4a3c-429e-85c9-2730b6378a00,Corolla,XSE,2027,10,32028,,,,,,AutoNation Toyota Cerritos,,None shown,No,,2026-09-20
+90210,100,412ffce2-61be-496f-b7b3-f6b3cc4844c5,Corolla,LE,2027,10,25712,,,,,,AutoNation Toyota Irvine,,None shown,No,,2026-09-20
+90210,100,f04e28a3-a14c-4185-94bf-1dc13b6f9634,Corolla,LE,2027,0,25536,,,,,,Cabe Toyota,,None shown,No,,2026-09-20
+90210,100,ecbbb16b-f423-42e0-8156-374af6433bf3,Corolla,XSE,2026,0,32437,,,,,,Moss Bros. Toyota,,None shown,No,,2026-09-20
+90210,100,a4c568b0-c0f4-42b6-8bb1-56d8480b7b9b,Corolla,XSE,2027,0,32557,,,,,,Longo Toyota,,None shown,No,,2026-09-20
+90210,100,22230a5b-8211-4fa5-bd3b-c66fc8a65a97,Corolla,SE,2022,32640,19144,$358,Upland,CA,42,Great Deal,RTR Auto Sales,,None shown,No,,2026-09-20
+90210,100,35785690-b4c1-44fa-b385-8b35d0bfa413,Corolla,LE,2019,70316,15967,$299,Corona,CA,53,Good Deal,SelectAutoandRV.com,,None shown,No,,2026-09-20
+90210,100,e7ed186e-1328-4ef6-93ef-df9b05db5eed,Corolla,LE,2025,51225,21621,$405,Lancaster,CA,43,Good Deal,Toyota of Lancaster,4.4,None shown,Yes,Price drop $373,2026-09-20
+90210,100,612ed8d5-37e8-489f-ab69-579243ef8f34,Corolla,S Plus,2015,136336,11499,$215,Huntington Beach,CA,37,Good Deal,Hero Trade Auto Sales LLC,,None shown,No,Price drop $499,2026-09-20
+90210,100,ca1fb2f0-08bd-4657-9e27-4d93e3b0737f,Corolla,SE,2017,108777,14080,$263,Long Beach,CA,26,Great Deal,JC'S AUTO SALES INC,,None shown,No,,2026-09-20
+90210,100,90914402-5174-43dc-8122-7b111f0c8338,Corolla,LE,2020,37812,18080,$338,Los Angeles,CA,5,Great Deal,Anytime Auto Group,,None shown,No,,2026-09-20
+90210,100,e032287d-51bc-4685-96c4-7e61a84d3559,Corolla,SE,2019,28923,20076,$376,Orange,CA,38,Good Deal,Auto Republic Orange,,None shown,No,,2026-09-20
+90210,100,6fd11b43-1e44-4443-b53c-427c792db496,Corolla,XSE,2020,120550,16055,$300,Temecula,CA,85,Good Deal,Old Town Motors,,None shown,No,,2026-09-20
+90210,100,d473accc-894d-4103-9b71-79977432ec46,Corolla,LE,2024,49001,21721,$406,Lancaster,CA,43,Good Deal,Toyota of Lancaster,4.4,None shown,Yes,,2026-09-20
+90210,100,7d985b47-0e82-4e96-97fa-e0f92134fd98,Corolla,LE,2015,101434,14500,$271,Hawthorne,CA,15,Fair Deal,El Guero Auto Sale Inc,,None shown,No,Price drop $1.4K,2026-09-20
+90210,100,34f5e147-8303-4514-bb8a-1b1bfbba642a,Corolla,LE,2014,67230,16998,$318,$149 delivery to Burbank,CA,9,Great Deal,CarMax Fresno,4.5,149,No,,2026-09-20
+90210,100,0a40974a-d2af-4937-9bbc-740c591227f4,Corolla,SE,2020,85426,18998,$355,$149 delivery to Burbank,CA,9,,CarMax Fremont,4.4,149,No,,2026-09-20
+90210,100,4c6edafd-62ef-4524-9d40-0358ffcdde43,Corolla,SE,2022,39436,18987,$355,Pacoima,CA,11,Great Deal,Karplus Warehouse Inc.,4.4,None shown,No,,2026-09-20
+90210,100,b7c8a96c-daee-4f74-86fe-66493e8713d1,Corolla,LE,2024,47355,21466,$402,Hemet,CA,86,Good Deal,Hemet Chrysler Dodge Jeep Ram,4.0,None shown,No,,2026-09-20
+90210,100,9777cc74-40fb-46d2-a70d-07c3ead6d83b,Corolla,LE,2024,54001,21842,$409,Lancaster,CA,43,Good Deal,Toyota of Lancaster,4.4,None shown,Yes,High Demand,2026-09-20
+90210,100,469e4bca-e7a4-4926-9c7e-e47236f752d0,Corolla,LE,2023,28846,22073,$413,Hawthorne,CA,15,Good Deal,South Bay Ford Lincoln,,None shown,Yes,,2026-09-20
+90210,100,f432a8cd-8755-465b-941f-a561878f526f,Corolla,SE,2025,11904,25585,$479,Santa Barbara,CA,80,Good Deal,Chrysler Dodge Jeep Ram FIAT Santa Barbara,,None shown,No,Price drop $495,2026-09-20
+90210,100,2833aca0-c8f2-4401-a228-4524e7321ea9,Corolla,LE,2024,48492,22680,$424,Bakersfield,CA,91,Good Deal,Bakersfield Chrysler Jeep,,None shown,No,,2026-09-20
+90210,100,2f973ea2-fe99-4a7e-b65e-0667256a5e3e,Corolla,SE,2026,3796,26574,$497,Placentia,CA,37,Great Deal,Fairway Ford Placentia,,None shown,Yes,,2026-09-20
+90210,100,b6b87cf9-9769-4150-8594-90f6f2e15870,Corolla,LE,2019,42953,17384,$325,El Monte,CA,23,Good Deal,Apollo Auto Inc,,None shown,No,,2026-09-20
+90210,100,e8928bdb-8d85-4ff2-b627-e42baee1c555,Corolla,SE,2024,54772,21080,$394,Hemet,CA,84,Great Deal,Pedder Nissan,4.6,None shown,No,,2026-09-20
+90210,100,cf07decc-5091-4baa-8b00-7c2d60f769bf,Corolla,SE,2026,13790,26468,$495,Lake Elsinore,CA,69,Good Deal,Lake Elsinore Honda,,None shown,No,Price drop $483,2026-09-20
+90210,100,4fd0d5c4-44ff-4fcd-8306-ed60aefbbcdc,Corolla,SE,2024,120996,16399,$307,Fontana,CA,57,Great Deal,American Fleet Inc,,None shown,No,,2026-09-20
+90210,100,e8c6c578-dbcd-415a-bf50-566103eefa62,Corolla,SE,2024,8105,24444,$457,Los Angeles,CA,5,Great Deal,Toyota of Hollywood,,None shown,No,Price drop $135; High Demand,2026-09-20
+90210,100,84395a38-0322-42db-a46b-60a4801f5472,Corolla,XSE,2026,5,32743,,,,,,Toyota of Lancaster,,None shown,No,,2026-09-20
+90210,100,fdbd7d8b-0e6e-40e4-ae68-27fe1a658d5c,Corolla,XSE,2027,10,33187,,,,,,AutoNation Toyota Irvine,,None shown,No,,2026-09-20
+90210,100,5c83dfba-dba1-445f-a01f-ebe40bca986f,Corolla,LE,2027,10,25229,,,,,,AutoNation Toyota Cerritos,,None shown,No,,2026-09-20
+90210,100,33f97f74-24ed-48c7-9f23-0eef1a73010b,Corolla,XSE,2027,4,30908,,,,,,AutoNation Toyota Buena Park,,None shown,No,,2026-09-20
+90210,100,03e89277-8365-4eea-a66b-7b6df55638fa,Corolla,L,2026,5,42963,,,,,,Wondries Toyota,,None shown,No,,2026-09-20
+90210,100,76cb9f34-cfca-4df1-9d17-1ec1099d7dd8,Corolla,LE,2027,10,25229,,,,,,AutoNation Toyota Cerritos,,None shown,No,,2026-09-20
+90210,100,c6eb1858-16d9-4ef4-b973-19741aadd8dd,Corolla,LE,2026,5,26199,,,,,,Longo Toyota,,None shown,No,,2026-09-20
+90210,100,76d2a001-368e-46d6-9b48-56c3b64a0f67,Corolla,SE,2025,0,26664,,,,,,Claremont Toyota,,None shown,No,,2026-09-20
+90210,100,43f04fc4-35af-42bb-abe9-3d7fc35199bf,Corolla,SE,2027,0,28347,,,,,,Tustin Toyota,,None shown,No,,2026-09-20
+90210,100,f6df4231-62d8-4b6a-b677-af13f16ddc9d,Corolla,XSE,2026,1,31927,,,,,,Claremont Toyota,,None shown,No,,2026-09-20
+90210,100,e6d0729d-4817-49ff-ba93-829a18faa6c2,Corolla,XSE,2027,0,32082,,,,,,Longo Toyota,,None shown,No,,2026-09-20
+90210,100,1c5e7099-4d3c-474e-84ad-c5c9df85a5db,Corolla,LE,2027,5,26219,,,,,,Toyota of Lancaster,,None shown,No,,2026-09-20
+90210,100,90f6e34b-d126-4e73-86bb-c0202d6956c5,Corolla,LE,2023,61102,19751,$370,Santa Monica,CA,6,Good Deal,Kia Santa Monica,,None shown,No,,2026-09-20
+90210,100,01a7233c-a83f-4616-8162-03c7946f20fa,Corolla,SE,2025,18703,22652,$424,Inglewood,CA,11,Great Deal,LAX CDJR,3.0,None shown,No,,2026-09-20
+90210,100,e7ed186e-1328-4ef6-93ef-df9b05db5eed,Corolla,LE,2025,51225,21621,$405,Lancaster,CA,43,Good Deal,Toyota of Lancaster,4.4,None shown,Yes,Price drop $373,2026-09-20
+90210,100,437459e4-6f1a-4897-966f-102ecca77589,Corolla,LE,2024,39492,21084,$395,Norwalk,CA,25,Good Deal,Budget Car Sales of Norwalk,,None shown,No,,2026-09-20
+90210,100,555487ec-c2b8-41ec-b831-6f9a6608e5bf,Corolla,LE,2024,32454,21083,$394,Torrance,CA,19,Good Deal,South Bay Jeep Chrysler Dodge Ram,,None shown,No,,2026-09-20
+90210,100,e092418e-da52-4239-bf27-fb3abbaede55,Corolla,LE,2023,48090,19800,$370,Bellflower,CA,23,Good Deal,605 Auto Sales,,None shown,No,,2026-09-20
+90210,100,1f299ec5-af91-4e53-8fa7-9839d3a94813,Corolla,CE,2008,128577,6995,$131,Thousand Oaks,CA,29,Great Deal,Inside Car Guys LLC,3.5,None shown,No,High Demand,2026-09-20
+90210,100,30f1a787-a8fb-4ea9-b410-8e1521921905,Corolla,XSE,2020,75410,18999,$355,Irvine,CA,52,Great Deal,Irvine Acura,3.8,None shown,No,,2026-09-20
+90210,100,d473accc-894d-4103-9b71-79977432ec46,Corolla,LE,2024,49001,21721,$406,Lancaster,CA,43,Good Deal,Toyota of Lancaster,4.4,None shown,Yes,,2026-09-20
+90210,100,4cd82f3e-ebda-4631-8370-12a82aea9581,Corolla,SE,2025,38408,23488,$439,Murrieta,CA,82,Good Deal,Temecula Nissan,3.9,None shown,No,Price drop $517,2026-09-20
+90210,100,ae45dfa6-69cd-424c-b770-51f61061094f,Corolla,SE,2017,67303,18998,$355,$149 delivery to Burbank,CA,9,Good Deal,CarMax Santa Rosa,4.7,149,No,,2026-09-20
+90210,100,bf02abd9-ced6-4a80-a7cc-a536b1e00395,Corolla,S Plus,2015,75964,16998,$318,$149 delivery to Burbank,CA,9,Good Deal,CarMax Santa Rosa,4.7,149,No,,2026-09-20
+90210,100,47e54be9-8967-48df-9f3d-43c10ff0cbd6,Corolla,SE,2023,22664,23670,$443,Los Angeles,CA,5,Great Deal,North Hollywood Toyota,4.5,None shown,No,Price drop $1.4K,2026-09-20
+90210,100,b7c8a96c-daee-4f74-86fe-66493e8713d1,Corolla,LE,2024,47355,21466,$402,Hemet,CA,86,Good Deal,Hemet Chrysler Dodge Jeep Ram,4.0,None shown,No,,2026-09-20
+90210,100,9777cc74-40fb-46d2-a70d-07c3ead6d83b,Corolla,LE,2024,54001,21842,$409,Lancaster,CA,43,Good Deal,Toyota of Lancaster,4.4,None shown,Yes,High Demand,2026-09-20
+90210,100,72946e21-30b6-4c38-a37c-ed886be41276,Corolla,SE,2019,91589,16833,$315,Norco,CA,51,Good Deal,Aaron Chrysler Dodge Jeep Ram of NORCO,3.6,None shown,No,,2026-09-20
+90210,100,d7d97de6-9399-4d2b-b181-102ae3eb32dd,Corolla,SE,2025,21606,25267,$473,Riverside,CA,65,Good Deal,Raceway Nissan,3.6,None shown,No,Price drop $611,2026-09-20
+90210,100,da3ca955-0a1f-4877-9af6-f82841eefb20,Corolla,SE,2024,21960,24084,$451,Santa Monica,CA,7,Good Deal,Lexus Santa Monica,3.8,None shown,No,High Demand,2026-09-20
+90210,100,b1de4a91-39b0-4527-bee0-16c7d8f97cc8,Corolla,LE,2025,14278,22785,$426,Claremont,CA,40,Good Deal,Claremont Toyota,4.3,None shown,Yes,Price drop $200,2026-09-20
+90210,100,47e54be9-8967-48df-9f3d-43c10ff0cbd6,Corolla,SE,2023,22664,23670,$443,Los Angeles,CA,5,Great Deal,North Hollywood Toyota,4.5,None shown,No,Price drop $1.4K,2026-09-20
+90210,100,e8928bdb-8d85-4ff2-b627-e42baee1c555,Corolla,SE,2024,54772,21080,$394,Hemet,CA,84,Great Deal,Pedder Nissan,4.6,None shown,No,,2026-09-20
+90210,100,62e899a7-f1cb-49ac-9278-ccd36795402b,Corolla,CE,2008,180218,7999,$150,Cerritos,CA,25,Good Deal,AutoNation Toyota Cerritos,4.8,None shown,No,,2026-09-20
+90210,100,b1824814-66c7-418e-9d0a-9ac40b017da2,Corolla,LE,2025,32117,22622,$423,Temecula,CA,84,Good Deal,Temecula Hyundai,4.6,None shown,No,,2026-09-20
+90210,100,9777cc74-40fb-46d2-a70d-07c3ead6d83b,Corolla,LE,2024,54001,21842,$409,Lancaster,CA,43,Good Deal,Toyota of Lancaster,4.4,None shown,Yes,High Demand,2026-09-20
+90210,100,36fdad83-afb8-4971-b2a3-d6913e91d8d7,Corolla,LE,2026,2,26847,,,,,,North Hollywood Toyota,,None shown,No,,2026-09-20
+90210,100,cb09e543-c18e-491a-ae18-61415eb71ef7,Corolla,LE,2027,0,25408,,,,,,Northridge Toyota,,None shown,No,,2026-09-20
+90210,100,75061b80-067a-4868-b19a-18bceee4c46e,Corolla,XSE,2026,0,32139,,,,,,Tustin Toyota,,None shown,No,,2026-09-20
+90210,100,e94efa70-55aa-4db5-91ef-f1cfaf138f62,Corolla,XSE,2026,6,31435,,,,,,AutoNation Toyota Irvine,,None shown,No,,2026-09-20
+90210,100,7a4bf75d-cd16-49f1-8703-338521030b44,Corolla,XSE,2026,0,29244,,,,,,Toyota of Santa Barbara,,None shown,No,,2026-09-20
+90210,100,0604b6db-6fd1-439e-a6d8-e90a019caac7,Corolla,LE,2027,0,25408,,,,,,Northridge Toyota,,None shown,No,,2026-09-20
+90210,100,f4d3f7f8-6fed-4a82-8e81-1b9a1028e9c6,Corolla,SE,2027,10,28943,,,,,,AutoNation Toyota Buena Park,,None shown,No,,2026-09-20
+90210,100,b1b70907-3b3f-498d-91a5-27c2b24c9257,Corolla,L,2026,2,44174,,,,,,North Hollywood Toyota,,None shown,No,,2026-09-20
+90210,100,a96ce1fa-3704-4f56-8517-a3bdfda0316b,Corolla,XSE,2026,0,32492,,,,,,Northridge Toyota,,None shown,No,,2026-09-20
+90210,100,99ff0e58-45e8-47f4-b518-b18f0b3352f1,Corolla,XSE,2027,10,31408,,,,,,AutoNation Toyota Cerritos,,None shown,No,,2026-09-20
+90210,100,26e6054e-d5d1-4a0b-bcb3-0a73a70d837f,Corolla,LE,2027,0,25267,,,,,,Longo Toyota,,None shown,No,,2026-09-20
+90210,100,ebb22df1-1758-4a65-92b8-0fedb2f75669,Corolla,SE,2027,6,28582,,,,,,AutoNation Toyota Irvine,,None shown,No,,2026-09-20
+90210,100,6bc4013d-fd1b-4acf-b54e-db51632c2442,Corolla,XSE,2022,52305,21978,$411,Newport Beach,CA,45,Good Deal,Fletcher Jones Motorcars,4.4,None shown,No,Price drop $1K,2026-09-20
+90210,100,c36b10d9-6af4-42bc-8f87-903ceddbc27c,Corolla,SE,2026,4241,26354,$493,Westminster,CA,35,Great Deal,Beach Cities Toyota,4.6,None shown,Yes,Price drop $690,2026-09-20
+90210,100,e7ed186e-1328-4ef6-93ef-df9b05db5eed,Corolla,LE,2025,51225,21621,$405,Lancaster,CA,43,Good Deal,Toyota of Lancaster,4.4,None shown,Yes,Price drop $373,2026-09-20
+90210,100,e8928bdb-8d85-4ff2-b627-e42baee1c555,Corolla,SE,2024,54772,21080,$394,Hemet,CA,84,Great Deal,Pedder Nissan,4.6,None shown,No,,2026-09-20
+90210,100,4fda09bc-c1da-4268-bf68-1d2f82781f5a,Corolla,LE,2025,11036,24833,$465,Norwalk,CA,23,Good Deal,Norwalk Toyota,4.3,None shown,Yes,Price drop $195,2026-09-20
+90210,100,0a3ee66d-4461-468b-8df3-ce500b02fa8c,Corolla,SE,2022,44039,19990,$374,Los Angeles,CA,10,Great Deal,Nissan of Downtown L.A.,4.7,None shown,No,Price drop $605,2026-09-20
+90210,100,6513619b-ef40-4ee6-92d2-260c60623beb,Corolla,SE,2022,28090,22785,$426,Claremont,CA,40,Good Deal,Claremont Toyota,4.3,None shown,Yes,Price drop $1.2K,2026-09-20
+90210,100,884f64d7-2f8e-449d-9b8e-621b115c91b4,Corolla,LE,2024,58503,18078,$338,Anaheim,CA,37,Great Deal,Hardin Buick GMC,4.6,None shown,No,,2026-09-20
+90210,100,d473accc-894d-4103-9b71-79977432ec46,Corolla,LE,2024,49001,21721,$406,Lancaster,CA,43,Good Deal,Toyota of Lancaster,4.4,None shown,Yes,,2026-09-20
+90210,100,66f3eea1-211d-4260-bdd7-6a56209c8684,Corolla,XSE,2024,15404,28985,$542,Los Angeles,CA,5,Good Deal,North Hollywood Toyota,4.5,None shown,Yes,High Demand,2026-09-20
+90210,100,4638f314-e0e3-4b9e-abe5-0bbcd8f40bdd,Corolla,LE,2024,10519,23998,$449,$149 delivery to Burbank,CA,9,,CarMax Sacramento South,4.6,149,No,,2026-09-20
+90210,100,2081719d-a423-4056-8472-7a60b9528ffd,Corolla,50TH Anniversary Edition,2017,105692,16998,$318,Free delivery to Burbank,CA,9,Good Deal,CarMax Palm Desert,4.7,0,No,,2026-09-20
+90210,100,15fb1d63-3e3d-4803-a8c9-dd884fbb9b35,Corolla,LE,2023,75309,19910,$373,Westminster,CA,35,Fair Deal,Beach Cities Toyota,4.6,None shown,No,,2026-09-20
+90210,100,b7c8a96c-daee-4f74-86fe-66493e8713d1,Corolla,LE,2024,47355,21466,$402,Hemet,CA,86,Good Deal,Hemet Chrysler Dodge Jeep Ram,4.0,None shown,No,,2026-09-20
+90210,100,9777cc74-40fb-46d2-a70d-07c3ead6d83b,Corolla,LE,2024,54001,21842,$409,Lancaster,CA,43,Good Deal,Toyota of Lancaster,4.4,None shown,Yes,High Demand,2026-09-20
+90210,100,05eb9e4a-fa02-403a-84ea-18c69512bb3e,Corolla,SE,2023,86470,20621,$386,Temecula,CA,83,Good Deal,Temecula Valley Toyota,4.9,None shown,Yes,,2026-09-20
+90210,100,60f9a970-95d6-415e-9dfe-ff525de40325,Corolla,SE,2026,18810,26480,$495,Anaheim,CA,42,Good Deal,Weir Canyon Honda,4.8,None shown,No,Price drop $500,2026-09-20
+90210,100,93a81038-8562-47ca-beb9-a3a14d4b9b2f,Corolla,LE,2022,42906,19988,$374,Carson,CA,22,Good Deal,Kia of Carson,4.9,None shown,No,,2026-09-20
+90210,100,a1dc9d54-42b9-46f1-8d82-f3faa7dca9f4,Corolla,LE,2024,52466,21993,$412,Ventura,CA,47,Good Deal,Ventura Toyota,5.0,None shown,Yes,Price drop $167,2026-09-20
+90210,100,e19a64f9-8ce5-44fc-a007-34e49f8d96e6,Corolla,SE,2025,5719,26620,$498,Corona,CA,50,Good Deal,Toyota Corona,4.7,None shown,No,Price drop $500,2026-09-20
+90210,100,e8928bdb-8d85-4ff2-b627-e42baee1c555,Corolla,SE,2024,54772,21080,$394,Hemet,CA,84,Great Deal,Pedder Nissan,4.6,None shown,No,,2026-09-20
+90210,100,6dd844bc-8269-4380-9be8-24ed674e511a,Corolla,LE,2024,60926,20562,$385,Victorville,CA,69,Good Deal,Valley Hi Nissan,4.9,None shown,No,,2026-09-20
+90210,100,402dbbe5-8289-4ed2-a46c-eaf9c9c772bd,Corolla,SE,2019,22585,21622,$405,Tustin,CA,44,Good Deal,Tustin Toyota,4.5,None shown,Yes,Price drop $1.6K; High Demand,2026-09-20
+90210,100,87970ed7-091d-42ac-b82b-100377c1f97c,Corolla,LE,2014,142453,9784,$183,Fullerton,CA,32,Good Deal,Sterling Imports,4.7,None shown,No,Price drop $3.6K; High Demand,2026-09-20
+90210,100,b973e85a-4ebc-43c3-ad6a-99f4cc458b3a,Corolla,XSE,2027,0,32557,,,,,,Longo Toyota,,None shown,No,,2026-09-20
+90210,100,667a224d-bb11-4301-9d91-ce3188b6dac6,Corolla,XSE,2027,0,32557,,,,,,Longo Toyota,,None shown,No,,2026-09-20
+90210,100,f480ebbc-bc5b-44ac-9fdb-ba07cc08308a,Corolla,XSE,2027,10,32349,,,,,,AutoNation Toyota Irvine,,None shown,No,,2026-09-20
+90210,100,9f146603-fe89-46c2-b79b-fa0ccbb55520,Corolla,SE,2027,5,27579,,,,,,Toyota of Lancaster,,None shown,No,,2026-09-20
+90210,100,a803a8e2-ebd6-4dcb-b920-b285924df2de,Corolla,LE,2026,2,25748,,,,,,Norwalk Toyota,,None shown,No,,2026-09-20
+90210,100,be81a49d-4232-4664-a570-b4226c81a7fc,Corolla,LE,2026,2,25748,,,,,,Norwalk Toyota,,None shown,No,,2026-09-20
+90210,100,3e668775-e85b-49a9-a80e-f7a94027a49d,Corolla,SE,2027,10,27978,,,,,,AutoNation Toyota Cerritos,,None shown,No,,2026-09-20
+90210,100,edb47a4a-2d94-4d9c-ae0b-2d354848d87b,Corolla,LE,2027,10,25513,,,,,,AutoNation Toyota Cerritos,,None shown,No,,2026-09-20
+90210,100,8b2f4471-5e15-41fe-97ae-3fdb5ac8055b,Corolla,LE,2027,10,26528,,,,,,AutoNation Toyota Cerritos,,None shown,No,,2026-09-20
+90210,100,1f9867ef-79ea-4da3-ab62-77be3276f7c6,Corolla,SE,2027,10,28943,,,,,,AutoNation Toyota Buena Park,,None shown,No,,2026-09-20
+90210,100,90eae32a-1ef0-4f16-838c-cf39af45141c,Corolla,SE,2027,10,28918,,,,,,AutoNation Toyota Buena Park,,None shown,No,,2026-09-20
+90210,100,4db935ac-a78c-4d4b-94ce-4ad71040f805,Corolla,LE,2026,0,26412,,,,,,Manhattan Beach Toyota,,None shown,No,,2026-09-20
+90210,100,eff06218-a22f-457e-be8c-92a769ea865c,Corolla,Base,2009,107696,9670,$181,Glendora,CA,34,Good Deal,Glendora Chevrolet,4.4,None shown,No,Price drop $499; High Demand,2026-09-20
+90210,100,2f5f67f8-ea56-4aae-ae06-6b3ea7dede5a,Corolla,LE,2024,67742,17741,$332,Pacoima,CA,11,Great Deal,Karplus Warehouse Inc.,4.4,None shown,No,,2026-09-20
+90210,100,e7ed186e-1328-4ef6-93ef-df9b05db5eed,Corolla,LE,2025,51225,21621,$405,Lancaster,CA,43,Good Deal,Toyota of Lancaster,4.4,None shown,Yes,Price drop $373,2026-09-20
+90210,100,0c8594a5-cc76-45a7-8b39-54de051c5c9e,Corolla,LE,2025,10761,21985,$411,Santa Ana,CA,40,Good Deal,California Motors Direct,4.0,None shown,No,,2026-09-20
+90210,100,4acdda53-c1e4-4cbc-8d03-41245c765581,Corolla,S Plus,2016,71906,17998,$337,Canoga Park,CA,14,Fair Deal,CarMax Canoga Park,4.4,None shown,No,,2026-09-20
+90210,100,089e057c-6993-444e-bfbb-3d6b95ca0acf,Corolla,SE,2020,140748,13185,$247,Los Angeles,CA,6,Good Deal,Sunrise Ford - North Hollywood,4.5,None shown,No,Price drop $200,2026-09-20
+90210,100,a57c157d-65e4-43bf-9a06-3714ed56249c,Corolla,SE,2017,84355,17998,$337,Norco,CA,51,Good Deal,CarMax Norco,4.7,None shown,No,,2026-09-20
+90210,100,6978fb73-6ac8-4f7e-8f94-d06748de850d,Corolla,SE,2019,118215,15205,$284,Vista,CA,94,Good Deal,Vista Auto Sales,4.8,None shown,No,,2026-09-20
+90210,100,d473accc-894d-4103-9b71-79977432ec46,Corolla,LE,2024,49001,21721,$406,Lancaster,CA,43,Good Deal,Toyota of Lancaster,4.4,None shown,Yes,,2026-09-20
+90210,100,9bad3da5-ed38-45be-a9d8-141ec040206f,Corolla,S Premium,2016,79564,18998,$355,Bakersfield,CA,90,Good Deal,CarMax Bakersfield,4.8,None shown,No,,2026-09-20
+90210,100,a08e582d-c634-4bb8-a27b-748846905ba6,Corolla,LE,2021,80217,17910,$335,$499 delivery from National City,CA,125,Good Deal,National City Auto Center,4.9,499,No,,2026-09-20
+90210,100,62a293af-e441-4c7d-9cbd-3b4ea6babe5e,Corolla,LE,2024,43099,21998,$412,$149 delivery to Burbank,CA,9,Good Deal,CarMax Scottsdale,4.1,149,No,,2026-09-20
+90210,100,088493e4-a1d3-4710-b4a6-eedc62b805d6,Corolla,L,2017,77855,15165,$284,Covina,CA,31,Good Deal,Phat's Auto Group,,None shown,No,,2026-09-20
+90210,100,b7c8a96c-daee-4f74-86fe-66493e8713d1,Corolla,LE,2024,47355,21466,$402,Hemet,CA,86,Good Deal,Hemet Chrysler Dodge Jeep Ram,4.0,None shown,No,,2026-09-20
+90210,100,9777cc74-40fb-46d2-a70d-07c3ead6d83b,Corolla,LE,2024,54001,21842,$409,Lancaster,CA,43,Good Deal,Toyota of Lancaster,4.4,None shown,Yes,High Demand,2026-09-20
+90210,100,8dce5f7e-de45-4ff1-a420-fe6a3d8705a6,Corolla,LE,2020,33198,21998,$412,Oxnard,CA,43,Good Deal,CarMax Oxnard,4.6,None shown,No,,2026-09-20
+90210,100,dd31a640-edf9-4c89-a354-924c198175df,Corolla,LE,2020,76803,18998,$355,Palmdale,CA,38,Good Deal,CarMax Palmdale,4.6,None shown,No,,2026-09-20
+90210,100,25ca6aa2-df8d-4eba-95ac-b731e99babca,Corolla,SE,2026,1609,27998,$524,Victorville,CA,69,Good Deal,CarMax Victorville,4.6,None shown,No,,2026-09-20
+90210,100,1a71619c-4e11-4663-a9af-baa526f2ead9,Corolla,LE,2020,66670,19998,$374,Duarte,CA,25,Good Deal,CarMax San Gabriel Valley/Duarte,4.4,None shown,No,,2026-09-20
+90210,100,9d8c9d50-a7ba-4f3b-b100-e0fadb3bc3ed,Corolla,SE,2024,23317,23410,$438,Torrance,CA,19,Good Deal,South Bay Mazda,4.8,None shown,No,,2026-09-20
+90210,100,e8928bdb-8d85-4ff2-b627-e42baee1c555,Corolla,SE,2024,54772,21080,$394,Hemet,CA,84,Great Deal,Pedder Nissan,4.6,None shown,No,,2026-09-20
+90210,100,2bbc3f75-5919-4493-8c72-88d9293d50ea,Corolla,SE,2023,63598,20399,$382,Claremont,CA,40,Good Deal,Knight Claremont Chrysler Dodge Jeep Ram,4.2,None shown,No,,2026-09-20
+90210,100,fc6d9251-e9db-4775-9931-718d4607f01c,Corolla,LE,2019,85255,17998,$337,Inglewood,CA,11,Good Deal,CarMax LAX,4.5,None shown,No,,2026-09-20
+90210,100,29ca1a07-a3ba-4b3b-87b9-068ed8306185,Corolla,LE,2022,90000,16048,$300,La Habra,CA,28,Great Deal,Dapper Car Sales,4.8,None shown,No,Price drop $523,2026-09-20
+90210,100,06ce8682-7638-4692-ae3f-d161ab2a0d2c,Corolla,SE,2027,10,27338,,,,,,AutoNation Toyota Buena Park,,None shown,No,,2026-09-20
+90210,100,0426ca02-2b49-4bb8-b984-607f8c5a563d,Corolla,SE,2026,10,27747,,,,,,AutoNation Toyota Cerritos,,None shown,No,,2026-09-20
+90210,100,c0ad95f5-a969-40fa-a309-b20b675f9483,Corolla,SE,2026,2,29117,,,,,,North Hollywood Toyota,,None shown,No,,2026-09-20
+90210,100,8b730a1f-6283-4d5d-93f6-b6abe727bad0,Corolla,LE,2026,2,26847,,,,,,North Hollywood Toyota,,None shown,No,,2026-09-20
+90210,100,5ff1f422-bb7e-4e67-9378-ec9552c36d2c,Corolla,XSE,2027,2,31349,,,,,,Norwalk Toyota,,None shown,No,,2026-09-20
+90210,100,ba22b530-edab-418e-807d-6718e3c556e3,Corolla,SE,2027,0,27976,,,,,,Cabe Toyota,,None shown,No,,2026-09-20
+90210,100,c9f0a780-dbfc-4df5-8a34-fe23a97fc1a6,Corolla,LE,2026,0,26626,,,,,,Toyota of Riverside,,None shown,No,,2026-09-20
+90210,100,38e2d791-f8a2-485f-aa70-2a7aa39cb084,Corolla,XSE,2027,10,31828,,,,,,AutoNation Toyota Cerritos,,None shown,No,,2026-09-20
+90210,100,22215a2b-2fa4-4b23-b2fa-ca21abb985be,Corolla,SE,2027,0,27707,,,,,,Longo Toyota,,None shown,No,,2026-09-20
+90210,100,5b34dcd3-aa29-4388-b036-69702a586d48,Corolla,SE,2026,0,29508,,,,,,Tustin Toyota,,None shown,No,,2026-09-20
+90210,100,267d9836-957c-400a-90a5-649317820602,Corolla,LE,2027,0,25408,,,,,,Northridge Toyota,,None shown,No,,2026-09-20
+90210,100,fdbaed60-f734-4743-ac54-f7b03dd01523,Corolla,L,2026,0,41984,,,,,,Northridge Toyota,,None shown,No,,2026-09-20
+90210,100,b655d737-eddb-4289-96d3-c4797e7a2fa8,Corolla,XSE,2017,70860,19998,$374,Ontario,CA,49,Good Deal,CarMax Ontario,4.7,None shown,No,,2026-09-20
+90210,100,875fe026-eaf5-49bf-a3ef-0290b6213a04,Corolla,LE,2025,35652,20757,$388,Santa Monica,CA,7,Great Deal,Honda Santa Monica,4.4,None shown,No,Price drop $2.4K,2026-09-20
+90210,100,e7ed186e-1328-4ef6-93ef-df9b05db5eed,Corolla,LE,2025,51225,21621,$405,Lancaster,CA,43,Good Deal,Toyota of Lancaster,4.4,None shown,Yes,Price drop $373,2026-09-20
+90210,100,e9f05337-7d29-4535-80e4-1ec20904eced,Corolla,LE,2025,18909,25827,$483,Moreno Valley,CA,72,Good Deal,Moss Bros. Chrysler Dodge Jeep RAM Moreno Valley,4.4,None shown,No,,2026-09-20
+90210,100,8ba88fe1-1de6-441f-9dc8-d7621b0e18f8,Corolla,LE,2025,40498,21199,$397,Riverside,CA,59,Good Deal,Hertz Car Sales Riverside,,None shown,No,,2026-09-20
+90210,100,d6165d74-ecfc-4c61-b57b-66427e6edf79,Corolla,LE Plus,2016,79203,17998,$337,Irvine,CA,51,,CarMax Irvine,4.6,None shown,No,,2026-09-20
+90210,100,a0230036-df00-4993-838b-7d152f311938,Corolla,L,2015,76298,15998,$299,Burbank,CA,9,,CarMax Burbank,4.4,None shown,No,,2026-09-20
+90210,100,6db18520-5fc9-4292-806d-ae97a5879124,Corolla,SE,2020,53902,21998,$412,Duarte,CA,25,,CarMax San Gabriel Valley/Duarte,4.4,None shown,No,,2026-09-20
+90210,100,d473accc-894d-4103-9b71-79977432ec46,Corolla,LE,2024,49001,21721,$406,Lancaster,CA,43,Good Deal,Toyota of Lancaster,4.4,None shown,Yes,,2026-09-20
+90210,100,b1c61dcd-efd4-4d2b-b1b0-b61a5360d55b,Corolla,S,2015,72712,16998,$318,Murrieta,CA,80,,CarMax Murrieta,4.5,None shown,No,,2026-09-20
+90210,100,3a8eb025-a364-4c52-a05f-afef94dce071,Corolla,LE,2023,50237,20910,$391,$499 delivery from National City,CA,125,Good Deal,National City Auto Center,4.9,499,No,,2026-09-20
+90210,100,4b50c595-a4fc-42cd-94ff-7487afcdb3bc,Corolla,LE,2024,7192,23998,$449,$149 delivery to Burbank,CA,9,Great Deal,CarMax Phoenix-Gilbert,4.7,149,No,,2026-09-20
+90210,100,ea7b4390-e13d-46d6-9184-ea4655ab1ff1,Corolla,XSE,2024,65825,21199,$397,Claremont,CA,40,Great Deal,Knight Claremont Chrysler Dodge Jeep Ram,4.2,None shown,No,,2026-09-20
+90210,100,b7c8a96c-daee-4f74-86fe-66493e8713d1,Corolla,LE,2024,47355,21466,$402,Hemet,CA,86,Good Deal,Hemet Chrysler Dodge Jeep Ram,4.0,None shown,No,,2026-09-20
+90210,100,9777cc74-40fb-46d2-a70d-07c3ead6d83b,Corolla,LE,2024,54001,21842,$409,Lancaster,CA,43,Good Deal,Toyota of Lancaster,4.4,None shown,Yes,High Demand,2026-09-20
+90210,100,7329f40c-6f0c-4cf6-a1d9-5de3e8b4b20b,Corolla,LE,2020,55427,20998,$393,Costa Mesa,CA,41,,CarMax Costa Mesa,4.4,None shown,No,,2026-09-20
+90210,100,51caed1a-598a-421c-8c06-dd3cad254533,Corolla,SE,2017,128099,13570,$254,Fontana,CA,56,Good Deal,Carcom Auto Group,,None shown,No,High Demand,2026-09-20
+90210,100,f07fa772-6ee6-4bf1-8b65-e95359778149,Corolla,LE,2022,131827,13885,$260,Rosemead,CA,18,,Nextcar Motor,,None shown,No,,2026-09-20
+90210,100,2393781e-4ca6-485b-96b9-698c310a0f68,Corolla,XSE,2019,64384,20073,$376,Huntington Beach,CA,38,Good Deal,Toyota of Huntington Beach,3.9,None shown,No,,2026-09-20
+90210,100,3330ba0e-6dc1-4d21-9e50-4713647aed9a,Corolla,LE,2022,69973,19095,$357,Riverside,CA,59,Good Deal,DriveTime of Riverside,4.9,None shown,No,,2026-09-20
+90210,100,e8928bdb-8d85-4ff2-b627-e42baee1c555,Corolla,SE,2024,54772,21080,$394,Hemet,CA,84,Great Deal,Pedder Nissan,4.6,None shown,No,,2026-09-20
+90210,100,dbae12ee-4fcc-4859-a244-fd2c7e24d8c1,Corolla,LE,2022,67454,21990,$411,Santa Ana,CA,40,,JP Motors,,None shown,No,,2026-09-20
+90210,100,463dcbc9-8538-4a06-b422-32a69107151c,Corolla,LE,2021,96938,17998,$337,Ontario,CA,49,,CarMax Ontario,4.7,None shown,No,,2026-09-20
+90210,100,05e54b5c-17d2-4081-98a4-17c6e8101c0d,Corolla,S Plus,2015,163636,10665,$200,Covina,CA,31,Good Deal,Phat's Auto Group,,None shown,No,,2026-09-20
+90210,100,3bf5a164-e62d-4e92-bb60-df250f6474a8,Corolla,XSE,2027,0,32223,,,,,,Northridge Toyota,,None shown,No,,2026-09-20
+90210,100,13ff2335-9918-4c11-8fd2-d1b7b105235b,Corolla,LE,2027,0,25408,,,,,,Northridge Toyota,,None shown,No,,2026-09-20
+90210,100,67cd7c94-206f-4520-b6f8-f46be75315c4,Corolla,LE,2026,0,26337,,,,,,Northridge Toyota,,None shown,No,,2026-09-20
+90210,100,966f4687-3dd9-404e-a629-4976a688bc5d,Corolla,LE,2027,0,26543,,,,,,Northridge Toyota,,None shown,No,,2026-09-20
+90210,100,90eb40d0-3160-4346-afd2-7ad0d8dc62c4,Corolla,LE,2027,10,26220,,,,,,AutoNation Toyota Irvine,,None shown,No,,2026-09-20
+90210,100,2beaca21-a2df-4746-ab2c-6a020a06b9dd,Corolla,SE,2027,0,28672,,,,,,Longo Toyota,,None shown,No,,2026-09-20
+90210,100,f9bb4bab-ddb4-4d8a-b8eb-8d6d5fdb436e,Corolla,LE,2027,0,25267,,,,,,Longo Toyota,,None shown,No,,2026-09-20
+90210,100,8a69c270-bf61-45b4-8b0e-e937ccd836e1,Corolla,LE,2027,0,25267,,,,,,Longo Toyota,,None shown,No,,2026-09-20
+90210,100,c6c2171e-9fd4-4c11-a92b-e42400ab1ecb,Corolla,LE,2026,10,26303,,,,,,AutoNation Toyota Cerritos,,None shown,No,,2026-09-20
+90210,100,06baacd4-fe11-4434-8b92-19898e186c55,Corolla,SE,2027,0,27707,,,,,,Longo Toyota,,None shown,No,,2026-09-20
+90210,100,e3558289-e160-41e6-8367-6c2f38fef770,Corolla,LE,2027,10,26528,,,,,,AutoNation Toyota Buena Park,,None shown,No,,2026-09-20
+90210,100,ea274686-1bce-4ae1-ae6c-a3ac6df98dc3,Corolla,LE,2026,0,26660,,,,,,Tustin Toyota,,None shown,No,,2026-09-20
+90210,100,d8ca14bd-0de1-42e5-bd25-69d393ac2411,Corolla,SE,2024,42069,23683,$443,Duarte,CA,25,,Envision Ford of Duarte,4.4,None shown,No,,2026-09-20
+90210,100,aa8ac84d-a9c7-447c-8845-20493a060cb2,Corolla,LE,2024,28259,21998,$412,Duarte,CA,25,,CarMax San Gabriel Valley/Duarte,4.4,None shown,No,,2026-09-20
+90210,100,e7ed186e-1328-4ef6-93ef-df9b05db5eed,Corolla,LE,2025,51225,21621,$405,Lancaster,CA,43,Good Deal,Toyota of Lancaster,4.4,None shown,Yes,Price drop $373,2026-09-20
+90210,100,cfc5c3bf-00e2-42f7-b13c-dd31ec7b5e16,Corolla,SE,2026,4592,26998,$505,Murrieta,CA,80,Good Deal,CarMax Murrieta,4.5,None shown,No,Price drop $1K,2026-09-20
+90210,100,8f6e8a10-6d37-493e-b97b-583e810165e0,Corolla,LE,2025,24576,22801,$427,San Bernardino,CA,64,,Diamond Chevrolet of San Bernardino,4.0,None shown,No,,2026-09-20
+90210,100,3edb0b8a-ac0a-4a58-ae23-dfe0ff382bda,Corolla,LE,2022,72321,20990,$393,Santa Ana,CA,40,,JP Motors,,None shown,No,,2026-09-20
+90210,100,acb1af94-3ffa-41de-a7f6-893ea23c0b66,Corolla,LE,2021,87105,18998,$355,Ontario,CA,49,,CarMax Ontario,4.7,None shown,No,,2026-09-20
+90210,100,d90e0b15-0539-4867-93cc-c81cc6cc6177,Corolla,S,2013,96128,10699,$200,Torrance,CA,22,Great Deal,AutoNation Acura South Bay,4.9,None shown,No,Price drop $2K,2026-09-20
+90210,100,d473accc-894d-4103-9b71-79977432ec46,Corolla,LE,2024,49001,21721,$406,Lancaster,CA,43,Good Deal,Toyota of Lancaster,4.4,None shown,Yes,,2026-09-20
+90210,100,5a230c78-0900-4ce5-9197-0fac50a56d89,Corolla,LE Plus,2015,112299,11079,$207,Orange,CA,38,Great Deal,Orange Auto Sales LLC,,None shown,No,,2026-09-20
+90210,100,2e1deba8-9564-45c7-a117-4c434d624001,Corolla,LE,2024,54109,19448,$364,$562 delivery from Scottsdale,AZ,375,Good Deal,Right Honda,4.3,562,No,Price drop $189,2026-09-20
+90210,100,a85dd954-7a1b-4f6c-abf2-9060ce0ed930,Corolla,LE,2024,55244,20998,$393,$149 delivery to Burbank,CA,9,Great Deal,CarMax Phoenix-West Valley,4.4,149,No,,2026-09-20
+90210,100,b7c8a96c-daee-4f74-86fe-66493e8713d1,Corolla,LE,2024,47355,21466,$402,Hemet,CA,86,Good Deal,Hemet Chrysler Dodge Jeep Ram,4.0,None shown,No,,2026-09-20
+90210,100,b7c8a96c-daee-4f74-86fe-66493e8713d1,Corolla,LE,2024,47355,21466,$402,Hemet,CA,86,Good Deal,Hemet Chrysler Dodge Jeep Ram,4.0,None shown,No,,2026-09-20
+90210,100,9777cc74-40fb-46d2-a70d-07c3ead6d83b,Corolla,LE,2024,54001,21842,$409,Lancaster,CA,43,Good Deal,Toyota of Lancaster,4.4,None shown,Yes,High Demand,2026-09-20
+90210,100,053b3f80-c0ad-4067-9e7e-d85112bf88ae,Corolla,LE,2010,109272,8340,$156,Lawndale,CA,15,Good Deal,"Golden Bull Auto, Inc.",,None shown,No,,2026-09-20
+90210,100,2e45880e-80ff-443d-8a21-6674bb35e604,Corolla,LE,2011,118134,9080,$170,Thousand Oaks,CA,25,Good Deal,805 Auto Group,,None shown,No,,2026-09-20
+90210,100,86842322-24ca-4d61-9128-7bd5b1fde2db,Corolla,S,2009,139030,7990,$150,Lawndale,CA,15,Good Deal,"Golden Bull Auto, Inc.",,None shown,No,,2026-09-20
+90210,100,b06b04ec-4c4d-4bd0-81a1-37bae2d9d468,Corolla,S Plus,2015,107952,13122,$246,Temecula,CA,84,Good Deal,Temecula Hyundai,4.6,None shown,No,,2026-09-20
+90210,100,4e1f376c-eb66-409b-bd5e-95fa3ba03faa,Corolla,LE,2009,141736,7790,$146,Lawndale,CA,15,Good Deal,"Golden Bull Auto, Inc.",,None shown,No,,2026-09-20
+90210,100,e8928bdb-8d85-4ff2-b627-e42baee1c555,Corolla,SE,2024,54772,21080,$394,Hemet,CA,84,Great Deal,Pedder Nissan,4.6,None shown,No,,2026-09-20
+90210,100,86ebb2cb-a18f-4953-a8e8-59797c0cb73a,Corolla,LE,2015,74990,11181,$209,Pacoima,CA,11,Great Deal,Karplus Warehouse Inc.,4.4,None shown,No,Price drop $1K,2026-09-20
+90210,100,1e67a81a-e743-4cc8-b73c-b131f68daf3f,Corolla,S Special Edition,2013,67047,14621,$274,Temecula,CA,83,Fair Deal,Temecula Valley Toyota,4.9,None shown,No,High Demand,2026-09-20
+90210,100,7bc01492-1e87-4204-b7e0-3865fe300314,Corolla,LE,2013,140120,8890,$166,Lawndale,CA,15,Good Deal,"Golden Bull Auto, Inc.",,None shown,No,,2026-09-20
+90210,100,04f31428-72ca-46a1-a5d4-62376b88fc8c,Corolla,LE,2027,0,25267,,,,,,Longo Toyota,,None shown,No,,2026-09-20
+90210,100,0b6b6489-4234-4412-98bd-1736ff14d833,Corolla,LE,2027,0,25267,,,,,,Longo Toyota,,None shown,No,,2026-09-20
+90210,100,79261987-5867-4f68-9d5b-ba171c102fb0,Corolla,LE,2026,95,27148,,,,,,Toyota of Lancaster,,None shown,No,,2026-09-20
+90210,100,0acd5ce6-b974-42df-8f2d-b0a080f391dd,Corolla,SE,2027,0,28345,,,,,,Tustin Toyota,,None shown,No,,2026-09-20
+90210,100,f18f482a-3460-449e-8229-497d49a0f480,Corolla,LE,2027,0,25267,,,,,,Longo Toyota,,None shown,No,,2026-09-20
+90210,100,176265d1-e0ff-4be7-88e9-29485f9d4171,Corolla,LE,2027,10,25431,,,,,,AutoNation Toyota Irvine,,None shown,No,,2026-09-20
+90210,100,b43de32a-b250-43af-8923-d59bffb78b10,Corolla,LE,2027,10,25431,,,,,,AutoNation Toyota Irvine,,None shown,No,,2026-09-20
+90210,100,a6eb91de-38c5-4a99-a4fc-f183bd7bb858,Corolla,LE,2027,10,26528,,,,,,AutoNation Toyota Buena Park,,None shown,No,,2026-09-20
+90210,100,84a0f4ce-4e93-4779-a952-e737969671c6,Corolla,SE,2026,0,27677,,,,,,Moss Bros. Toyota,,None shown,No,,2026-09-20
+90210,100,c13414c2-fcfa-446f-839d-1e94b9952a8b,Corolla,XSE,2027,10,30568,,,,,,AutoNation Toyota Buena Park,,None shown,No,,2026-09-20
+90210,100,9c50cf32-c991-4e65-a841-39d0a0480cf3,Corolla,LE,2027,0,25267,,,,,,Longo Toyota,,None shown,No,,2026-09-20
+90210,100,f35a3869-e39b-4727-adfc-8bd3a5f14b9e,Corolla,LE,2027,0,25267,,,,,,Longo Toyota,,None shown,No,,2026-09-20
+90210,100,8896d0e8-869e-4baf-9f0e-86a9b071ba1b,Corolla,LE,2020,137480,11988,$224,Rosemead,CA,19,Great Deal,FJ Motor Group,,None shown,No,,2026-09-20
+90210,100,92ac5b1c-1f07-4044-bd89-c5efa700ed90,Corolla,S,2013,92742,13076,$245,Norwalk,CA,23,Fair Deal,Norwalk Toyota,4.3,None shown,No,High Demand,2026-09-20
+90210,100,e7ed186e-1328-4ef6-93ef-df9b05db5eed,Corolla,LE,2025,51225,21621,$405,Lancaster,CA,43,Good Deal,Toyota of Lancaster,4.4,None shown,Yes,Price drop $373,2026-09-20
+90210,100,ec57105b-71b9-47ec-80a2-a1e0bb0152fa,Corolla,S w/Special Edition Pkg,2016,101445,11978,$224,Pacoima,CA,11,Great Deal,Karplus Warehouse Inc.,4.4,None shown,No,,2026-09-20
+90210,100,88b3b9dc-2a22-44ea-8c78-355a67a83b92,Corolla,LE,2017,160560,9995,$187,Alhambra,CA,16,Great Deal,Wondries Toyota,4.5,None shown,No,Price drop $2.6K,2026-09-20
+90210,100,62dc2ac1-8a4a-42c3-ae75-7404ddf08bac,Corolla,SE,2019,39228,20610,$386,Bellflower,CA,23,Fair Deal,605 Auto Sales,,None shown,No,,2026-09-20
+90210,100,17e633a0-717b-420e-a1b1-38ded8d18b44,Corolla,LE Plus,2016,80150,14895,$279,Colton,CA,63,Good Deal,Diamond Auto Exchange,,None shown,No,Price drop $100,2026-09-20
+90210,100,0ccd2a0b-52c2-43b3-9157-9da1e53c2aa8,Corolla,LE,2018,127655,11995,$224,Los Angeles,CA,10,Great Deal,Nissan of Downtown L.A.,4.7,None shown,No,Price drop $928,2026-09-20
+90210,100,d473accc-894d-4103-9b71-79977432ec46,Corolla,LE,2024,49001,21721,$406,Lancaster,CA,43,Good Deal,Toyota of Lancaster,4.4,None shown,Yes,,2026-09-20
+90210,100,3304f391-070c-42a1-87e1-440bfbee1f71,Corolla,LE,2009,124377,7690,$144,Bellflower,CA,23,Good Deal,605 Auto Sales,,None shown,No,,2026-09-20
+90210,100,e23baa00-b7c4-4702-9eed-d95ff757e5f4,Corolla,LE,2026,3404,25998,$486,$149 delivery to Burbank,CA,9,Good Deal,CarMax Phoenix-Gilbert,4.7,149,No,,2026-09-20
+90210,100,0c1d4608-27a3-466a-ab27-3c948600b4d1,Corolla,S Plus,2015,65473,18998,$355,$149 delivery to Burbank,CA,9,Good Deal,CarMax Capitol Expressway,4.3,149,No,,2026-09-20
+90210,100,14a55ed9-f1e9-4794-8069-d3d37e96ffac,Corolla,LE,2024,53346,22160,$415,Ventura,CA,47,Good Deal,Ventura Toyota,5.0,None shown,Yes,,2026-09-20
+90210,100,b7c8a96c-daee-4f74-86fe-66493e8713d1,Corolla,LE,2024,47355,21466,$402,Hemet,CA,86,Good Deal,Hemet Chrysler Dodge Jeep Ram,4.0,None shown,No,,2026-09-20
+90210,100,9777cc74-40fb-46d2-a70d-07c3ead6d83b,Corolla,LE,2024,54001,21842,$409,Lancaster,CA,43,Good Deal,Toyota of Lancaster,4.4,None shown,Yes,High Demand,2026-09-20
+90210,100,9e0f26a9-95f3-49f9-b791-70d43323ba9f,Corolla,S,2009,124393,9165,$171,Covina,CA,31,Good Deal,Phat's Auto Group,,None shown,No,,2026-09-20
+90210,100,4f3660cb-6fad-4e69-b754-891f44df0b78,Corolla,S,2009,141003,9080,$170,Thousand Oaks,CA,25,Fair Deal,805 Auto Group,,None shown,No,,2026-09-20
+90210,100,93578c5d-5e7b-46c7-92ee-53c9efeaa625,Corolla,LE,2010,134780,7990,$150,Lawndale,CA,15,Good Deal,"Golden Bull Auto, Inc.",,None shown,No,High Demand,2026-09-20
+90210,100,a904d8c0-e1e7-491d-9da1-d17d650db9ea,Corolla,LE,2013,98517,12165,$228,Covina,CA,31,Good Deal,Phat's Auto Group,,None shown,No,,2026-09-20
+90210,100,5f1906db-80e9-42d9-b5d3-8a632283ca13,Corolla,S,2010,159544,8739,$164,Thousand Oaks,CA,25,Good Deal,805 Auto Group,,None shown,No,High Demand,2026-09-20
+90210,100,e8928bdb-8d85-4ff2-b627-e42baee1c555,Corolla,SE,2024,54772,21080,$394,Hemet,CA,84,Great Deal,Pedder Nissan,4.6,None shown,No,,2026-09-20
+90210,100,8344298a-167a-40ec-96cb-01b0d53afae0,Corolla,LE,2011,131867,7570,$142,Fontana,CA,43,Good Deal,Kar Company,,None shown,No,Price drop $700,2026-09-20
+90210,100,c849ba6b-612f-4b4b-89a3-2f949d15a087,Corolla,SE,2019,96883,14995,$281,Norco,CA,51,Great Deal,Mas Motors,,None shown,No,,2026-09-20
+90210,100,da858b4b-c2c6-4805-9f3d-9c18b3b64192,Corolla,LE,2012,161098,8665,$162,Covina,CA,31,Good Deal,Phat's Auto Group,,None shown,No,,2026-09-20
+90210,100,cedd1a11-2589-460b-ac74-05ba3128c628,Corolla,LE,2026,10,25676,,,,,,AutoNation Toyota Irvine,,None shown,No,,2026-09-20
+90210,100,b23a980f-9d10-478a-9de7-ecee3ada10d9,Corolla,LE,2026,5,27134,,,,,,Toyota of Lancaster,,None shown,No,,2026-09-20
+90210,100,33e7a7e6-f479-43bb-a6ec-b5ddf4ab13fa,Corolla,LE,2027,0,25267,,,,,,Longo Toyota,,None shown,No,,2026-09-20
+90210,100,8ecfd678-4e4a-45e6-a670-530f1428812e,Corolla,LE,2027,0,26353,,,,,,Tustin Toyota,,None shown,No,,2026-09-20
+90210,100,9d48355b-7df9-4fb1-aefb-4405b8981036,Corolla,SE,2027,0,27707,,,,,,Longo Toyota,,None shown,No,,2026-09-20
+90210,100,a2921925-4697-4997-971e-2dcb440c7d7e,Corolla,SE,2027,10,27808,,,,,,AutoNation Toyota Cerritos,,None shown,No,,2026-09-20
+90210,100,4d5d1441-7f29-4122-b320-83a1f9f7fd94,Corolla,SE,2027,10,28798,,,,,,AutoNation Toyota Cerritos,,None shown,No,,2026-09-20
+90210,100,5bea8ca4-19be-4426-94df-34d17ec5280b,Corolla,SE,2027,0,27707,,,,,,Longo Toyota,,None shown,No,,2026-09-20
+90210,100,ecdeb5d2-1777-4d49-83b7-1bb5274968d8,Corolla,XSE,2027,5,30440,,,,,,Longo Toyota,,None shown,No,,2026-09-20
+90210,100,27393e5d-39fe-48ad-931b-47db5a19b14e,Corolla,XSE,2027,5,30940,,,,,,Longo Toyota,,None shown,No,,2026-09-20
+90210,100,45edebcc-69f3-4dc7-a74e-dfae868f0017,Corolla,SE,2026,3,29489,,,,,,Tustin Toyota,,None shown,No,,2026-09-20
+90210,100,a66047a3-5dde-4f25-8d59-9c4557514250,Corolla,LE,2027,0,25267,,,,,,Longo Toyota,,None shown,No,,2026-09-20
+90210,100,73d3ca52-b033-4932-b90f-d1b5f71f26f6,Corolla,XSE,2019,148879,13783,$258,Corona,CA,50,Good Deal,Toyota Corona,4.7,None shown,No,,2026-09-20
+90210,100,0f069234-2894-42c6-998d-b6a5e333c080,Corolla,SE,2019,169430,12165,$228,Covina,CA,31,Good Deal,Phat's Auto Group,,None shown,No,,2026-09-20
+90210,100,e7ed186e-1328-4ef6-93ef-df9b05db5eed,Corolla,LE,2025,51225,21621,$405,Lancaster,CA,43,Good Deal,Toyota of Lancaster,4.4,None shown,Yes,Price drop $373,2026-09-20
+90210,100,d25992dd-daf0-4c3d-93f2-0cd1ce112cc7,Corolla,LE,2017,139936,12739,$238,Thousand Oaks,CA,25,Good Deal,805 Auto Group,,None shown,No,High Demand,2026-09-20
+90210,100,b6235f52-91c8-4d55-ac28-e5fc12e4a258,Corolla,LE,2022,52033,19585,$366,Los Angeles,CA,5,Great Deal,North Hollywood Toyota,4.5,None shown,Yes,Price drop $385; High Demand,2026-09-20
+90210,100,e1ec1b34-7854-48a0-b70e-8775aba2a531,Corolla,LE,2024,59125,20922,$391,Tustin,CA,44,Good Deal,Tustin Toyota,4.5,None shown,No,Price drop $2.2K,2026-09-20
+90210,100,c5286a18-aa93-4195-a18b-10450b0171cf,Corolla,XSE,2026,4428,29068,$544,Goleta,CA,84,Good Deal,Toyota of Santa Barbara,,None shown,No,,2026-09-20
+90210,100,fd58272d-b916-49aa-9c4a-d090c7bca389,Corolla,LE,2015,129191,12165,$228,Covina,CA,31,Good Deal,Phat's Auto Group,,None shown,No,,2026-09-20
+90210,100,d473accc-894d-4103-9b71-79977432ec46,Corolla,LE,2024,49001,21721,$406,Lancaster,CA,43,Good Deal,Toyota of Lancaster,4.4,None shown,Yes,,2026-09-20
+90210,100,e8fa3a28-5c4a-47f6-b190-e4e8ab0e4a21,Corolla,SE,2020,125777,15165,$284,Covina,CA,31,Good Deal,Phat's Auto Group,,None shown,No,,2026-09-20
+90210,100,cf0bd66f-b4a7-4f79-8a0c-ade5f0e68323,Corolla,LE Eco Plus,2014,73002,16998,$318,$149 delivery to Burbank,CA,9,Great Deal,CarMax Capitol Expressway,4.3,149,No,,2026-09-20
+90210,100,64c0c117-8849-46b0-8bd9-90c69f27ef5a,Corolla,SE,2026,696,28998,$543,$199 delivery to Burbank,CA,9,Good Deal,CarMax Tucson - East,4.7,199,No,,2026-09-20
+90210,100,47e54be9-8967-48df-9f3d-43c10ff0cbd6,Corolla,SE,2023,22664,23670,$443,Los Angeles,CA,5,Great Deal,North Hollywood Toyota,4.5,None shown,No,Price drop $1.4K,2026-09-20
+90210,100,b7c8a96c-daee-4f74-86fe-66493e8713d1,Corolla,LE,2024,47355,21466,$402,Hemet,CA,86,Good Deal,Hemet Chrysler Dodge Jeep Ram,4.0,None shown,No,,2026-09-20
+90210,100,9777cc74-40fb-46d2-a70d-07c3ead6d83b,Corolla,LE,2024,54001,21842,$409,Lancaster,CA,43,Good Deal,Toyota of Lancaster,4.4,None shown,Yes,High Demand,2026-09-20
+90210,100,4a21b708-7800-4092-b7fe-4b098bf00932,Corolla,S,2015,40469,19998,$374,Norco,CA,51,Good Deal,CarMax Norco,4.7,None shown,No,,2026-09-20
+90210,100,f12f3bcd-6d7a-4457-9d83-add1f70697b0,Corolla,LE,2024,49976,19910,$373,Cerritos,CA,25,Good Deal,AutoNation Toyota Cerritos,4.8,None shown,Yes,High Demand,2026-09-20
+90210,100,6cbecb30-507f-47fa-9ce5-b1440c176754,Corolla,S Plus,2015,114325,14998,$281,Norco,CA,51,Fair Deal,CarMax Norco,4.7,None shown,No,,2026-09-20
+90210,100,0bd6319b-ca84-498d-9175-dcca9c61c02d,Corolla,SE,2023,62099,20985,$393,Santa Ana,CA,40,Good Deal,California Motors Direct,4.0,None shown,No,,2026-09-20
+90210,100,f5802811-7ea5-43ad-a11f-a13b015c7823,Corolla,LE,2019,41436,17499,$327,Thousand Oaks,CA,29,Great Deal,Inside Car Guys LLC,3.5,None shown,No,Price drop $500,2026-09-20
+90210,100,e8928bdb-8d85-4ff2-b627-e42baee1c555,Corolla,SE,2024,54772,21080,$394,Hemet,CA,84,Great Deal,Pedder Nissan,4.6,None shown,No,,2026-09-20
+90210,100,9c76c4ce-5360-454b-9cc6-5ae080da14f9,Corolla,LE Plus,2016,142301,12995,$243,Thousand Oaks,CA,29,Fair Deal,Inside Car Guys LLC,3.5,None shown,No,,2026-09-20
+90210,100,839b38bd-13f0-4c90-92d9-1c29bb295f5c,Corolla,S Premium,2016,79914,16122,$302,Temecula,CA,84,Good Deal,Temecula Hyundai,4.6,None shown,No,,2026-09-20
+90210,100,94c61e68-17d9-4716-9c5a-16cfc1776481,Corolla,LE,2026,13355,22795,$427,Los Angeles,CA,10,Great Deal,Nissan of Downtown L.A.,4.7,None shown,No,Price drop $104,2026-09-20
+90210,100,27902ecf-5e74-44e4-a9f3-33d80ad7f608,Corolla,SE,2027,10,29613,,,,,,AutoNation Toyota Irvine,,None shown,No,,2026-09-20
+90210,100,1f789994-87a1-483e-99ab-7543c669a9c7,Corolla,SE,2027,0,28948,,,,,,Tustin Toyota,,None shown,No,,2026-09-20
+90210,100,0c966b18-b935-417f-a56b-8c07b6fdca7d,Corolla,LE,2027,0,25267,,,,,,Longo Toyota,,None shown,No,,2026-09-20
+90210,100,1f72b042-72d7-436c-af9f-0dec33cd6a5a,Corolla,SE,2027,10,27978,,,,,,AutoNation Toyota Buena Park,,None shown,No,,2026-09-20
+90210,100,826e6ed8-0430-4729-b69b-04ad577cfc16,Corolla,LE,2027,0,25267,,,,,,Longo Toyota,,None shown,No,,2026-09-20
+90210,100,bf7308d7-f43d-40d3-9075-68ecf1916164,Corolla,LE,2027,0,25267,,,,,,Longo Toyota,,None shown,No,,2026-09-20
+90210,100,be0a7b7e-3a53-4cc5-9223-18c4d196a709,Corolla,LE,2027,0,25267,,,,,,Longo Toyota,,None shown,No,,2026-09-20
+90210,100,ac032e39-c9b5-4271-905e-83e1eee7e6eb,Corolla,LE,2027,0,25267,,,,,,Longo Toyota,,None shown,No,,2026-09-20
+90210,100,1957c82e-e064-4aa9-8144-99579444d157,Corolla,LE,2027,0,25267,,,,,,Longo Toyota,,None shown,No,,2026-09-20
+90210,100,8f68d8fc-dc6e-41c2-ae78-e06fdaa455fe,Corolla,LE,2027,0,25267,,,,,,Longo Toyota,,None shown,No,,2026-09-20
+90210,100,4704b24b-2f26-4a4c-891a-7e74068f8ba2,Corolla,LE,2027,0,25267,,,,,,Longo Toyota,,None shown,No,,2026-09-20
+90210,100,9824ad9b-82d3-47d5-a637-e6ed3e14ef06,Corolla,LE,2027,0,25267,,,,,,Longo Toyota,,None shown,No,,2026-09-20
+90210,100,396ef57b-79d5-41c4-aa8d-8deefede03ed,Corolla,LE Premium,2014,102473,15998,$299,Buena Park,CA,29,Fair Deal,CarMax Buena Park,4.3,None shown,No,,2026-09-20
+90210,100,58cea652-d647-49e2-bbf6-0384527a50d1,Corolla,LE,2019,115773,15998,$299,Burbank,CA,9,Good Deal,CarMax Burbank,4.4,None shown,No,,2026-09-20
+90210,100,e7ed186e-1328-4ef6-93ef-df9b05db5eed,Corolla,LE,2025,51225,21621,$405,Lancaster,CA,43,Good Deal,Toyota of Lancaster,4.4,None shown,Yes,Price drop $373,2026-09-20
+90210,100,daae1e15-04ec-4461-812d-4fd8e8440632,Corolla,SE,2020,101963,16700,$312,Norco,CA,51,Good Deal,Mas Motors,,None shown,No,,2026-09-20
+90210,100,ea82772e-9f47-415a-8abf-f2c88d55dbe7,Corolla,SE,2024,66427,21110,$395,Los Angeles,CA,10,Good Deal,Kia Downtown Los Angeles,4.3,None shown,No,,2026-09-20
+90210,100,50df3a38-084c-487c-9da7-b3c18eb2c5fc,Corolla,SE,2019,159593,12165,$228,Covina,CA,31,Good Deal,Phat's Auto Group,,None shown,No,,2026-09-20
+90210,100,d959c055-ddf4-4256-9f80-87b663f272dd,Corolla,LE,2024,57805,20920,$391,Lancaster,CA,43,Good Deal,Toyota of Lancaster,4.4,None shown,Yes,High Demand,2026-09-20
+90210,100,e82d3100-89e7-4847-ad72-57a4f106b862,Corolla,LE,2025,17191,24590,$460,Norwalk,CA,23,Good Deal,Norwalk Toyota,4.3,None shown,Yes,Price drop $164,2026-09-20
+90210,100,d473accc-894d-4103-9b71-79977432ec46,Corolla,LE,2024,49001,21721,$406,Lancaster,CA,43,Good Deal,Toyota of Lancaster,4.4,None shown,Yes,,2026-09-20
+90210,100,b501cf3f-2fed-44ef-81d5-6bbbb78f4589,Corolla,LE,2023,54268,18995,$355,Los Angeles,CA,10,Good Deal,Nissan of Downtown L.A.,4.7,None shown,No,Price drop $290,2026-09-20
+90210,100,e2485802-038e-4470-ae92-2e232f600892,Corolla,LE,2025,43640,20873,$391,$562 delivery from Scottsdale,AZ,375,Good Deal,Right Honda,4.3,562,No,High Demand,2026-09-20
+90210,100,25d6f3e1-c8d9-49dc-be43-2d4cf184dbdb,Corolla,LE,2025,53316,20629,$386,$562 delivery from Scottsdale,AZ,375,Good Deal,Right Honda,4.3,562,No,Price drop $204,2026-09-20
+90210,100,ad2a4604-ac29-461d-a3fb-c96897ebf7d0,Corolla,LE,2018,106441,14499,$271,Alhambra,CA,16,Good Deal,Wondries Toyota,4.5,None shown,No,High Demand,2026-09-20
+90210,100,b7c8a96c-daee-4f74-86fe-66493e8713d1,Corolla,LE,2024,47355,21466,$402,Hemet,CA,86,Good Deal,Hemet Chrysler Dodge Jeep Ram,4.0,None shown,No,,2026-09-20
+90210,100,9777cc74-40fb-46d2-a70d-07c3ead6d83b,Corolla,LE,2024,54001,21842,$409,Lancaster,CA,43,Good Deal,Toyota of Lancaster,4.4,None shown,Yes,High Demand,2026-09-20
+90210,100,65b727c9-0385-4766-b139-5c48b2636434,Corolla,LE,2024,57811,20562,$385,Victorville,CA,69,Good Deal,Valley Hi Nissan,4.9,None shown,No,High Demand,2026-09-20
+90210,100,03a15f08-57d0-45ef-ad7d-4029218b4fb6,Corolla,LE,2022,75182,16999,$318,Fontana,CA,57,Good Deal,American Fleet Inc,,None shown,No,,2026-09-20
+90210,100,5509c177-21e3-4f73-85c7-636243fb40ce,Corolla,S Plus,2014,91442,16080,$301,Palmdale,CA,38,Fair Deal,Camacho Mitsubishi,,None shown,No,Price drop $1K,2026-09-20
+90210,100,e266bc8d-3abb-4e8e-9166-1ccf6367104b,Corolla,LE,2023,31262,21446,$401,Cerritos,CA,25,Good Deal,AutoNation Toyota Cerritos,4.8,None shown,Yes,High Demand,2026-09-20
+90210,100,df81b846-4100-45d9-901c-2636f01ee903,Corolla,LE Special Edition,2013,129752,10079,$189,Temecula,CA,85,Good Deal,Old Town Motors,,None shown,No,High Demand,2026-09-20
+90210,100,e8928bdb-8d85-4ff2-b627-e42baee1c555,Corolla,SE,2024,54772,21080,$394,Hemet,CA,84,Great Deal,Pedder Nissan,4.6,None shown,No,,2026-09-20
+90210,100,56ec574a-18f9-491e-b5c0-0ba59c667eb6,Corolla,SE,2020,63669,18877,$353,Carson,CA,22,Good Deal,Kia of Carson,4.9,None shown,No,High Demand,2026-09-20
+90210,100,7ab7138d-a6d5-4154-a62e-6cb994a058ba,Corolla,SE,2025,29768,23920,$448,Los Angeles,CA,5,Great Deal,North Hollywood Toyota,4.5,None shown,Yes,Price drop $150,2026-09-20
+90210,100,3100974c-ce38-435e-ace2-659a8247c4fb,Corolla,LE,2024,15016,22573,$422,Huntington Beach,CA,38,Good Deal,Toyota of Huntington Beach,3.9,None shown,Yes,High Demand,2026-09-20
+90210,100,9824ad9b-82d3-47d5-a637-e6ed3e14ef06,Corolla,LE,2027,0,25267,,,,,,Longo Toyota,,None shown,No,,2026-09-20
+90210,100,98cec905-c0ce-4d09-8d93-4e0d0a14c2fc,Corolla,LE,2027,0,25267,,,,,,Longo Toyota,,None shown,No,,2026-09-20
+90210,100,6b2f4de5-5f5e-4e77-9df6-dcb16ae30a65,Corolla,LE,2027,0,25267,,,,,,Longo Toyota,,None shown,No,,2026-09-20
+90210,100,ffa95e4f-3b77-4e01-b748-4b1e40a80291,Corolla,LE,2027,0,25267,,,,,,Longo Toyota,,None shown,No,,2026-09-20
+90210,100,20901127-2a32-418f-a117-28b3a3a9806c,Corolla,LE,2027,0,25267,,,,,,Longo Toyota,,None shown,No,,2026-09-20
+90210,100,4299ac96-2ab6-4b37-9acc-cf97dcdf72d8,Corolla,LE,2027,0,25267,,,,,,Longo Toyota,,None shown,No,,2026-09-20
+90210,100,8ba9cbae-3828-4570-af38-88b5bcdc9a6e,Corolla,LE,2027,0,25267,,,,,,Longo Toyota,,None shown,No,,2026-09-20
+90210,100,2debb1e0-0069-4efa-8978-800537d165a8,Corolla,LE,2027,0,25267,,,,,,Longo Toyota,,None shown,No,,2026-09-20
+90210,100,4724667c-c232-449e-9521-a06447a9fc59,Corolla,LE,2027,0,26402,,,,,,Longo Toyota,,None shown,No,,2026-09-20
+90210,100,d22ab0a0-9fc3-4e82-9a8f-da05bcf475bb,Corolla,LE,2027,0,26402,,,,,,Longo Toyota,,None shown,No,,2026-09-20
+90210,100,562d967d-a40a-41ff-9e15-8d72832d00fa,Corolla,LE,2027,0,26793,,,,,,Beach Cities Toyota,,None shown,No,,2026-09-20
+90210,100,b86b60d9-a6d3-4c37-b3ab-747a2e199afa,Corolla,LE,2027,0,26793,,,,,,Beach Cities Toyota,,None shown,No,,2026-09-20
+90210,100,82fc40ec-3200-495a-9041-1ea75185fb55,Corolla,LE,2019,34911,19952,$373,Temecula,CA,83,Fair Deal,Temecula Valley Toyota,4.9,None shown,No,Price drop $669; High Demand,2026-09-20
+90210,100,47b2c2d0-a2fe-491f-b3cb-a8f514e4b044,Corolla,LE,2018,62850,17998,$337,Palmdale,CA,38,Good Deal,CarMax Palmdale,4.6,None shown,No,,2026-09-20
+90210,100,e7ed186e-1328-4ef6-93ef-df9b05db5eed,Corolla,LE,2025,51225,21621,$405,Lancaster,CA,43,Good Deal,Toyota of Lancaster,4.4,None shown,Yes,Price drop $373,2026-09-20
+90210,100,18d73e23-8177-4a8b-8be1-bec02e542d75,Corolla,SE,2025,49478,24113,$451,Tustin,CA,44,Good Deal,Tustin Toyota,4.5,None shown,Yes,Price drop $681,2026-09-20
+90210,100,fc8ffa53-6a33-4cb4-9f2d-55e6913d0ea7,Corolla,SE,2023,19720,25070,$469,Los Angeles,CA,5,Good Deal,North Hollywood Toyota,4.5,None shown,Yes,,2026-09-20
+90210,100,f6a52bab-8226-451d-b3fa-f64a7257e044,Corolla,SE,2023,40903,19138,$358,Ontario,CA,45,Great Deal,Carbye,,None shown,No,High Demand,2026-09-20
+90210,100,41c9a0c2-b964-42ed-9471-c30a6f5158d7,Corolla,LE,2025,33928,23562,$441,Victorville,CA,69,Good Deal,Valley Hi Nissan,4.9,None shown,No,,2026-09-20
+90210,100,227a402c-6384-44a2-ae16-94126b7cc97e,Corolla,SE,2023,42924,19234,$360,Pacoima,CA,11,Great Deal,Karplus Warehouse Inc.,4.4,None shown,No,Price drop $766,2026-09-20
+90210,100,d473accc-894d-4103-9b71-79977432ec46,Corolla,LE,2024,49001,21721,$406,Lancaster,CA,43,Good Deal,Toyota of Lancaster,4.4,None shown,Yes,,2026-09-20
+90210,100,27cc64b8-dc90-4803-a162-d0c2b87ae459,Corolla,LE,2025,12803,24385,$456,Los Angeles,CA,5,Good Deal,North Hollywood Toyota,4.5,None shown,Yes,Price drop $300,2026-09-20
+90210,100,dc386be7-07a6-4c68-9b74-b877667a1085,Corolla,LE,2025,42239,21258,$398,$562 delivery from Scottsdale,AZ,375,Good Deal,Right Honda,4.3,562,No,Price drop $452; High Demand,2026-09-20
+90210,100,91c375ba-01a7-4536-92d4-14a8f3c163b4,Corolla,SE Night Shade,2022,28514,23998,$449,$149 delivery to Burbank,CA,9,Great Deal,CarMax Capitol Expressway,4.3,149,No,Price drop $1K,2026-09-20
+90210,100,272dbadf-929d-4eee-aa50-fb29b011e4f1,Corolla,S Plus,2016,118065,12985,$243,Los Angeles,CA,10,Good Deal,Nissan of Downtown L.A.,4.7,None shown,No,Price drop $305,2026-09-20
+90210,100,7c854a10-b0c4-47b4-a0a2-53f957caeeec,Corolla,LE,2023,79221,20052,$375,Lancaster,CA,43,Good Deal,Toyota of Lancaster,4.4,None shown,Yes,,2026-09-20
+90210,100,b7c8a96c-daee-4f74-86fe-66493e8713d1,Corolla,LE,2024,47355,21466,$402,Hemet,CA,86,Good Deal,Hemet Chrysler Dodge Jeep Ram,4.0,None shown,No,,2026-09-20
+90210,100,8adab99b-ed6b-4f01-8041-4c86039ac322,Corolla,SE,2019,110914,15665,$293,Covina,CA,31,Good Deal,Phat's Auto Group,,None shown,No,,2026-09-20
+90210,100,cd0831fc-daf3-4b1b-9ac4-2686b92fe47c,Corolla,SE,2023,90805,20930,$392,Norwalk,CA,23,Fair Deal,Norwalk Toyota,4.3,None shown,Yes,Price drop $447,2026-09-20
+90210,100,e06abe1c-4dc3-4356-a13c-55109bb6c06b,Corolla,SE,2022,89138,17138,$321,Ontario,CA,45,Great Deal,Carbye,,None shown,No,High Demand,2026-09-20
+90210,100,802fc22b-007a-4782-8bbe-b19dc65c2545,Corolla,LE,2024,48073,19995,$374,Los Angeles,CA,10,Good Deal,Nissan of Downtown L.A.,4.7,None shown,No,Price drop $638,2026-09-20
+90210,100,80c50723-2a2d-4f03-9b68-675b599e6462,Corolla,SE,2023,77698,24119,$451,Manhattan Beach,CA,15,Fair Deal,Manhattan Beach Toyota,4.8,None shown,Yes,,2026-09-20
+90210,100,4a3a6e1d-72ea-4627-b4ba-ec5498030c80,Corolla,LE,2024,48563,20080,$376,Hemet,CA,84,Good Deal,Pedder Nissan,4.6,None shown,No,High Demand,2026-09-20
+90210,100,830439e7-a719-4f3d-8540-3a401d42e916,Corolla,LE,2025,23009,23562,$441,Victorville,CA,69,Good Deal,Valley Hi Nissan,4.9,None shown,No,,2026-09-20
+90210,100,2e349778-3ec0-43b0-a4f4-ed413f19a705,Corolla,SE,2023,8884,25998,$486,Norco,CA,51,Good Deal,CarMax Norco,4.7,None shown,No,,2026-09-20
+90210,100,a400140d-24c1-4e95-a3ca-ed75ef0e532e,Corolla,LE,2025,32050,22585,$423,Claremont,CA,40,Good Deal,Claremont Toyota,4.3,None shown,Yes,High Demand,2026-09-20
+90210,100,671d9695-5b4c-486e-9b53-cde7e9150553,Corolla,SE,2027,0,27707,,,,,,Longo Toyota,,None shown,No,,2026-09-20
+90210,100,a60e8d90-9fe6-467c-819d-ec3fafc3af50,Corolla,XSE,2027,0,34036,,,,,,Tustin Toyota,,None shown,No,,2026-09-20
+90210,100,79ca899f-b413-4eb5-ba31-630069021924,Corolla,SE,2027,0,28672,,,,,,Longo Toyota,,None shown,No,,2026-09-20
+90210,100,01515edf-fefe-401c-b777-eaaa3a56cada,Corolla,SE,2027,0,27707,,,,,,Longo Toyota,,None shown,No,,2026-09-20
+90210,100,a1af59c6-e10b-4509-89fa-3798a8c007ec,Corolla,SE,2027,0,27707,,,,,,Longo Toyota,,None shown,No,,2026-09-20
+90210,100,899be046-4cfc-4c76-ae7f-ca6b2edb31c2,Corolla,SE,2027,0,28672,,,,,,Longo Toyota,,None shown,No,,2026-09-20
+90210,100,93eef0fe-408e-450d-817b-3a33ef08c0f7,Corolla,SE,2027,0,28672,,,,,,Longo Toyota,,None shown,No,,2026-09-20
+90210,100,6a58f85f-c0c4-484b-a510-fae55b0bc713,Corolla,XSE,2027,10,30893,,,,,,AutoNation Toyota Cerritos,,None shown,No,,2026-09-20
+90210,100,a1710f50-5497-495c-a8c0-9efb4e47ecdc,Corolla,LE,2027,10,26673,,,,,,AutoNation Toyota Buena Park,,None shown,No,,2026-09-20
+90210,100,807b2431-5aac-46a3-9cb9-79f0dc0d11e6,Corolla,LE,2027,10,25822,,,,,,AutoNation Toyota Buena Park,,None shown,No,,2026-09-20
+90210,100,ab05b10b-a866-4a6a-86d4-8a0b663a6fd0,Corolla,LE,2027,10,26528,,,,,,AutoNation Toyota Buena Park,,None shown,No,,2026-09-20
+90210,100,266d559c-3f99-4478-9615-b337e715f535,Corolla,LE,2027,10,26673,,,,,,AutoNation Toyota Buena Park,,None shown,No,,2026-09-20
+90210,100,df1f755d-eaf0-4799-a133-2d7f8d61a0b6,Corolla,LE,2025,36922,22495,$421,Norwalk,CA,23,Good Deal,Norwalk Toyota,4.3,None shown,Yes,Price drop $141,2026-09-20
+90210,100,7bffef91-dad0-4d02-802a-b7f063f35a8c,Corolla,SE,2026,2231,26985,$505,Claremont,CA,40,Good Deal,Claremont Toyota,4.3,None shown,Yes,,2026-09-20
+90210,100,e8928bdb-8d85-4ff2-b627-e42baee1c555,Corolla,SE,2024,54772,21080,$394,Hemet,CA,84,Great Deal,Pedder Nissan,4.6,None shown,No,,2026-09-20
+90210,100,dc135f7f-7de9-4103-90ad-2dc89b925b6b,Corolla,LE,2024,64170,19360,$362,Cerritos,CA,25,Good Deal,AutoNation Toyota Cerritos,4.8,None shown,Yes,High Demand,2026-09-20
+90210,100,04ac522b-0341-4932-9df4-e89d761f43a5,Corolla,SE,2024,9071,24998,$468,Canoga Park,CA,14,Great Deal,CarMax Canoga Park,4.4,None shown,No,Price drop $1K,2026-09-20
+90210,100,b61cbfa0-3dbf-4d0e-be5a-940db728b0b8,Corolla,SE,2020,111515,17998,$337,Ontario,CA,49,Good Deal,CarMax Ontario,4.7,None shown,No,,2026-09-20
+90210,100,9aa4be10-91e5-4ae9-9a34-aada6bee1701,Corolla,SE,2026,3755,27102,$507,Temecula,CA,83,Good Deal,Temecula Valley Toyota,4.9,None shown,No,,2026-09-20
+90210,100,85101525-8d29-4e2a-aefa-e8e2662af547,Corolla,SE,2025,10500,27119,$507,Corona,CA,50,Good Deal,Toyota Corona,4.7,None shown,No,Price drop $3.4K,2026-09-20
+90210,100,50342358-9a35-4247-9c79-f8043e2ada99,Corolla,LE,2024,62205,19880,$372,Hemet,CA,84,Good Deal,Pedder Nissan,4.6,None shown,No,Price drop $200,2026-09-20
+90210,100,74489d53-9e81-4253-a1dc-350eaa3d30f8,Corolla,LE,2025,40795,21585,$404,Claremont,CA,40,Good Deal,Claremont Toyota,4.3,None shown,Yes,,2026-09-20
+90210,100,6e685568-ad58-4fe3-8ac7-f0d6092e4a13,Corolla,LE,2021,49028,19998,$374,$149 delivery to Burbank,CA,9,Good Deal,CarMax Salt Lake (South Jordan),4.4,149,No,,2026-09-20
+90210,100,5f257aae-9ec8-4370-8de5-5b0624bc4480,Corolla,LE,2020,16921,22998,$430,$149 delivery to Burbank,CA,9,Good Deal,CarMax Capitol Expressway,4.3,149,No,,2026-09-20
+90210,100,272dbadf-929d-4eee-aa50-fb29b011e4f1,Corolla,S Plus,2016,118065,12985,$243,Los Angeles,CA,10,Good Deal,Nissan of Downtown L.A.,4.7,None shown,No,Price drop $305,2026-09-20
+90210,100,b7c8a96c-daee-4f74-86fe-66493e8713d1,Corolla,LE,2024,47355,21466,$402,Hemet,CA,86,Good Deal,Hemet Chrysler Dodge Jeep Ram,4.0,None shown,No,,2026-09-20
+90210,100,9777cc74-40fb-46d2-a70d-07c3ead6d83b,Corolla,LE,2024,54001,21842,$409,Lancaster,CA,43,Good Deal,Toyota of Lancaster,4.4,None shown,Yes,High Demand,2026-09-20
+90210,100,9d06a23a-ef00-4dd6-ba34-3295d82231b1,Corolla,LE,2024,58150,18283,$342,Pacoima,CA,11,Great Deal,Karplus Warehouse Inc.,4.4,None shown,No,,2026-09-20
+90210,100,25bfcf61-c923-4fe8-8133-e2b6fd8e188b,Corolla,SE,2022,49588,22985,$430,Claremont,CA,40,Fair Deal,Claremont Toyota,4.3,None shown,Yes,,2026-09-20
+90210,100,c3008526-34b2-48d0-8f07-7f04f5e2b74b,Corolla,LE,2025,32958,23082,$432,Victorville,CA,69,Good Deal,Valley Hi Nissan,4.9,None shown,No,,2026-09-20
+90210,100,687f7b57-a570-4f61-9ebc-3abb6daa44af,Corolla,LE,2026,13968,22985,$430,Claremont,CA,40,Great Deal,Claremont Toyota,4.3,None shown,Yes,Price drop $1K; High Demand,2026-09-20
+90210,100,9ceb710e-aa00-4439-9bbb-dbfa7d12fdd1,Corolla,LE,2026,6186,22985,$430,Claremont,CA,40,Great Deal,Claremont Toyota,4.3,None shown,Yes,Price drop $1K; High Demand,2026-09-20
+90210,100,e8928bdb-8d85-4ff2-b627-e42baee1c555,Corolla,SE,2024,54772,21080,$394,Hemet,CA,84,Great Deal,Pedder Nissan,4.6,None shown,No,,2026-09-20
+90210,100,d07bd28a-5c2b-477e-b55d-642dddc03107,Corolla,LE,2025,38780,21985,$411,Claremont,CA,40,Good Deal,Claremont Toyota,4.3,None shown,Yes,High Demand,2026-09-20
+90210,100,3a7154b8-6d72-47e5-a4af-735d3d9958eb,Corolla,SE,2021,59725,19984,$374,Los Angeles,CA,5,Good Deal,Toyota of Hollywood,,None shown,No,High Demand,2026-09-20
+90210,100,b7d0a3a9-b8c1-40ad-a7c1-809eb7fe433f,Corolla,SE,2025,35522,26622,$498,Tustin,CA,44,Fair Deal,Tustin Toyota,4.5,None shown,No,Price drop $669,2026-09-20
+90210,100,82e1f5e9-c234-4cba-9365-7d1d01432c1b,Corolla,LE,2027,10,26503,,,,,,AutoNation Toyota Buena Park,,None shown,No,,2026-09-20
+90210,100,45628dcb-464d-4a5b-9ae3-e5046f57894e,Corolla,SE,2027,0,29705,,,,,,Tustin Toyota,,None shown,No,,2026-09-20
+90210,100,ed39c5d4-c694-4cb3-afc5-96d23a2b2011,Corolla,LE,2027,0,25408,,,,,,Northridge Toyota,,None shown,No,,2026-09-20
+90210,100,84bcb09a-0eae-4390-b3bc-844a9c09ecda,Corolla,SE,2027,0,28979,,,,,,Tustin Toyota,,None shown,No,,2026-09-20
+90210,100,5c9f9e4d-c272-4d17-9299-71fc7257f254,Corolla,SE,2027,0,29183,,,,,,Tustin Toyota,,None shown,No,,2026-09-20
+90210,100,f3b36c2c-7c05-4aa3-a668-937468b6e20e,Corolla,LE,2027,0,25103,,,,,,Northridge Toyota,,None shown,No,,2026-09-20
+90210,100,a55651ce-485b-4c4f-ab7f-19c6ace63662,Corolla,LE,2027,0,25749,,,,,,Tustin Toyota,,None shown,No,,2026-09-20
+90210,100,363fddf1-37f0-4e1e-90b2-443a746ed7e4,Corolla,SE,2027,0,27651,,,,,,Tustin Toyota,,None shown,No,,2026-09-20
+90210,100,a40a423b-8fb9-4f09-9942-13fc723974e3,Corolla,SE,2026,3,28670,,,,,,Tustin Toyota,,None shown,No,,2026-09-20
+90210,100,3093bf10-bb3d-44e2-9b2c-7bf52997b19a,Corolla,LE,2027,0,27759,,,,,,Tustin Toyota,,None shown,No,,2026-09-20
+90210,100,12bcf434-c7d7-4b7b-85e6-6228fa039426,Corolla,LE,2027,0,25749,,,,,,Tustin Toyota,,None shown,No,,2026-09-20
+90210,100,a2b264be-dca3-4357-bc76-081fb1b5c8f4,Corolla,LE,2026,0,26964,,,,,,Tustin Toyota,,None shown,No,,2026-09-20
+90210,100,f438ef71-ba43-4015-8ae7-441c61ee4a59,Corolla,LE,2024,52554,20985,$393,Los Angeles,CA,5,Good Deal,North Hollywood Toyota,4.5,None shown,Yes,,2026-09-20
+90210,100,d00e2e89-06bf-48bf-803b-15592b540bd8,Corolla,LE,2024,18627,23221,$434,Temecula,CA,83,Good Deal,Temecula Valley Toyota,4.9,None shown,Yes,Price drop $900; High Demand,2026-09-20
+90210,100,e7ed186e-1328-4ef6-93ef-df9b05db5eed,Corolla,LE,2025,51225,21621,$405,Lancaster,CA,43,Good Deal,Toyota of Lancaster,4.4,None shown,Yes,Price drop $373,2026-09-20
+90210,100,9f5bf1c3-38ec-4cfc-b98b-3b38b565b99a,Corolla,LE,2025,49600,23885,$447,Los Angeles,CA,5,Good Deal,North Hollywood Toyota,4.5,None shown,Yes,,2026-09-20
+90210,100,3a7ae600-7271-4ee1-b8a7-1368cc27bcfd,Corolla,SE,2025,44958,20985,$393,Santa Ana,CA,40,Great Deal,California Motors Direct,4.0,None shown,No,Price drop $500,2026-09-20
+90210,100,849d9b22-1606-42ab-8e29-c5ad75eed277,Corolla,SE,2025,36670,24673,$462,Huntington Beach,CA,38,Good Deal,Toyota of Huntington Beach,3.9,None shown,Yes,Price drop $400,2026-09-20
+90210,100,065d6ccf-8fe0-49cc-a646-9318b9dfab15,Corolla,SE,2025,26749,20552,$385,Inglewood,CA,11,Great Deal,LAX CDJR,3.0,None shown,No,Price drop $400,2026-09-20
+90210,100,38953f8f-9eb3-4a06-a6a8-159d10aee3b2,Corolla,LE,2026,9217,24821,$464,Temecula,CA,83,Good Deal,Temecula Valley Toyota,4.9,None shown,Yes,Price drop $296; High Demand,2026-09-20
+90210,100,d473accc-894d-4103-9b71-79977432ec46,Corolla,LE,2024,49001,21721,$406,Lancaster,CA,43,Good Deal,Toyota of Lancaster,4.4,None shown,Yes,,2026-09-20
+90210,100,38183f83-5034-4d47-8e1c-053d5acea9ae,Corolla,LE,2025,15885,23998,$449,Ontario,CA,49,Great Deal,CarMax Ontario,4.7,None shown,No,,2026-09-20
+90210,100,33bb69af-9cf2-4c1d-a787-8be335b3dc99,Corolla,SE,2018,94470,16998,$318,$149 delivery to Burbank,CA,9,Great Deal,CarMax Capitol Expressway,4.3,149,No,Price drop $1K,2026-09-20
+90210,100,944fb360-3e00-4cab-a6c3-578a6cff900a,Corolla,SE,2021,130039,14990,$280,$566 delivery from Scottsdale,AZ,378,Good Deal,Mark Kia,4.0,566,No,Price drop $999,2026-09-20
+90210,100,14a55ed9-f1e9-4794-8069-d3d37e96ffac,Corolla,LE,2024,53346,22160,$415,Ventura,CA,47,Good Deal,Ventura Toyota,5.0,None shown,Yes,,2026-09-20
+90210,100,b7c8a96c-daee-4f74-86fe-66493e8713d1,Corolla,LE,2024,47355,21466,$402,Hemet,CA,86,Good Deal,Hemet Chrysler Dodge Jeep Ram,4.0,None shown,No,,2026-09-20
+90210,100,9777cc74-40fb-46d2-a70d-07c3ead6d83b,Corolla,LE,2024,54001,21842,$409,Lancaster,CA,43,Good Deal,Toyota of Lancaster,4.4,None shown,Yes,High Demand,2026-09-20
+90210,100,48212fb4-65ea-4d13-8f3d-47d29611a471,Corolla,LE,2024,57223,20998,$393,Inglewood,CA,11,Good Deal,CarMax LAX,4.5,None shown,No,,2026-09-20
+90210,100,63d5c586-ba50-4b07-be77-a8f375193180,Corolla,LE,2024,48628,21721,$406,Lancaster,CA,43,Good Deal,Toyota of Lancaster,4.4,None shown,Yes,,2026-09-20
+90210,100,397ccb3f-df6a-4434-9fd8-3b975ba9b048,Corolla,LE,2025,24910,21985,$411,Claremont,CA,40,Good Deal,Claremont Toyota,4.3,None shown,Yes,High Demand,2026-09-20
+90210,100,0e84084b-5d4e-4c79-b879-e1a662c489bb,Corolla,SE,2024,11256,25573,$478,Huntington Beach,CA,38,Good Deal,Toyota of Huntington Beach,3.9,None shown,Yes,High Demand,2026-09-20
+90210,100,50342358-9a35-4247-9c79-f8043e2ada99,Corolla,LE,2024,62205,19880,$372,Hemet,CA,84,Good Deal,Pedder Nissan,4.6,None shown,No,Price drop $200,2026-09-20
+90210,100,e8928bdb-8d85-4ff2-b627-e42baee1c555,Corolla,SE,2024,54772,21080,$394,Hemet,CA,84,Great Deal,Pedder Nissan,4.6,None shown,No,,2026-09-20
+90210,100,3e2db489-ee0f-41ea-9b84-5fcb32a26b08,Corolla,LE,2020,15905,22998,$430,Duarte,CA,25,Good Deal,CarMax San Gabriel Valley/Duarte,4.4,None shown,No,,2026-09-20
+90210,100,4b6698ad-84b7-434f-a581-1d4eb0d00f1b,Corolla,LE,2025,31937,22585,$423,Claremont,CA,40,Good Deal,Claremont Toyota,4.3,None shown,Yes,High Demand,2026-09-20
+90210,100,f0f08e97-8b5c-4b5f-8182-291db5720ae0,Corolla,LE,2026,14172,27666,$518,Moreno Valley,CA,72,Good Deal,Moss Bros. Toyota,3.9,None shown,No,,2026-09-20
+90210,100,ecdeb8bd-cee2-43bd-8dc9-0a918fa953a8,Corolla,LE,2026,0,27449,,,,,,Tustin Toyota,,None shown,No,,2026-09-20
+90210,100,c872154b-caea-4da1-b0c8-5588cefa162d,Corolla,SE,2027,0,28258,,,,,,Tustin Toyota,,None shown,No,,2026-09-20
+90210,100,a179b768-5f41-4e7a-8988-f92ddf339596,Corolla,SE,2027,0,28759,,,,,,Tustin Toyota,,None shown,No,,2026-09-20
+90210,100,9290a651-8a43-43d1-ad5b-7a70f844f6f0,Corolla,SE,2027,0,29494,,,,,,Tustin Toyota,,None shown,No,,2026-09-20
+90210,100,d0efd66c-b540-424a-8486-feb65c50949f,Corolla,SE,2027,0,28567,,,,,,Tustin Toyota,,None shown,No,,2026-09-20
+90210,100,c6d7a66f-5273-4652-826e-6aaf1c50abc4,Corolla,SE,2027,0,28395,,,,,,Tustin Toyota,,None shown,No,,2026-09-20
+90210,100,753e4737-baf4-4f5d-8723-b577cea67a07,Corolla,SE,2027,0,28996,,,,,,Tustin Toyota,,None shown,No,,2026-09-20
+90210,100,95b48e60-b765-4534-8514-a64788f3020e,Corolla,SE,2027,0,29245,,,,,,Tustin Toyota,,None shown,No,,2026-09-20
+90210,100,ef19a999-9837-4edd-8a2b-9e670e893e85,Corolla,LE,2027,10,25712,,,,,,AutoNation Toyota Buena Park,,None shown,No,,2026-09-20
+90210,100,9ea91f5c-8250-4036-bdfd-9c0a2ed046cc,Corolla,LE,2026,0,26889,,,,,,Tustin Toyota,,None shown,No,,2026-09-20
+90210,100,04af6484-8be5-4cf7-8443-66364a4d6695,Corolla,SE,2027,0,28448,,,,,,Beach Cities Toyota,,None shown,No,,2026-09-20
+90210,100,9f0f00ee-de49-46bc-a72d-96206d290166,Corolla,SE,2027,0,27872,,,,,,Manhattan Beach Toyota,,None shown,No,,2026-09-20
+90210,100,0a66a8d4-4bd3-4f23-a6af-bc9ea9ae6b05,Corolla,LE,2026,11186,22544,$422,Los Angeles,CA,5,Great Deal,Toyota of Hollywood,,None shown,No,Price drop $536; High Demand,2026-09-20
+90210,100,d473accc-894d-4103-9b71-79977432ec46,Corolla,LE,2024,49001,21721,$406,Lancaster,CA,43,Good Deal,Toyota of Lancaster,4.4,None shown,Yes,,2026-09-20
+90210,100,e7ed186e-1328-4ef6-93ef-df9b05db5eed,Corolla,LE,2025,51225,21621,$405,Lancaster,CA,43,Good Deal,Toyota of Lancaster,4.4,None shown,Yes,Price drop $373,2026-09-20
+90210,100,fc4a898c-2d54-4565-bec6-ca5e4ca324b0,Corolla,LE,2026,5271,25998,$486,Duarte,CA,25,Good Deal,CarMax San Gabriel Valley/Duarte,4.4,None shown,No,,2026-09-20
+90210,100,d74de45a-2d00-453f-a316-073806419c46,Corolla,LE,2024,63616,19815,$371,Lake Elsinore,CA,69,Good Deal,Lake Elsinore Honda,,None shown,No,Price drop $200,2026-09-20
+90210,100,10609e74-bda2-440c-a842-853e0af3c501,Corolla,SE,2026,5800,27998,$524,Burbank,CA,9,Good Deal,CarMax Burbank,4.4,None shown,No,,2026-09-20
+90210,100,e7ed186e-1328-4ef6-93ef-df9b05db5eed,Corolla,LE,2025,51225,21621,$405,Lancaster,CA,43,Good Deal,Toyota of Lancaster,4.4,None shown,Yes,Price drop $373,2026-09-20
+90210,100,59250985-9f87-4e24-a628-7111cafa4b35,Corolla,LE,2026,12065,27150,$508,Moreno Valley,CA,72,Good Deal,Moss Bros. Toyota,3.9,None shown,No,,2026-09-20
+90210,100,d473accc-894d-4103-9b71-79977432ec46,Corolla,LE,2024,49001,21721,$406,Lancaster,CA,43,Good Deal,Toyota of Lancaster,4.4,None shown,Yes,,2026-09-20
+90210,100,4ad6625a-a3e1-4793-bf84-fc9c3836bfdd,Corolla,LE,2024,83914,16883,$316,Pacoima,CA,11,Great Deal,Karplus Warehouse Inc.,4.4,None shown,No,,2026-09-20
+90210,100,1aa5ad37-2bdb-4f63-88fb-ee7c5270bf2a,Corolla,S Plus,2015,125656,14998,$281,$149 delivery to Burbank,CA,9,Good Deal,CarMax Fairfield,4.5,149,No,,2026-09-20
+90210,100,9edb1618-a39b-43c8-9ea2-94c82b9c345b,Corolla,LE,2022,37256,20998,$393,$149 delivery to Burbank,CA,9,Great Deal,CarMax Capitol Expressway,4.3,149,No,,2026-09-20
+90210,100,15fb1d63-3e3d-4803-a8c9-dd884fbb9b35,Corolla,LE,2023,75309,19910,$373,Westminster,CA,35,Fair Deal,Beach Cities Toyota,4.6,None shown,No,,2026-09-20
+90210,100,7c854a10-b0c4-47b4-a0a2-53f957caeeec,Corolla,LE,2023,79221,20052,$375,Lancaster,CA,43,Good Deal,Toyota of Lancaster,4.4,None shown,Yes,,2026-09-20
+90210,100,b7c8a96c-daee-4f74-86fe-66493e8713d1,Corolla,LE,2024,47355,21466,$402,Hemet,CA,86,Good Deal,Hemet Chrysler Dodge Jeep Ram,4.0,None shown,No,,2026-09-20
+90210,100,cf1b3328-2518-452d-82c9-380a75b8543c,Corolla,LE,2026,655,22060,$413,El Monte,CA,23,Great Deal,Focus Auto Service,,None shown,No,,2026-09-20
+90210,100,938ca72c-e952-4e43-8127-55eb07023dc1,Corolla,LE,2024,51455,20070,$376,Los Angeles,CA,5,Good Deal,Toyota of Hollywood,,None shown,No,,2026-09-20
+90210,100,c5ab15ef-1b04-418c-b4ab-33f7159eac07,Corolla,XSE,2018,99540,14990,$280,Corona,CA,50,,Green Light Auto,,None shown,No,,2026-09-20
+90210,100,cd29abf7-14ac-4fc7-aae0-65df3636af9f,Corolla,S Plus,2014,109185,11995,$224,Corona,CA,50,,Green Light Auto,,None shown,No,,2026-09-20
+90210,100,dd22b6a9-2e37-47fc-8286-9f8e43f57221,Corolla,S,2013,145061,9995,$187,Santa Clarita,CA,20,High Demand,"Mountain Motors, Inc",,None shown,No,,2026-09-20
+90210,100,4a3a6e1d-72ea-4627-b4ba-ec5498030c80,Corolla,LE,2024,48563,20080,$376,Hemet,CA,84,Good Deal,Pedder Nissan,4.6,None shown,No,High Demand,2026-09-20
+90210,100,cb3e1c90-c310-435d-b00d-a8a20eb2ebc0,Corolla,LE,2020,111099,11977,$224,Midway City,CA,35,,JN 777 Motors,,None shown,No,,2026-09-20
+90210,100,9e2a2a22-15c9-476a-bba7-1099c6ccca4a,Corolla,L,2015,135603,10477,$196,Midway City,CA,35,,JN 777 Motors,,None shown,No,,2026-09-20
+90210,100,69ed9a9b-d0a6-47c6-8d4b-7beb6a460bd0,Corolla,SE,2020,125475,14080,$263,Fontana,CA,56,,KarGenie,2.4,None shown,No,,2026-09-20
+90210,100,bdbf6792-a57c-4251-8f71-7bb96a3ce8ac,Corolla,LE,2026,5,27134,,,,,,Toyota of Lancaster,,None shown,No,,2026-09-20
+90210,100,ad81e418-4c19-45c2-b99f-9fd83e154378,Corolla,XSE,2027,10,31853,,,,,,AutoNation Toyota Cerritos,,None shown,No,,2026-09-20
+90210,100,8eb3f15c-9ef0-49d9-b56f-d4d6282e7791,Corolla,XSE,2027,10,33322,,,,,,AutoNation Toyota Irvine,,None shown,No,,2026-09-20
+90210,100,fe01613b-e5ce-4d3b-b045-0158fa6e9fd7,Corolla,XSE,2027,10,31730,,,,,,AutoNation Toyota Irvine,,None shown,No,,2026-09-20
+90210,100,46106252-b041-4718-8eaa-056a6b6748c8,Corolla,SE,2027,5,28879,,,,,,Toyota of Lancaster,,None shown,No,,2026-09-20
+90210,100,6ea06498-6b04-48a2-b075-986f1943be49,Corolla,LE,2027,0,26793,,,,,,Beach Cities Toyota,,None shown,No,,2026-09-20
+90210,100,62203bd4-9363-4758-b732-07f773c6bbae,Corolla,LE,2026,4,26405,,,,,,Toyota Corona,,None shown,No,,2026-09-20
+90210,100,db1df609-2817-4070-a2ed-be76f6b21348,Corolla,LE,2026,0,26337,,,,,,Northridge Toyota,,None shown,No,,2026-09-20
+90210,100,af6eb508-bebc-4e79-9573-d911039319b7,Corolla,LE,2027,10,27297,,,,,,AutoNation Toyota Irvine,,None shown,No,,2026-09-20
+90210,100,83fa9640-7127-4997-aa8a-a43b1f97895d,Corolla,LE,2027,10,25393,,,,,,AutoNation Toyota Buena Park,,None shown,No,,2026-09-20
+90210,100,13e93a10-b4dc-4361-aba1-2a437e842d2c,Corolla,LE,2027,10,25393,,,,,,AutoNation Toyota Buena Park,,None shown,No,,2026-09-20
+90210,100,1158993d-e0d2-417a-8416-5b0035092197,Corolla,LE,2027,10,26297,,,,,,AutoNation Toyota Buena Park,,None shown,No,,2026-09-20
+90210,100,172ec026-c9ff-417e-be52-003d40bc229e,Corolla,Nightshade,2021,78359,17980,$336,Pacoima,CA,11,Great Deal,Karplus Warehouse Inc.,4.4,None shown,No,,2026-09-20
+90210,100,ffb4a2c6-f42a-43bb-a0c2-3b7dc9565541,Corolla,LE,2023,46498,19685,$368,Fontana,CA,55,,Fontana Motors Direct,2.4,None shown,No,,2026-09-20
+90210,100,e8928bdb-8d85-4ff2-b627-e42baee1c555,Corolla,SE,2024,54772,21080,$394,Hemet,CA,84,Great Deal,Pedder Nissan,4.6,None shown,No,,2026-09-20
+90210,100,f0c765e4-ba9e-40c6-82a0-4b00a39b028e,Corolla,LE,2024,43313,19995,$374,Upland,CA,45,,Ford of Upland,,None shown,Yes,,2026-09-20
+90210,100,095755bb-58dc-4786-a47c-a37b91b0d26b,Corolla,SE,2026,3555,26998,$505,Burbank,CA,9,Great Deal,CarMax Burbank,4.4,None shown,No,,2026-09-20
+90210,100,bc518380-871c-48ba-95fd-4866e07897f4,Corolla,SE,2022,48781,21998,$412,Ontario,CA,49,Good Deal,CarMax Ontario,4.7,None shown,No,,2026-09-20
+90210,100,59dc47fe-9a74-400c-af3d-6e24ab067be2,Corolla,SE Night Shade,2021,102784,18998,$355,Inglewood,CA,11,Good Deal,CarMax LAX,4.5,None shown,No,,2026-09-20
+90210,100,0a8b51fd-ef73-4ce3-aa23-4110a0518698,Corolla,LE Plus,2015,94860,12343,$231,Riverside,CA,56,,Big Timin Motors,,None shown,No,,2026-09-20
+90210,100,50342358-9a35-4247-9c79-f8043e2ada99,Corolla,LE,2024,62205,19880,$372,Hemet,CA,84,Good Deal,Pedder Nissan,4.6,None shown,No,Price drop $200,2026-09-20
+90210,100,aa5af0d7-a04a-4bbf-b184-d98c19381ee9,Corolla,SE,2022,10490,20700,$387,Van Nuys,CA,8,,Brothers Motors LLC,4.6,None shown,No,Price drop $100,2026-09-20
+90210,100,7198e14d-fb7c-4406-8ad8-44de7c7ab4b1,Corolla,SE,2026,6386,26380,$494,Free delivery from Cathedral City,CA,114,Good Deal,Shottenkirk Desert Lexus,4.8,0,No,Price drop $1K; High Demand,2026-09-20
+90210,100,989a1a6c-a756-413b-9a08-1b19ce655b15,Corolla,SE,2020,22392,24998,$468,$149 delivery to Burbank,CA,9,Good Deal,CarMax Phoenix-Gilbert,4.7,149,No,,2026-09-20
+90210,100,088493e4-a1d3-4710-b4a6-eedc62b805d6,Corolla,L,2017,77855,15165,$284,Covina,CA,31,Good Deal,Phat's Auto Group,,None shown,No,,2026-09-20
+90210,100,b7c8a96c-daee-4f74-86fe-66493e8713d1,Corolla,LE,2024,47355,21466,$402,Hemet,CA,86,Good Deal,Hemet Chrysler Dodge Jeep Ram,4.0,None shown,No,,2026-09-20
+90210,100,9777cc74-40fb-46d2-a70d-07c3ead6d83b,Corolla,LE,2024,54001,21842,$409,Lancaster,CA,43,Good Deal,Toyota of Lancaster,4.4,None shown,Yes,High Demand,2026-09-20
+90210,100,f2f9705b-77b5-46af-8970-b76b6653ca53,Corolla,XSE,2021,64768,19199,$359,Inglewood,CA,10,,LA City Cars,3.7,None shown,No,,2026-09-20
+90210,100,50f126ee-0e9c-4e53-bed0-554e009cffd4,Corolla,SE,2020,78781,17495,$327,North Hollywood,CA,7,,K 1 Motors,,None shown,No,,2026-09-20
+90210,100,04acc339-00d5-4293-bb67-32efa402de4b,Corolla,LE,2010,94596,11075,$207,Buena Park,CA,29,Fair Deal,Zee Motors Inc,2.3,None shown,No,,2026-09-20
+90210,100,df665d9b-3469-4876-86f8-975a16e1d709,Corolla,LE,2017,66539,18998,$355,Oceanside,CA,91,Good Deal,CarMax Oceanside,4.3,None shown,No,,2026-09-20
+90210,100,97341c1e-c670-45ae-83e4-205e8bf666d8,Corolla,LE,2013,111309,9495,$178,Fontana,CA,58,,High Rev Autos,,None shown,No,,2026-09-20
+90210,100,e8928bdb-8d85-4ff2-b627-e42baee1c555,Corolla,SE,2024,54772,21080,$394,Hemet,CA,84,Great Deal,Pedder Nissan,4.6,None shown,No,,2026-09-20
+90210,100,3ce5449a-9bfd-4b75-81fb-1ddb2caee618,Corolla,XLE,2020,112377,17998,$337,Palmdale,CA,38,Good Deal,CarMax Palmdale,4.6,None shown,No,,2026-09-20
+90210,100,2a03b5b5-df74-499e-a1b5-cbdd10661e97,Corolla,LE,2024,25858,19485,$365,Murrieta,CA,82,Great Deal,Driveline Used Cars Murrieta,2.1,None shown,No,,2026-09-20
+90210,100,e7acc5f8-577b-4da7-a5f2-d0ac39ee8f89,Corolla,LE,2019,109308,12999,$243,Inglewood,CA,10,,LA City Cars,3.7,None shown,No,,2026-09-20
+90210,100,e32c33be-ce49-4c1b-9020-c29bee081835,Corolla,SE,2027,0,27848,,,,,,Northridge Toyota,,None shown,No,,2026-09-20
+90210,100,e7d03a6c-54ef-4ca2-9a8b-b2f92551dacb,Corolla,SE,2027,0,27688,,,,,,Northridge Toyota,,None shown,No,,2026-09-20
+90210,100,6b1c88f3-0d20-4c6d-bc2c-52a1bc125c6d,Corolla,SE,2027,0,27848,,,,,,Northridge Toyota,,None shown,No,,2026-09-20
+90210,100,d7f7f67c-970a-4669-87dc-3a15dc91d6ff,Corolla,SE,2027,0,27848,,,,,,Northridge Toyota,,None shown,No,,2026-09-20
+90210,100,5d868bd9-5523-46d7-8d91-247f3c8386fa,Corolla,SE,2026,5,29583,,,,,,Toyota of Lancaster,,None shown,No,,2026-09-20
+90210,100,65d11045-8602-44a6-b4e8-74acd7781273,Corolla,LE,2027,5,26205,,,,,,Toyota of Lancaster,,None shown,No,,2026-09-20
+90210,100,9dc8a04c-0955-411b-918a-eeb202c9c065,Corolla,LE,2027,0,26793,,,,,,Beach Cities Toyota,,None shown,No,,2026-09-20
+90210,100,786684f7-c1d1-40f7-b1a6-9cd4befff4aa,Corolla,LE,2027,10,26503,,,,,,AutoNation Toyota Cerritos,,None shown,No,,2026-09-20
+90210,100,cae1d591-5e6a-4eb2-b87e-6a7234297274,Corolla,LE,2027,10,26503,,,,,,AutoNation Toyota Cerritos,,None shown,No,,2026-09-20
+90210,100,8e5e5344-143a-4e0c-a466-a1ce5febbabd,Corolla,LE,2027,10,26503,,,,,,AutoNation Toyota Cerritos,,None shown,No,,2026-09-20
+90210,100,8de78a68-841d-47eb-9abe-4619b9afcfb1,Corolla,LE,2027,10,25538,,,,,,AutoNation Toyota Cerritos,,None shown,No,,2026-09-20
+90210,100,8211a91c-2e8a-4d3b-8613-7707a3c30f48,Corolla,LE,2027,10,25393,,,,,,AutoNation Toyota Cerritos,,None shown,No,,2026-09-20
+90210,100,494a3800-3e37-4365-9001-470e8c328a6b,Corolla,SE,2023,55776,15080,$282,El Monte,CA,21,Great Deal,Premium Autos,1.3,None shown,No,Price drop $1K; High Demand,2026-09-20
+90210,100,0059bf83-d7fb-409d-bff7-7f40fe100b16,Corolla,LE Plus,2014,129248,10661,$199,Santa Monica,CA,7,Great Deal,Genesis Santa Monica,1.8,None shown,No,,2026-09-20
+90210,100,e7ed186e-1328-4ef6-93ef-df9b05db5eed,Corolla,LE,2025,51225,21621,$405,Lancaster,CA,43,Good Deal,Toyota of Lancaster,4.4,None shown,Yes,Price drop $373,2026-09-20
+90210,100,631c6b30-01c7-4be7-9d8d-fd4c253ac934,Corolla,S,2010,95613,10263,$192,Buena Park,CA,29,Good Deal,Zee Motors Inc,2.3,None shown,No,Price drop $703,2026-09-20
+90210,100,21fe304d-0fb9-46c2-bdb1-12ee8c38e019,Corolla,LE,2015,88505,13841,$259,Buena Park,CA,29,Good Deal,Zee Motors Inc,2.3,None shown,No,Price drop $400,2026-09-20
+90210,100,b442d41d-5cb6-4bee-934e-d6ac4663bea9,Corolla,LE,2011,73771,11638,$218,Buena Park,CA,29,Good Deal,Zee Motors Inc,2.3,None shown,No,Price drop $306,2026-09-20
+90210,100,3bf7c1d3-9ffb-4db3-9b9a-b3a6d04fb0ff,Corolla,L,2015,147900,9980,$187,Santa Ana,CA,38,Great Deal,Carin Auto,1.7,None shown,No,Price drop $1K,2026-09-20
+90210,100,87014b32-02ff-4639-904c-51480dcb490b,Corolla,SE,2020,94795,14999,$281,fullerton,CA,44,,Auto Sale of K&Z,3.4,None shown,No,,2026-09-20
+90210,100,d473accc-894d-4103-9b71-79977432ec46,Corolla,LE,2024,49001,21721,$406,Lancaster,CA,43,Good Deal,Toyota of Lancaster,4.4,None shown,Yes,,2026-09-20
+90210,100,20968791-c0b7-4b78-9ebb-df88dfc7b834,Corolla,LE,2020,146645,10499,$196,fullerton,CA,44,,Auto Sale of K&Z,3.4,None shown,No,,2026-09-20
+90210,100,29604b7d-72d7-44c5-862f-679cf27f0571,Corolla,LE,2020,114848,16998,$318,Free delivery to Burbank,CA,9,Good Deal,CarMax Palm Desert,4.7,0,No,,2026-09-20
+90210,100,beb86909-a842-4f85-a0ce-a0f088129d43,Corolla,LE,2019,62503,17998,$337,$149 delivery to Burbank,CA,9,Great Deal,CarMax Reno,4.6,149,No,,2026-09-20
+90210,100,b7c8a96c-daee-4f74-86fe-66493e8713d1,Corolla,LE,2024,47355,21466,$402,Hemet,CA,86,Good Deal,Hemet Chrysler Dodge Jeep Ram,4.0,None shown,No,,2026-09-20
+90210,100,b7c8a96c-daee-4f74-86fe-66493e8713d1,Corolla,LE,2024,47355,21466,$402,Hemet,CA,86,Good Deal,Hemet Chrysler Dodge Jeep Ram,4.0,None shown,No,,2026-09-20
+90210,100,9777cc74-40fb-46d2-a70d-07c3ead6d83b,Corolla,LE,2024,54001,21842,$409,Lancaster,CA,43,Good Deal,Toyota of Lancaster,4.4,None shown,Yes,High Demand,2026-09-20
+90210,100,636d47c9-3ba9-4af0-8dac-8e7f67c78cbf,Corolla,S,2010,118784,7499,$140,fullerton,CA,44,High Demand,Auto Sale of K&Z,3.4,None shown,No,,2026-09-20
+90210,100,7246bea4-d7ad-4528-8e1a-a3bc8db4500b,Corolla,LE,2020,59414,16999,$318,fullerton,CA,44,,Auto Sale of K&Z,3.4,None shown,No,,2026-09-20
+90210,100,db933991-e80b-453e-b999-f6cf8c54776d,Corolla,S Plus,2014,148421,8899,$167,fullerton,CA,44,,Auto Sale of K&Z,3.4,None shown,No,,2026-09-20
+90210,100,f518a0c6-25c2-4285-9cc1-fecfb2877e9a,Corolla,S Plus,2015,26735,15899,$297,fullerton,CA,44,,Auto Sale of K&Z,3.4,None shown,No,,2026-09-20
+90210,100,e753efc3-1b7a-46f9-9c1b-704b7e15872b,Corolla,LE,2021,110181,11399,$213,fullerton,CA,44,,Auto Sale of K&Z,3.4,None shown,No,,2026-09-20
+90210,100,e8928bdb-8d85-4ff2-b627-e42baee1c555,Corolla,SE,2024,54772,21080,$394,Hemet,CA,84,Great Deal,Pedder Nissan,4.6,None shown,No,,2026-09-20
+90210,100,4ec36d62-1570-4a3f-b252-40c3a330d262,Corolla,S,2013,159103,8499,$159,fullerton,CA,44,,Auto Sale of K&Z,3.4,None shown,No,,2026-09-20
+90210,100,41b1a15a-0346-49c3-b7a1-a1ca641b8af6,Corolla,LE,2018,94409,11699,$219,fullerton,CA,44,,Auto Sale of K&Z,3.4,None shown,No,,2026-09-20
+90210,100,219cdecf-e8ab-4edf-abe6-f6fb6dd3aaee,Corolla,LE,2022,56621,15080,$282,Norco,CA,51,Great Deal,Premium Autos,1.1,None shown,No,Price drop $1.8K,2026-09-20
+90210,100,a5ec073c-7c55-48be-a10c-d55fb251d30d,Corolla,LE,2027,10,25393,,,,,,AutoNation Toyota Cerritos,,None shown,No,,2026-09-20
+90210,100,503755ec-6d48-42a1-81de-1d432b0c77ed,Corolla,LE,2027,10,26648,,,,,,AutoNation Toyota Cerritos,,None shown,No,,2026-09-20
+90210,100,0ea7bccb-c473-4d8d-8351-bf6c4490663f,Corolla,LE,2027,10,26673,,,,,,AutoNation Toyota Cerritos,,None shown,No,,2026-09-20
+90210,100,2d5eb1cc-dac1-4af8-b964-ccdd828f492d,Corolla,LE,2027,10,25538,,,,,,AutoNation Toyota Cerritos,,None shown,No,,2026-09-20
+90210,100,4a8edca5-f95c-4b07-bcf6-69d4173b1445,Corolla,LE,2027,10,25368,,,,,,AutoNation Toyota Cerritos,,None shown,No,,2026-09-20
+90210,100,23f627f2-ff0f-4573-abb1-09edfc087456,Corolla,LE,2027,10,26528,,,,,,AutoNation Toyota Cerritos,,None shown,No,,2026-09-20
+90210,100,f008bdf2-0e01-40f8-a6a1-459aea4aec09,Corolla,LE,2027,10,25513,,,,,,AutoNation Toyota Cerritos,,None shown,No,,2026-09-20
+90210,100,e410a8ac-c633-4333-b069-21d528ad183f,Corolla,LE,2027,10,25393,,,,,,AutoNation Toyota Cerritos,,None shown,No,,2026-09-20
+90210,100,a2beb76b-b38c-46c7-be53-89466c79af6d,Corolla,SE,2027,10,28798,,,,,,AutoNation Toyota Buena Park,,None shown,No,,2026-09-20
+90210,100,1114d1c0-7149-4d8e-a7b6-ede7654b9cc1,Corolla,SE,2027,10,28798,,,,,,AutoNation Toyota Buena Park,,None shown,No,,2026-09-20
+90210,100,4897c719-4e3d-4969-b147-5b6b4a0eaefa,Corolla,SE,2027,10,27953,,,,,,AutoNation Toyota Buena Park,,None shown,No,,2026-09-20
+90210,100,a87ca9e9-82f8-4968-9d2e-25a4b7e751a3,Corolla,SE,2027,0,27870,,,,,,Manhattan Beach Toyota,,None shown,No,,2026-09-20
+90210,100,f99bb910-7a8a-4ce5-8fcd-ec62b9a2ecd7,Corolla,LE Plus,2016,104413,12084,$226,Norco,CA,51,Good Deal,Premium Autos,1.1,None shown,No,,2026-09-20
+90210,100,03c49406-40e2-4435-a2cf-d4360deeaf62,Corolla,S Plus,2016,62074,14985,$280,Fontana,CA,55,Good Deal,Fontana Motors Direct,2.4,None shown,No,High Demand,2026-09-20
+90210,100,e7ed186e-1328-4ef6-93ef-df9b05db5eed,Corolla,LE,2025,51225,21621,$405,Lancaster,CA,43,Good Deal,Toyota of Lancaster,4.4,None shown,Yes,Price drop $373,2026-09-20
+90210,100,493be26b-0af2-452c-8069-78ff493dcb6c,Corolla,LE,2019,88664,12995,$243,Fontana,CA,56,,Pacific Auto Center - Fontana,3.4,None shown,No,,2026-09-20
+90210,100,29d80da9-1a6b-4f7b-836b-83dedaee1435,Corolla,L,2016,90861,12972,$243,Fontana,CA,56,Great Deal,KarGenie,2.4,None shown,No,,2026-09-20
+90210,100,cedc5d18-d36e-4eb2-a099-123a1d2c3e52,Corolla,L,2018,129982,10999,$206,Fontana,CA,56,Great Deal,Johnny's Motors Inc.,1.6,None shown,No,Price drop $500,2026-09-20
+90210,100,e1745d15-e667-4871-b2ed-997cd6b74c96,Corolla,LE,2025,16805,23998,$449,Torrance,CA,17,Good Deal,CarMax Torrance,4.6,None shown,No,,2026-09-20
+90210,100,6b8ba691-179f-4b12-a8ff-ded65e631311,Corolla,LE,2020,73750,16315,$305,Hawthorne,CA,13,,CarWorld,1.5,None shown,No,,2026-09-20
+90210,100,d473accc-894d-4103-9b71-79977432ec46,Corolla,LE,2024,49001,21721,$406,Lancaster,CA,43,Good Deal,Toyota of Lancaster,4.4,None shown,Yes,,2026-09-20
+90210,100,096f6346-88ac-43eb-b9fb-a04b1223d329,Corolla,SE,2019,57682,16385,$307,Montclair,CA,42,Great Deal,California Motors Direct - Montclair,3.3,None shown,No,,2026-09-20
+90210,100,fd2785f8-bf57-4f43-a127-460dc2711245,Corolla,LE,2015,89113,15998,$299,$149 delivery to Burbank,CA,9,Great Deal,CarMax Santa Rosa,4.7,149,No,Price drop $1K,2026-09-20
+90210,100,5fd50a9c-944f-4dac-b228-3c5026d4532b,Corolla,XLE,2021,17882,23998,$449,$149 delivery to Burbank,CA,9,Great Deal,CarMax Pleasant Hill,4.1,149,No,,2026-09-20
+90210,100,b43a02b8-4031-4e3f-adac-d16da9290aa7,Corolla,XSE,2023,52893,24560,$460,West Covina,CA,31,Good Deal,Envision Toyota of West Covina,4.4,None shown,No,,2026-09-20
+90210,100,b7c8a96c-daee-4f74-86fe-66493e8713d1,Corolla,LE,2024,47355,21466,$402,Hemet,CA,86,Good Deal,Hemet Chrysler Dodge Jeep Ram,4.0,None shown,No,,2026-09-20
+90210,100,9777cc74-40fb-46d2-a70d-07c3ead6d83b,Corolla,LE,2024,54001,21842,$409,Lancaster,CA,43,Good Deal,Toyota of Lancaster,4.4,None shown,Yes,High Demand,2026-09-20
+90210,100,dc1d846c-300f-466a-a59b-c3a8bf45b724,Corolla,SE,2024,34395,24998,$468,Torrance,CA,17,Good Deal,CarMax Torrance,4.6,None shown,No,,2026-09-20
+90210,100,d2955891-b35d-4744-8c05-89d5214da827,Corolla,LE,2023,59776,17880,$335,Montclair,CA,42,Great Deal,STG Auto Group of Montclair,2.9,None shown,No,,2026-09-20
+90210,100,d18e2263-16e7-499e-b18a-9390f518e8b4,Corolla,LE,2025,19145,19785,$370,Murrieta,CA,82,Great Deal,Driveline Used Cars Murrieta,2.1,None shown,No,,2026-09-20
+90210,100,03993a78-7818-4a4b-bbfd-96f22ad77f3f,Corolla,LE,2025,29419,19585,$366,Norco,CA,51,Great Deal,California Motor Trade 3,3.3,None shown,No,Price drop $300,2026-09-20
+90210,100,29a3800a-9789-4ee8-a297-f94bf1cdb98f,Corolla,XLE,2018,85164,15985,$299,Norco,CA,51,Good Deal,California Motor Trade 3,3.3,None shown,No,High Demand,2026-09-20
+90210,100,e8928bdb-8d85-4ff2-b627-e42baee1c555,Corolla,SE,2024,54772,21080,$394,Hemet,CA,84,Great Deal,Pedder Nissan,4.6,None shown,No,,2026-09-20
+90210,100,c8988890-79ef-4d34-8769-0fd591072856,Corolla,SE,2018,58927,18735,$351,Los Angeles,CA,13,Great Deal,Northridge Toyota,3.0,None shown,No,,2026-09-20
+90210,100,2a7dfe89-44c8-4d4a-b39e-5ef4e3ed8c6d,Corolla,SE,2020,82320,16635,$311,Bellflower,CA,22,Great Deal,STG Auto Group of Bellflower,2.4,None shown,No,,2026-09-20
+90210,100,737941c4-7811-4caa-88c6-0b4b3b1d2c40,Corolla,XSE,2017,22380,23315,$436,Los Angeles,CA,13,Fair Deal,Northridge Toyota,3.0,None shown,No,,2026-09-20
+90210,100,af8b2ba6-c4d1-47e6-a4f9-51dc65bb27f1,Corolla,SE,2027,1,28823,,,,,,Claremont Toyota,,None shown,No,,2026-09-20
+90210,100,8637657e-f71a-496a-a1c4-75d572d75c17,Corolla,SE,2027,1,28823,,,,,,Claremont Toyota,,None shown,No,,2026-09-20
+90210,100,9ca4cb25-2fa3-41cc-acf6-534b0f0fc288,Corolla,SE,2027,0,28055,,,,,,Manhattan Beach Toyota,,None shown,No,,2026-09-20
+90210,100,e543fe00-c78f-4cb5-9f60-d717938d9858,Corolla,SE,2027,5,28539,,,,,,Toyota of Lancaster,,None shown,No,,2026-09-20
+90210,100,f1d42464-cf7b-4a0d-a204-ca8f6c58fe19,Corolla,LE,2027,10,26050,,,,,,AutoNation Toyota Irvine,,None shown,No,,2026-09-20
+90210,100,9bbeaf74-ce30-4f5a-bfb2-3c0ac7e5c092,Corolla,LE,2027,10,25698,,,,,,AutoNation Toyota Irvine,,None shown,No,,2026-09-20
+90210,100,a6e11d0e-ab20-4bc6-9a04-2926d9d1c998,Corolla,LE,2027,10,25431,,,,,,AutoNation Toyota Irvine,,None shown,No,,2026-09-20
+90210,100,ceb5359e-375a-4742-9075-872e695ee77e,Corolla,LE,2027,10,26220,,,,,,AutoNation Toyota Irvine,,None shown,No,,2026-09-20
+90210,100,582df871-c5b7-41bf-a309-f7ba39cfc25b,Corolla,LE,2027,10,26425,,,,,,AutoNation Toyota Irvine,,None shown,No,,2026-09-20
+90210,100,0052d3f0-9a67-483c-80b3-bf6a39f916dd,Corolla,LE,2027,10,26222,,,,,,AutoNation Toyota Irvine,,None shown,No,,2026-09-20
+90210,100,0f9efb24-b85c-48d3-a756-e5ce3ad0458b,Corolla,LE,2027,10,25945,,,,,,AutoNation Toyota Irvine,,None shown,No,,2026-09-20
+90210,100,7a02029c-1c38-4c82-b96d-65d3e6e15a27,Corolla,LE,2027,10,25681,,,,,,AutoNation Toyota Irvine,,None shown,No,,2026-09-20
+90210,100,840c521e-cecf-4575-8cfd-ded8e3bc2f79,Corolla,S Plus,2016,102941,12455,$233,Riverside,CA,56,High Demand,Big Timin Motors,,None shown,No,,2026-09-20
+90210,100,431a5815-e331-4dd5-b5f4-da2fe6df7902,Corolla,LE Premium,2015,112446,11720,$219,Riverside,CA,56,High Demand,Big Timin Motors,,None shown,No,,2026-09-20
+90210,100,e7ed186e-1328-4ef6-93ef-df9b05db5eed,Corolla,LE,2025,51225,21621,$405,Lancaster,CA,43,Good Deal,Toyota of Lancaster,4.4,None shown,Yes,Price drop $373,2026-09-20
+90210,100,62285541-3626-4c05-92b6-c2b45a450225,Corolla,LE,2020,105215,16117,$302,Temecula,CA,83,Good Deal,Temecula Valley Toyota,4.9,None shown,Yes,High Demand,2026-09-20
+90210,100,b645ce23-9ed3-4959-ad84-54f190946478,Corolla,LE,2022,116698,13299,$249,fullerton,CA,44,,Auto Sale of K&Z,3.4,None shown,No,,2026-09-20
+90210,100,5ad8a835-76ee-4227-91c2-3388fda2a3b8,Corolla,LE,2024,37408,17885,$335,Norco,CA,51,Great Deal,California Motor Trade 3,3.3,None shown,No,High Demand,2026-09-20
+90210,100,566cbc18-d359-49ff-bb0a-182b732a4db0,Corolla,SE,2022,71308,16080,$301,Norco,CA,51,Great Deal,Premium Autos,1.1,None shown,No,,2026-09-20
+90210,100,48d81c94-68a2-4ef5-aabc-115eba05e054,Corolla,SE,2019,12550,16985,$318,Montclair,CA,42,Great Deal,California Motors Direct - Montclair,3.3,None shown,No,High Demand,2026-09-20
+90210,100,d473accc-894d-4103-9b71-79977432ec46,Corolla,LE,2024,49001,21721,$406,Lancaster,CA,43,Good Deal,Toyota of Lancaster,4.4,None shown,Yes,,2026-09-20
+90210,100,4d6381bb-aa72-4206-86f9-05718ad40e3c,Corolla,S Plus,2016,63102,16725,$313,Los Angeles,CA,13,Good Deal,Northridge Toyota,3.0,None shown,No,High Demand,2026-09-20
+90210,100,51b108e8-756c-46b4-b33e-165f30e42ecb,Corolla,LE,2018,87284,16998,$318,$149 delivery to Burbank,CA,9,Good Deal,CarMax Serramonte,4.3,149,No,,2026-09-20
+90210,100,3b1e8817-60a4-4919-b502-64973f9bd76e,Corolla,L,2017,62910,17998,$337,$149 delivery to Burbank,CA,9,Good Deal,CarMax Pleasant Hill,4.1,149,No,Price drop $1K,2026-09-20
+90210,100,b43a02b8-4031-4e3f-adac-d16da9290aa7,Corolla,XSE,2023,52893,24560,$460,West Covina,CA,31,Good Deal,Envision Toyota of West Covina,4.4,None shown,No,,2026-09-20
+90210,100,b7c8a96c-daee-4f74-86fe-66493e8713d1,Corolla,LE,2024,47355,21466,$402,Hemet,CA,86,Good Deal,Hemet Chrysler Dodge Jeep Ram,4.0,None shown,No,,2026-09-20
+90210,100,9777cc74-40fb-46d2-a70d-07c3ead6d83b,Corolla,LE,2024,54001,21842,$409,Lancaster,CA,43,Good Deal,Toyota of Lancaster,4.4,None shown,Yes,High Demand,2026-09-20
+90210,100,45999432-cbf2-4436-b5f3-845b8aa9602e,Corolla,L,2020,120166,12299,$230,fullerton,CA,44,,Auto Sale of K&Z,3.4,None shown,No,,2026-09-20
+90210,100,4bf76150-d5f9-4f54-8085-140edefc3738,Corolla,SE,2020,46729,18985,$355,Fontana,CA,55,Good Deal,Fontana Motors Direct,2.4,None shown,No,,2026-09-20
+90210,100,c6bf7c2d-0def-4196-b25d-b43be4e6a877,Corolla,XSE,2024,49885,22285,$417,Norco,CA,51,Good Deal,California Motor Trade 3,3.3,None shown,No,Price drop $300,2026-09-20
+90210,100,1a408dcd-f59b-4f30-b7cd-86f45b532be0,Corolla,LE,2024,32800,22499,$421,Alhambra,CA,16,Good Deal,Wondries Toyota,4.5,None shown,No,Price drop $886,2026-09-20
+90210,100,a488d125-a941-425a-938b-79551056307d,Corolla,S,2015,140033,10995,$206,Fontana,CA,58,,High Rev Autos,,None shown,No,,2026-09-20
+90210,100,e8928bdb-8d85-4ff2-b627-e42baee1c555,Corolla,SE,2024,54772,21080,$394,Hemet,CA,84,Great Deal,Pedder Nissan,4.6,None shown,No,,2026-09-20
+90210,100,96538abb-c4aa-4438-a2b2-335394128a2c,Corolla,XSE,2023,21813,23585,$441,Montclair,CA,42,Great Deal,California Motors Direct - Montclair,3.3,None shown,No,Price drop $400,2026-09-20
+90210,100,22cbefc8-765f-4e1f-a45f-84a02deab139,Corolla,SE,2022,122441,13499,$253,fullerton,CA,44,High Demand,Auto Sale of K&Z,3.4,None shown,No,,2026-09-20
+90210,100,624b052c-023a-4948-80f5-4cdf87d975c9,Corolla,XLE,2022,77323,18440,$345,Montclair,CA,42,Good Deal,STG Auto Group of Montclair,2.9,None shown,No,,2026-09-20
+90210,100,7a02029c-1c38-4c82-b96d-65d3e6e15a27,Corolla,LE,2027,10,25681,,,,,,AutoNation Toyota Irvine,,None shown,No,,2026-09-20
+90210,100,2291fefe-d83a-48eb-bca8-c56a2b1e421a,Corolla,LE,2027,10,25945,,,,,,AutoNation Toyota Irvine,,None shown,No,,2026-09-20
+90210,100,18764587-9532-4a0d-829a-36c0a90845ee,Corolla,LE,2027,10,26015,,,,,,AutoNation Toyota Irvine,,None shown,No,,2026-09-20
+90210,100,818310fd-cea6-44f4-8f3f-10d2f22f5992,Corolla,SE,2027,10,27978,,,,,,AutoNation Toyota Cerritos,,None shown,No,,2026-09-20
+90210,100,3475e2cd-d99a-4010-b8b7-5351fcc48d16,Corolla,SE,2027,10,27961,,,,,,AutoNation Toyota Irvine,,None shown,No,,2026-09-20
+90210,100,ba4026f1-294e-4a64-8b02-cd997031f50c,Corolla,SE,2027,10,28757,,,,,,AutoNation Toyota Irvine,,None shown,No,,2026-09-20
+90210,100,efa2fdba-91d9-4dd1-97cf-a5fb5d6162a5,Corolla,SE,2027,10,27873,,,,,,AutoNation Toyota Irvine,,None shown,No,,2026-09-20
+90210,100,776bc925-66c2-45ca-bc7c-d2071772fc3d,Corolla,SE,2027,10,28902,,,,,,AutoNation Toyota Irvine,,None shown,No,,2026-09-20
+90210,100,02b7c583-38e8-4201-869a-c48d1c23deed,Corolla,SE,2027,0,29088,,,,,,Beach Cities Toyota,,None shown,No,,2026-09-20
+90210,100,6d3f8872-b9e2-4a67-9423-620246592ee6,Corolla,SE,2027,3,30881,,,,,,Toyota of Riverside,,None shown,No,,2026-09-20
+90210,100,241400a2-2953-434d-8f4f-dc58794b37db,Corolla,SE,2027,10,28739,,,,,,AutoNation Toyota Irvine,,None shown,No,,2026-09-20
+90210,100,721cab4a-660a-4374-a857-df1a86651993,Corolla,SE,2027,10,28326,,,,,,AutoNation Toyota Irvine,,None shown,No,,2026-09-20
+90210,100,2646c57b-9db1-42ef-b774-0c0bd8356711,Corolla,SE,2024,34593,23683,$443,Downey,CA,22,Great Deal,Champion Chrysler Jeep Dodge Ram,3.3,None shown,No,,2026-09-20
+90210,100,084d4cf6-e594-4026-8161-012ed35cbbad,Corolla,LE,2026,9473,21385,$400,Norco,CA,51,Great Deal,California Motor Trade 3,3.3,None shown,No,,2026-09-20
+90210,100,e7ed186e-1328-4ef6-93ef-df9b05db5eed,Corolla,LE,2025,51225,21621,$405,Lancaster,CA,43,Good Deal,Toyota of Lancaster,4.4,None shown,Yes,Price drop $373,2026-09-20
+90210,100,a79cc85a-a684-460f-bc3b-5eb13d8e84f2,Corolla,LE,2022,30219,21999,$412,BAKERSFIELD,CA,96,,Catanos Auto Sales/repair,,None shown,No,,2026-09-20
+90210,100,2ed288f5-b851-40b5-b8c1-50e45fc33280,Corolla,XSE,2021,57468,20985,$393,Montclair,CA,42,Good Deal,California Motors Direct - Montclair,3.3,None shown,No,,2026-09-20
+90210,100,ea1c059f-bbee-44ed-b730-56d39b1313e9,Corolla,XSE,2022,27701,23073,$432,Bellflower,CA,22,Great Deal,STG Auto Group of Bellflower,2.4,None shown,No,,2026-09-20
+90210,100,4ab2ab78-9f3c-40b9-a868-0ad5820a7bbb,Corolla,LE,2024,17888,19973,$374,Bellflower,CA,22,Great Deal,STG Auto Group of Bellflower,2.4,None shown,No,,2026-09-20
+90210,100,5cdf67a2-70b7-4930-9dd4-a87ed72c2cfe,Corolla,SE,2022,35344,18985,$355,Norco,CA,51,Great Deal,California Motor Trade 3,3.3,None shown,No,High Demand,2026-09-20
+90210,100,d473accc-894d-4103-9b71-79977432ec46,Corolla,LE,2024,49001,21721,$406,Lancaster,CA,43,Good Deal,Toyota of Lancaster,4.4,None shown,Yes,,2026-09-20
+90210,100,0cbd2b71-ba6f-4a91-8aae-0ee4fe213d3a,Corolla,SE,2020,86753,15500,$290,Costa Mesa,CA,43,High Demand,JAMs Auto and Moto,,None shown,No,,2026-09-20
+90210,100,103be7c7-4965-4988-8ac3-b62164bbc03b,Corolla,LE,2019,92399,16998,$318,$149 delivery to Burbank,CA,9,Good Deal,CarMax Pleasant Hill,4.1,149,No,,2026-09-20
+90210,100,8d818207-6415-4bde-8117-ab1108bf8ce6,Corolla,LE,2016,89479,15998,$299,$149 delivery to Burbank,CA,9,Great Deal,CarMax Capitol Expressway,4.3,149,No,Price drop $1K,2026-09-20
+90210,100,14a55ed9-f1e9-4794-8069-d3d37e96ffac,Corolla,LE,2024,53346,22160,$415,Ventura,CA,47,Good Deal,Ventura Toyota,5.0,None shown,Yes,,2026-09-20
+90210,100,b7c8a96c-daee-4f74-86fe-66493e8713d1,Corolla,LE,2024,47355,21466,$402,Hemet,CA,86,Good Deal,Hemet Chrysler Dodge Jeep Ram,4.0,None shown,No,,2026-09-20
+90210,100,9777cc74-40fb-46d2-a70d-07c3ead6d83b,Corolla,LE,2024,54001,21842,$409,Lancaster,CA,43,Good Deal,Toyota of Lancaster,4.4,None shown,Yes,High Demand,2026-09-20
+90210,100,df6a112a-ddb9-455e-93d9-261d6dfe7d91,Corolla,LE,2024,36275,19340,$362,Montclair,CA,42,Great Deal,STG Auto Group of Montclair,2.9,None shown,No,,2026-09-20
+90210,100,49538dd1-6bbc-41bb-9a65-f4e0d42831ee,Corolla,SE,2020,95550,16000,$299,Huntington Beach,CA,37,High Demand,Car Plus Finance,,None shown,No,Price drop $250,2026-09-20
+90210,100,e235d4bd-0f55-489e-8e02-45a227e15991,Corolla,LE,2017,87469,16121,$302,Van Nuys,CA,6,Good Deal,Van Nuys Kia,2.2,None shown,No,High Demand,2026-09-20
+90210,100,2560be60-ea8b-4a62-8b67-1ff3a7554050,Corolla,LE,2024,56728,18921,$354,City of Industry,CA,30,Great Deal,Puente Hills Mitsubishi,3.2,None shown,No,High Demand,2026-09-20
+90210,100,2ee16796-be1d-45c4-ba13-3d114ccecceb,Corolla,SE,2025,7721,24785,$464,Norco,CA,51,Good Deal,California Motor Trade 3,3.3,None shown,No,,2026-09-20
+90210,100,e8928bdb-8d85-4ff2-b627-e42baee1c555,Corolla,SE,2024,54772,21080,$394,Hemet,CA,84,Great Deal,Pedder Nissan,4.6,None shown,No,,2026-09-20
+90210,100,d58d8e93-db3a-4041-a89b-35a66d356bc2,Corolla,SE,2021,52516,20373,$381,Bellflower,CA,22,Good Deal,STG Auto Group of Bellflower,2.4,None shown,No,High Demand,2026-09-20
+90210,100,8f235b85-bcac-40c6-8d2b-394252b38932,Corolla,LE,2021,129458,12999,$243,fullerton,CA,44,High Demand,Auto Sale of K&Z,3.4,None shown,No,,2026-09-20
+90210,100,750f3fec-8b1c-4863-91f7-6b1d7518fc55,Corolla,SE,2022,45101,19580,$366,Norco,CA,51,Good Deal,Premium Autos,1.1,None shown,No,,2026-09-20
+90210,100,3d20380b-b95c-4b43-8f05-05ab57c1ce83,Corolla,SE,2027,10,28455,,,,,,AutoNation Toyota Irvine,,None shown,No,,2026-09-20
+90210,100,08d92826-3695-4eca-9d83-18b25c07d638,Corolla,SE,2027,2,27070,,,,,,North Hollywood Toyota,,None shown,No,,2026-09-20
+90210,100,522bd898-4ec5-430b-8af6-d981e3f94f99,Corolla,LE,2027,0,25749,,,,,,Tustin Toyota,,None shown,No,,2026-09-20
+90210,100,4962a6bc-aaab-4282-b3c8-8cfe71942035,Corolla,XSE,2026,3,33203,,,,,,Tustin Toyota,,None shown,No,,2026-09-20
+90210,100,33b641d0-88f9-46e9-9767-f1e5e6cc4b28,Corolla,LE,2027,0,25691,,,,,,Tustin Toyota,,None shown,No,,2026-09-20
+90210,100,d371c982-d694-47af-8189-a0d30436001e,Corolla,XSE,2026,2,33024,,,,,,Tustin Toyota,,None shown,No,,2026-09-20
+90210,100,349633c2-400a-4546-bfb6-715558a62fe4,Corolla,XSE,2027,0,31586,,,,,,Tustin Toyota,,None shown,No,,2026-09-20
+90210,100,82e1dff9-840c-4950-b6f4-a2be776fb447,Corolla,LE,2027,0,26127,,,,,,Tustin Toyota,,None shown,No,,2026-09-20
+90210,100,f4a24858-10ac-4a06-aea6-a2f3d2fd6c4c,Corolla,XSE,2027,0,32648,,,,,,Beach Cities Toyota,,None shown,No,,2026-09-20
+90210,100,c512978e-cfbe-4ebb-b4c6-19a4ef54a3d0,Corolla,LE,2027,0,25173,,,,,,Manhattan Beach Toyota,,None shown,No,,2026-09-20
+90210,100,dfe026fa-0e17-45c0-8f7a-d82249fac6f1,Corolla,LE,2027,0,26402,,,,,,Longo Toyota,,None shown,No,,2026-09-20
+90210,100,ab86f6a5-47c5-43db-9aa9-b1b83fa65b7a,Corolla,LE,2027,0,25267,,,,,,Longo Toyota,,None shown,No,,2026-09-20
+90210,100,038a26bc-797f-4787-b7f1-c5584f80ed8c,Corolla,LE,2021,69675,16999,$318,fullerton,CA,44,High Demand,Auto Sale of K&Z,3.4,None shown,No,,2026-09-20
+90210,100,d2653e42-a8c9-4099-9e79-877b7e3a57e9,Corolla,XSE,2023,36883,25160,$471,Ventura,CA,47,Good Deal,Ventura Toyota,5.0,None shown,Yes,High Demand,2026-09-20
+90210,100,e7ed186e-1328-4ef6-93ef-df9b05db5eed,Corolla,LE,2025,51225,21621,$405,Lancaster,CA,43,Good Deal,Toyota of Lancaster,4.4,None shown,Yes,Price drop $373,2026-09-20
+90210,100,6f2bcafd-1e7c-4754-ae08-53106139e3b8,Corolla,SE,2021,51535,18985,$355,Montclair,CA,42,Good Deal,California Motors Direct - Montclair,3.3,None shown,No,,2026-09-20
+90210,100,9e815a79-cad3-4134-9653-b42f9c9e0276,Corolla,LE,2025,15335,24335,$455,Los Angeles,CA,13,Good Deal,Northridge Toyota,3.0,None shown,Yes,High Demand,2026-09-20
+90210,100,80464df7-5d98-4d7b-bf33-cc3e56539ae3,Corolla,SE,2020,113200,15743,$295,Van Nuys,CA,6,Good Deal,Van Nuys Kia,2.2,None shown,No,,2026-09-20
+90210,100,07a074cb-69d9-4d81-accb-bcbab68d7753,Corolla,SE,2024,9130,20485,$383,Montclair,CA,42,Great Deal,California Motors Direct - Montclair,3.3,None shown,No,High Demand,2026-09-20
+90210,100,b043744d-4e2b-416e-8d6d-bbbcf7340f6f,Corolla,LE,2022,42157,19485,$365,Montclair,CA,42,Good Deal,California Motors Direct - Montclair,3.3,None shown,No,,2026-09-20
+90210,100,d473accc-894d-4103-9b71-79977432ec46,Corolla,LE,2024,49001,21721,$406,Lancaster,CA,43,Good Deal,Toyota of Lancaster,4.4,None shown,Yes,,2026-09-20
+90210,100,a9f357d6-de79-4cff-8a86-341b6b939674,Corolla,SE,2020,115076,16080,$301,Los Angeles,CA,11,High Demand,CARVIA,,None shown,No,,2026-09-20
+90210,100,ac6aaf43-73c6-4f8e-91e6-b6348ead05e0,Corolla,LE,2025,48359,21020,$393,$562 delivery from Scottsdale,AZ,375,Good Deal,Right Honda,4.3,562,No,Price drop $493,2026-09-20
+90210,100,4c4a58c5-40f5-413b-bb09-afa317bcfe9d,Corolla,LE,2019,67003,19998,$374,"$1,199 delivery to Burbank",CA,9,Good Deal,CarMax Amarillo,4.4,1199,No,,2026-09-20
+90210,100,62e899a7-f1cb-49ac-9278-ccd36795402b,Corolla,CE,2008,180218,7999,$150,Cerritos,CA,25,Good Deal,AutoNation Toyota Cerritos,4.8,None shown,No,,2026-09-20
+90210,100,b7c8a96c-daee-4f74-86fe-66493e8713d1,Corolla,LE,2024,47355,21466,$402,Hemet,CA,86,Good Deal,Hemet Chrysler Dodge Jeep Ram,4.0,None shown,No,,2026-09-20
+90210,100,9777cc74-40fb-46d2-a70d-07c3ead6d83b,Corolla,LE,2024,54001,21842,$409,Lancaster,CA,43,Good Deal,Toyota of Lancaster,4.4,None shown,Yes,High Demand,2026-09-20
+90210,100,2b698373-36fd-4a3d-a49a-a1d5be5688dc,Corolla,SE,2026,13559,23985,$449,Fontana,CA,55,Great Deal,Fontana Motors Direct,2.4,None shown,No,Price drop $700,2026-09-20
+90210,100,efa321fe-4a86-4593-8c2d-51941e7c904d,Corolla,L,2016,18998,19160,$359,Ventura,CA,47,Good Deal,Ventura Toyota,5.0,None shown,Yes,High Demand,2026-09-20
+90210,100,5da152d8-3d32-4a98-9f13-5847e5840b41,Corolla,LE,2025,129986,19988,$374,Bakersfield,CA,95,,First Car,,None shown,No,,2026-09-20
+90210,100,e75a0615-e471-4a42-afce-da7ee1797fc2,Corolla,LE,2025,51511,18585,$348,Montclair,CA,42,Great Deal,California Motors Direct - Montclair,3.3,None shown,No,Price drop $800,2026-09-20
+90210,100,513481ac-75ba-47b8-bb80-1fe5649156c6,Corolla,SE,2022,12046,27990,$524,Santa Ana,CA,40,,JP Motors,,None shown,No,,2026-09-20
+90210,100,e8928bdb-8d85-4ff2-b627-e42baee1c555,Corolla,SE,2024,54772,21080,$394,Hemet,CA,84,Great Deal,Pedder Nissan,4.6,None shown,No,,2026-09-20
+90210,100,3eb38f73-0b8d-494b-a118-be4e6bcb6e42,Corolla,LE,2026,7909,21785,$408,Fontana,CA,55,Great Deal,Fontana Motors Direct,2.4,None shown,No,,2026-09-20
+90210,100,69959dc8-e54e-4525-8ef5-74ed9ffdfc72,Corolla,XSE,2025,6259,27985,$524,Montclair,CA,42,Good Deal,California Motors Direct - Montclair,3.3,None shown,No,Price drop $2.4K,2026-09-20
+90210,100,71d2562b-38fa-4274-82ac-b762abc32e64,Corolla,LE,2024,61480,20585,$385,Garden Grove,CA,36,Good Deal,Garden Grove Hyundai,3.1,None shown,No,Price drop $550; High Demand,2026-09-20
+90210,100,c817c6a7-2b4b-4953-b149-e5e207efd802,Corolla,LE,2027,0,27379,,,,,,Tustin Toyota,,None shown,No,,2026-09-20
+90210,100,7f78ddcc-3cfd-4b6e-90f2-e974f5cee1fe,Corolla,LE,2027,0,25749,,,,,,Tustin Toyota,,None shown,No,,2026-09-20
+90210,100,5de83b3e-9415-471b-8790-51c755ef7858,Corolla,LE,2027,0,25468,,,,,,Tustin Toyota,,None shown,No,,2026-09-20
+90210,100,808c49cd-4d78-4967-96cf-31ee97de3d2e,Corolla,LE,2027,0,25749,,,,,,Tustin Toyota,,None shown,No,,2026-09-20
+90210,100,71f4743a-2850-4e59-9ff9-d5b2ac6ec14c,Corolla,LE,2027,0,25262,,,,,,Manhattan Beach Toyota,,None shown,No,,2026-09-20
+90210,100,c233b9d8-93c1-4f8d-bb6c-84a958c6fade,Corolla,LE,2027,0,25430,,,,,,Manhattan Beach Toyota,,None shown,No,,2026-09-20
+90210,100,174c3273-7224-4b6d-8925-08b75f717ea3,Corolla,LE,2027,0,25907,,,,,,Tustin Toyota,,None shown,No,,2026-09-20
+90210,100,91038a60-187e-4bfe-af5c-0921f43f2925,Corolla,LE,2027,0,25267,,,,,,Longo Toyota,,None shown,No,,2026-09-20
+90210,100,2a700d40-6d0b-41ca-9ed6-87911f0927aa,Corolla,LE,2027,0,25267,,,,,,Longo Toyota,,None shown,No,,2026-09-20
+90210,100,13fe1a06-7bc8-4e65-b2de-b22727fe4c23,Corolla,LE,2027,0,25267,,,,,,Longo Toyota,,None shown,No,,2026-09-20
+90210,100,341d1f22-3d22-497c-b273-38247a30cbe6,Corolla,LE,2027,0,25267,,,,,,Longo Toyota,,None shown,No,,2026-09-20
+90210,100,1c1937e3-057d-4c93-ac2b-2fe61c745d53,Corolla,LE,2027,0,25267,,,,,,Longo Toyota,,None shown,No,,2026-09-20
+90210,100,3de54d36-7680-47fc-b2d3-048981647892,Corolla,LE,2025,2456,23985,$449,Fontana,CA,55,Good Deal,Fontana Motors Direct,2.4,None shown,No,High Demand,2026-09-20
+90210,100,418d2e94-a88a-401b-9db6-d28160a18dd1,Corolla,SE,2025,16533,24080,$451,Bellflower,CA,22,Good Deal,STG Auto Group of Bellflower,2.4,None shown,No,High Demand,2026-09-20
+90210,100,e7ed186e-1328-4ef6-93ef-df9b05db5eed,Corolla,LE,2025,51225,21621,$405,Lancaster,CA,43,Good Deal,Toyota of Lancaster,4.4,None shown,Yes,Price drop $373,2026-09-20
+90210,100,32c6448d-341e-4930-9cc9-15983a2ace6d,Corolla,LE,2023,44678,21735,$407,Los Angeles,CA,13,Good Deal,Northridge Toyota,3.0,None shown,No,High Demand,2026-09-20
+90210,100,30e79ce7-d1cb-4d56-9585-4f6d1b9b2573,Corolla,LE,2023,120228,17075,$319,Los Angeles,CA,13,Good Deal,Northridge Toyota,3.0,None shown,No,Price drop $790; High Demand,2026-09-20
+90210,100,f8f839a3-3d06-4309-8013-56185222d7ea,Corolla,LE,2025,29479,21585,$404,Garden Grove,CA,36,Good Deal,Garden Grove Hyundai,3.1,None shown,No,Price drop $715,2026-09-20
+90210,100,8acc3496-c845-43c9-a362-922fa343bf40,Corolla,LE,2026,14386,22985,$430,Montclair,CA,42,Good Deal,California Motors Direct - Montclair,3.3,None shown,No,,2026-09-20
+90210,100,5c7a6eaf-2ea2-4cfa-9522-c7aebad414c1,Corolla,SE,2023,25430,22985,$430,Montclair,CA,42,Good Deal,California Motors Direct - Montclair,3.3,None shown,No,,2026-09-20
+90210,100,d473accc-894d-4103-9b71-79977432ec46,Corolla,LE,2024,49001,21721,$406,Lancaster,CA,43,Good Deal,Toyota of Lancaster,4.4,None shown,Yes,,2026-09-20
+90210,100,406b9e0a-1428-4f3b-9d31-47bd13120fff,Corolla,LE,2024,43865,21085,$395,Garden Grove,CA,36,Good Deal,Garden Grove Hyundai,3.1,None shown,No,Price drop $616; High Demand,2026-09-20
+90210,100,5abd3ba4-992a-4ecc-b433-cb02bf3bb485,Corolla,LE,2025,25535,22998,$430,$149 delivery to Burbank,CA,9,Great Deal,CarMax Centennial,4.0,149,No,,2026-09-20
+90210,100,c346afe6-2f77-4cb5-8386-73b3cf9afdf2,Corolla,LE,2016,70890,16998,$318,$149 delivery to Burbank,CA,9,Good Deal,CarMax Henderson,4.3,149,No,,2026-09-20
+90210,100,2416a1b4-345d-4d6c-ab96-58168bbf0fea,Corolla,LE ECO,2017,67948,16995,$318,Escondido,CA,102,Great Deal,Honda of Escondido,4.8,None shown,No,High Demand,2026-09-20
+90210,100,148ed7a7-7a2a-4f60-bf8b-3c4cf450b54e,Corolla,SE,2024,23214,27995,$524,Escondido,CA,102,Fair Deal,Toyota Escondido,4.3,None shown,Yes,,2026-09-20
+90210,100,a08e582d-c634-4bb8-a27b-748846905ba6,Corolla,LE,2021,80217,17910,$335,National City,CA,125,Good Deal,National City Auto Center,4.9,None shown,No,,2026-09-20
+90210,100,a29b0fd3-805e-415b-a353-0816be023992,Corolla,XSE,2023,58033,22797,$427,Poway,CA,113,Good Deal,Pedder Chrysler Dodge Ram + Jeep,4.2,None shown,No,Price drop $200,2026-09-20
+90210,100,e12ad6dd-f6b2-4234-a069-679c958830f3,Corolla,SE,2023,40388,22040,$412,San Diego,CA,115,Good Deal,Lexus San Diego,4.9,None shown,No,Price drop $1K,2026-09-20
+90210,100,29fc8f65-f6e1-4047-86c4-cc67c17b2605,Corolla,SE,2026,7705,26270,$492,Poway,CA,113,Good Deal,Pedder Hyundai of Poway,4.7,None shown,No,Price drop $206; High Demand,2026-09-20
+90210,100,a4bab203-4889-4adc-b266-856462105e86,Corolla,XSE,2024,15548,28080,$525,El Cajon,CA,123,Good Deal,Auto City,4.4,None shown,No,,2026-09-20
+90210,100,e5d74219-9af9-4f4f-b9ff-536538c5d234,Corolla,LE,2018,87520,16998,$318,Palm Desert,CA,119,Good Deal,CarMax Palm Desert,4.7,None shown,No,,2026-09-20
+90210,100,2de8457b-591e-4f5d-a163-6793caff71c4,Corolla,LE,2017,79025,16998,$318,El Cajon,CA,123,Good Deal,CarMax El Cajon,4.0,None shown,No,,2026-09-20
+90210,100,4d03a0bf-de50-4456-b43e-410a49b0726a,Corolla,LE,2021,27955,19821,$371,San Diego,CA,115,Good Deal,Kearny Mesa Chevrolet,4.1,None shown,No,Price drop $301,2026-09-20
+90210,100,9292ed14-0735-4bc8-8493-1f76924ff51a,Corolla,LE,2024,55869,20489,$383,San Diego,CA,115,Good Deal,K & S Acura,5.0,None shown,No,Price drop $209,2026-09-20
+90210,100,7198e14d-fb7c-4406-8ad8-44de7c7ab4b1,Corolla,SE,2026,6386,26380,$494,Cathedral City,CA,114,Good Deal,Shottenkirk Desert Lexus,4.8,None shown,No,Price drop $1K; High Demand,2026-09-20
